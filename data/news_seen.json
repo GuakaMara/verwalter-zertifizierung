@@ -4493,5 +4493,30 @@
     "url": "https://www.haufe.de/immobilien/wirtschaft-politik/immobilien-veranstaltungen-und-events_84342_431772.html",
     "date": "2026-11-30T17:41:56.491951",
     "passed_keywords": false
+  },
+  "e3cb0d792c70": {
+    "title": "EEG-Reform 2027: Einspeisevergütung für Solaranlagen bleibt vorerst",
+    "url": "https://www.haufe.de/immobilien/wirtschaft-politik/eeg-erneuerbare-energien-gesetz_84342_559758.html",
+    "date": "2026-12-02T00:39:41.263090",
+    "passed_keywords": false
+  },
+  "a9ea19bdeb9c": {
+    "title": "Risiko-Rendite-Signal: Was Büroinvestoren jetzt kalkulieren müssen",
+    "url": "https://www.haufe.de/immobilien/investment/bueroinvestments-renditerueckgang-gebremst_256_441676.html",
+    "date": "2026-12-02T00:39:41.263125",
+    "passed_keywords": false
+  },
+  "01167d0af22f": {
+    "title": "Makler: Unistädte: Wo Käufer günstig investieren können",
+    "url": "https://www.haufe.de/immobilien/entwicklung-vermarktung/marktanalysen/studie-zinswende-eingeleitet-kaufpreisverfall-unwahrscheinlich_84324_450304.html",
+    "date": "2026-12-02T00:39:41.263147",
+    "passed_keywords": false
+  },
+  "2babfd591444": {
+    "title": "Immobilienverwaltung: Kernaufgabe: Bestand nachhaltig betreiben",
+    "url": "https://www.haufe.de/immobilien/verwaltung/immobilienverwaltung-bestand-nachhaltig-betreiben_258_704500.html",
+    "date": "2026-12-02T00:39:41.263173",
+    "passed_keywords": true,
+    "score": 6
   }
 }
