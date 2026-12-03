@@ -4518,5 +4518,36 @@
     "date": "2026-12-02T00:39:41.263173",
     "passed_keywords": true,
     "score": 6
+  },
+  "31ad23f78c7f": {
+    "title": "Immobilienverwaltung: Mietkaution: EU-Geldwäscheregeln gefährden Sammelkonten",
+    "url": "https://www.haufe.de/immobilien/verwaltung/eu-geldwaescherichtlinie-verwalter-und-mietkautionskonto_258_704632.html",
+    "date": "2026-12-03T05:51:03.592339",
+    "passed_keywords": true,
+    "score": 5
+  },
+  "4d03fd8b4912": {
+    "title": "Rechtlicher Rahmen für einfaches Bauen: Gebäudetyp E: Kabinett beschließt das Ende des Goldstandards",
+    "url": "https://www.haufe.de/immobilien/wirtschaft-politik/gebaeudetyp-e_84342_627988.html",
+    "date": "2026-12-03T05:51:03.592358",
+    "passed_keywords": false
+  },
+  "9afdc89b20a1": {
+    "title": "Wohnungsbau unter Druck: Artenschutzverfahren stoppen 80 Prozent der Projekte",
+    "url": "https://www.haufe.de/immobilien/wirtschaft-politik/artenschutz-neuer-leitfaden-soll-das-bauen-leichter-machen_84342_505608.html",
+    "date": "2026-12-03T05:51:03.592385",
+    "passed_keywords": false
+  },
+  "aaf8e1b05302": {
+    "title": "Keine Verlängerung geplant: EH55-Plus ausgeschöpft – Neubauprogramme laufen weiter",
+    "url": "https://www.haufe.de/immobilien/wirtschaft-politik/neubaustandard-eh40_84342_605890.html",
+    "date": "2026-12-03T05:51:03.592401",
+    "passed_keywords": false
+  },
+  "1c58d5535abe": {
+    "title": "KI-gestützte Dokumentenanalyse: Wie KI das Facility Management in Wohnungsunternehmen ändert",
+    "url": "https://www.haufe.de/immobilien/wohnungswirtschaft/wie-ki-das-facility-management-in-wohnungsunternehmen-aendert_260_704562.html",
+    "date": "2026-12-03T05:51:03.592417",
+    "passed_keywords": false
   }
 }
