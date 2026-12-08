@@ -4598,5 +4598,23 @@
     "date": "2026-12-07T17:49:03.869734",
     "passed_keywords": true,
     "score": 3
+  },
+  "91633b8939f0": {
+    "title": "Gesetz zur Änderung der Bauordnung: Bayern erleichtert den Umbau zu Wohnraum",
+    "url": "https://www.haufe.de/immobilien/wirtschaft-politik/bayern-reform-der-bauordnung_84342_518106.html",
+    "date": "2026-12-08T17:24:06.529757",
+    "passed_keywords": false
+  },
+  "0006b2ccc95c": {
+    "title": "Immobilienmarkt 2027: Refinanzierungswelle zwingt zur Preiskorrektur",
+    "url": "https://www.haufe.de/immobilien/investment/investment-gute-prognosen-fuer-gewerbeimmobilien_256_506146.html",
+    "date": "2026-12-08T17:24:06.529786",
+    "passed_keywords": false
+  },
+  "0a31f861c013": {
+    "title": "Facility und Property Management: Die Grenzen verschwimmen",
+    "url": "https://www.haufe.de/immobilien/verwaltung/property-und-facility-management-die-grenzen-verschwimmen_258_705052.html",
+    "date": "2026-12-08T17:24:06.529804",
+    "passed_keywords": false
   }
 }
