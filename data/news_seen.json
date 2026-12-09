@@ -4616,5 +4616,36 @@
     "url": "https://www.haufe.de/immobilien/verwaltung/property-und-facility-management-die-grenzen-verschwimmen_258_705052.html",
     "date": "2026-12-08T17:24:06.529804",
     "passed_keywords": false
+  },
+  "19193609d4f5": {
+    "title": "Berliner Vergesellschaftung: 16 Milliarden Euro: Eine riskante Wohnungswette",
+    "url": "https://www.haufe.de/immobilien/wirtschaft-politik/berlin-gescheitertes-labor-der-wohnungspolitik_84342_599272.html",
+    "date": "2026-12-09T19:36:36.353748",
+    "passed_keywords": false
+  },
+  "ef3c11b86cbe": {
+    "title": "Rechtsprechung: Urteile zu Erbe, Erbschaftsteuer und Immobilien",
+    "url": "https://www.haufe.de/immobilien/wirtschaft-politik/erbe-erbschaftsteuer-und-immobilien-urteile-im-ueberblick_84342_671336.html",
+    "date": "2026-12-09T19:36:36.353781",
+    "passed_keywords": false
+  },
+  "36f5b47487dc": {
+    "title": "BGH: Wartungskosten ohne Kostendeckel umlegbar",
+    "url": "https://www.haufe.de/immobilien/verwaltung/bgh-wartungskosten-ohne-kostendeckel-umlegbar_258_705242.html",
+    "date": "2026-12-09T19:36:36.353798",
+    "passed_keywords": true,
+    "score": 3
+  },
+  "515f2048af98": {
+    "title": "Weniger Neugeschäft, steigende Margen: Finanzierer starten pessimistisch ins neue Jahr",
+    "url": "https://www.haufe.de/immobilien/investment/bfquartalsbarometer-truebe-lage-bei-immobilienfinanzierung_256_509400.html",
+    "date": "2026-12-09T19:36:36.353809",
+    "passed_keywords": false
+  },
+  "596315b0ba8b": {
+    "title": "KI in der Wohnungswirtschaft: Eigene KI-Plattform: Datenhoheit für Wohnungsunternehmen",
+    "url": "https://www.haufe.de/immobilien/wohnungswirtschaft/eigene-ki-plattform-datenhoheit-fuer-wohnungsunternehmen_260_705202.html",
+    "date": "2026-12-09T19:36:36.353823",
+    "passed_keywords": false
   }
 }
