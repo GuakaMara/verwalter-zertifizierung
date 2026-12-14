@@ -68,8 +68,8 @@
     }
   ],
   "fees": [
-    "54 €",
     "170 €",
+    "54 €",
     "290 €"
   ],
   "keyword_score": "11/12",
@@ -116,5 +116,5 @@
     "Event komplett vergangen, entfernt: 19.08.2026, 21.08.2026, 04.08.2026",
     "Event komplett vergangen, entfernt: 21.10.2026, 23.10.2026, 06.10.2026"
   ],
-  "timestamp": "2026-12-14T15:16:58.591602"
+  "timestamp": "2026-12-14T15:29:54.103459"
 }
