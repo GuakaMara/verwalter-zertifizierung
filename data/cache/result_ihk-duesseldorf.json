@@ -19,16 +19,17 @@
   "exam_events": [
     {
       "dates": [
-        "28.01.2027",
+        "29.11.2026",
+        "14.12.2026",
         "04.01.2027"
       ],
-      "type": "muendlich",
-      "schriftlich": null,
-      "muendlich": "28.01.2027",
-      "anmeldeschluss": "04.01.2027",
+      "type": "schriftlich",
+      "schriftlich": "14.12.2026",
+      "muendlich": null,
+      "anmeldeschluss": null,
       "status": "unknown",
-      "source": "table",
-      "evidence": "28.01.2027 (Wiederholer) 14.12.2026 04.01.2027",
+      "source": "section",
+      "evidence": "Prüfungsteil (voraussichtlich) Anmeldung ab (10.00 Uhr) Anmeldeschluss bis 28.01.2027 (Wiederholer) 14.12.2026 04.01.2027 22.02.2027 25.02.2027 29.11.2026 05.02.2027 Wichtige Informationen: Eine Abmeldung kann nur schriftlich per E-Mail oder üb",
       "confidence": 1.0
     },
     {
@@ -60,7 +61,8 @@
   "from_cache": false,
   "validation_errors": [],
   "validation_warnings": [
-    "NEUE Termine: 04.01.2027, 28.01.2027"
+    "NEUE Termine: 14.12.2026, 29.11.2026",
+    "ENTFERNTE Termine: 28.01.2027"
   ],
-  "timestamp": "2026-12-14T14:58:56.427181"
+  "timestamp": "2026-12-14T15:16:30.231299"
 }

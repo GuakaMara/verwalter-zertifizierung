@@ -5,16 +5,131 @@
   "lat": 54.3233,
   "lon": 10.1228,
   "availability": "online_js",
-  "status": "degraded",
-  "stage": "degraded",
-  "dates_2026": [],
-  "exam_events": [],
+  "status": "ok",
+  "stage": "parser_a",
+  "dates_2026": [
+    "04.02.2027",
+    "06.09.2027",
+    "09.06.2027",
+    "09.11.2026",
+    "10.11.2027",
+    "11.02.2027",
+    "13.09.2027",
+    "14.01.2027",
+    "16.08.2027",
+    "16.11.2026",
+    "17.11.2027",
+    "18.06.2027",
+    "19.04.2027",
+    "19.05.2027",
+    "19.10.2026",
+    "20.10.2027",
+    "26.04.2027",
+    "29.03.2027"
+  ],
+  "exam_events": [
+    {
+      "dates": [
+        "16.11.2026"
+      ],
+      "type": "combined",
+      "schriftlich": "09.11.2026",
+      "muendlich": "16.11.2026",
+      "anmeldeschluss": "19.10.2026",
+      "status": "unknown",
+      "source": "table",
+      "evidence": "9. November 2026 / 16. November 2026 19. Oktober 2026",
+      "confidence": 1.0
+    },
+    {
+      "dates": [
+        "04.02.2027",
+        "14.01.2027",
+        "11.02.2027"
+      ],
+      "type": "combined",
+      "schriftlich": "04.02.2027",
+      "muendlich": "11.02.2027",
+      "anmeldeschluss": "14.01.2027",
+      "status": "unknown",
+      "source": "table",
+      "evidence": "4. Februar 2027 / 11. Februar 2027 14. Januar 2027",
+      "confidence": 1.0
+    },
+    {
+      "dates": [
+        "19.04.2027",
+        "29.03.2027",
+        "26.04.2027"
+      ],
+      "type": "combined",
+      "schriftlich": "19.04.2027",
+      "muendlich": "26.04.2027",
+      "anmeldeschluss": "29.03.2027",
+      "status": "unknown",
+      "source": "table",
+      "evidence": "19. April 2027 / 26. April 2027 29. März 2027",
+      "confidence": 1.0
+    },
+    {
+      "dates": [
+        "09.06.2027",
+        "19.05.2027",
+        "18.06.2027"
+      ],
+      "type": "combined",
+      "schriftlich": "09.06.2027",
+      "muendlich": "18.06.2027",
+      "anmeldeschluss": "19.05.2027",
+      "status": "unknown",
+      "source": "table",
+      "evidence": "9. Juni 2027 / 18. Juni 2027 19. Mai 2027",
+      "confidence": 1.0
+    },
+    {
+      "dates": [
+        "06.09.2027",
+        "16.08.2027",
+        "13.09.2027"
+      ],
+      "type": "combined",
+      "schriftlich": "06.09.2027",
+      "muendlich": "13.09.2027",
+      "anmeldeschluss": "16.08.2027",
+      "status": "unknown",
+      "source": "table",
+      "evidence": "6. September 2027 / 13. September 2027 16. August 2027",
+      "confidence": 1.0
+    },
+    {
+      "dates": [
+        "10.11.2027",
+        "20.10.2027",
+        "17.11.2027"
+      ],
+      "type": "combined",
+      "schriftlich": "10.11.2027",
+      "muendlich": "17.11.2027",
+      "anmeldeschluss": "20.10.2027",
+      "status": "unknown",
+      "source": "table",
+      "evidence": "10. November 2027 / 17. November 2027 20. Oktober 2027",
+      "confidence": 1.0
+    }
+  ],
   "fees": [],
-  "keyword_score": "",
-  "strategies_used": [],
-  "url_used": "https://www.ihk.de/schleswig-holstein/bildung/ihk-pruefungen/zvw-ki-5738474",
+  "keyword_score": "7/12",
+  "strategies_used": [
+    "table",
+    "section"
+  ],
+  "url_used": "https://www.ihk.de/schleswig-holstein/bildung/fachkundepruefungen-unterrichtungen/zertifzierter-verwalter-5738394",
   "from_cache": false,
   "validation_errors": [],
-  "validation_warnings": [],
-  "timestamp": "2026-12-14T15:04:07.479102"
+  "validation_warnings": [
+    "Datum in der Vergangenheit: 09.11.2026",
+    "Datum in der Vergangenheit: 19.10.2026",
+    "NEUE Termine: 04.02.2027, 06.09.2027, 09.06.2027, 10.11.2027, 11.02.2027, 13.09.2027, 14.01.2027, 16.08.2027, 16.11.2026, 17.11.2027, 18.06.2027, 19.04.2027, 19.05.2027, 20.10.2027, 26.04.2027, 29.03.2027"
+  ],
+  "timestamp": "2026-12-14T15:19:44.054143"
 }

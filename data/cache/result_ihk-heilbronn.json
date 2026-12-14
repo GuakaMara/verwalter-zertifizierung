@@ -6,17 +6,23 @@
   "lon": 9.2109,
   "availability": "online_js",
   "status": "ok",
-  "stage": "parser_a",
+  "stage": "parser_c",
   "dates_2026": [
-    "01.10.2026",
-    "04.02.2027",
-    "05.02.2027",
-    "22.10.2026",
-    "23.10.2026",
-    "26.11.2026",
-    "27.11.2026",
+    "04.06.2027",
+    "30.07.2027",
+    "04.07.2027",
+    "30.04.2027",
+    "26.09.2027",
+    "11.04.2027",
+    "17.05.2027",
     "29.04.2027",
-    "30.04.2027"
+    "15.10.2027",
+    "14.10.2027",
+    "03.06.2027",
+    "14.11.2027",
+    "29.07.2027",
+    "02.12.2027",
+    "03.12.2027"
   ],
   "exam_events": [
     {
@@ -29,7 +35,7 @@
       "muendlich": "27.11.2026",
       "anmeldeschluss": null,
       "status": "unknown",
-      "source": "table",
+      "source": "browser_table",
       "evidence": "26.11.2026 27.11.2026",
       "confidence": 1.0
     },
@@ -43,34 +49,96 @@
       "muendlich": "05.02.2027",
       "anmeldeschluss": null,
       "status": "unknown",
-      "source": "table",
+      "source": "browser_table",
       "evidence": "04.02.2027 05.02.2027",
       "confidence": 1.0
     },
     {
       "dates": [
         "29.04.2027",
-        "30.04.2027"
+        "30.04.2027",
+        "11.04.2027"
       ],
       "type": "combined",
       "schriftlich": "29.04.2027",
       "muendlich": "30.04.2027",
-      "anmeldeschluss": null,
-      "status": "unknown",
-      "source": "table",
-      "evidence": "29.04.2027 30.04.2027",
+      "anmeldeschluss": "11.04.2027",
+      "status": "anmeldung_moeglich",
+      "source": "browser_lux_api",
+      "evidence": "WEG-Verwalter 29.04.2027 | mündliche Prüfung am 30.04.202",
+      "confidence": 1.0
+    },
+    {
+      "dates": [
+        "03.06.2027",
+        "04.06.2027",
+        "17.05.2027"
+      ],
+      "type": "combined",
+      "schriftlich": "03.06.2027",
+      "muendlich": "04.06.2027",
+      "anmeldeschluss": "17.05.2027",
+      "status": "anmeldung_moeglich",
+      "source": "browser_lux_api",
+      "evidence": "WEG-Verwalter 03.06.2027 | mündliche Prüfung am 04.06.2027",
+      "confidence": 1.0
+    },
+    {
+      "dates": [
+        "29.07.2027",
+        "30.07.2027",
+        "04.07.2027"
+      ],
+      "type": "combined",
+      "schriftlich": "29.07.2027",
+      "muendlich": "30.07.2027",
+      "anmeldeschluss": "04.07.2027",
+      "status": "anmeldung_moeglich",
+      "source": "browser_lux_api",
+      "evidence": "WEG-Verwalter 29.07.2027 | mündliche Prüfung am 30.07.2027",
+      "confidence": 1.0
+    },
+    {
+      "dates": [
+        "14.10.2027",
+        "15.10.2027",
+        "26.09.2027"
+      ],
+      "type": "combined",
+      "schriftlich": "14.10.2027",
+      "muendlich": "15.10.2027",
+      "anmeldeschluss": "26.09.2027",
+      "status": "anmeldung_moeglich",
+      "source": "browser_lux_api",
+      "evidence": "WEG-Verwalter 14.10.2027 | mündliche Prüfung am 15.10.2027",
+      "confidence": 1.0
+    },
+    {
+      "dates": [
+        "02.12.2027",
+        "03.12.2027",
+        "14.11.2027"
+      ],
+      "type": "combined",
+      "schriftlich": "02.12.2027",
+      "muendlich": "03.12.2027",
+      "anmeldeschluss": "14.11.2027",
+      "status": "anmeldung_moeglich",
+      "source": "browser_lux_api",
+      "evidence": "WEG-Verwalter 02.12.2027 | mündliche Prüfung am 03.12.2027",
       "confidence": 1.0
     }
   ],
   "fees": [
+    "200.00 €",
     "120,00 €",
-    "69,00 €",
-    "200,00 €"
+    "200,00 €",
+    "69,00 €"
   ],
   "keyword_score": "9/12",
   "strategies_used": [
-    "table",
-    "section"
+    "browser+lux_dates",
+    "browser+parser_a_extra"
   ],
   "url_used": "https://www.ihk.de/heilbronn-franken/produktmarken/branchen/gewerbeportal/immobilien/wohnimmobilienverwalter/einfuehrung-zertifizierter-verwalter-6049444",
   "from_cache": false,
@@ -78,7 +146,8 @@
   "validation_warnings": [
     "Datum in der Vergangenheit: 22.10.2026",
     "Datum in der Vergangenheit: 23.10.2026",
-    "Event komplett vergangen, entfernt: 22.10.2026, 23.10.2026"
+    "Event komplett vergangen, entfernt: 22.10.2026, 23.10.2026",
+    "NEUE Termine: 02.12.2027, 03.06.2027, 03.12.2027, 04.06.2027, 04.07.2027, 11.04.2027, 14.10.2027, 14.11.2027, 15.10.2027, 17.05.2027, 26.09.2027, 29.07.2027, 30.07.2027"
   ],
-  "timestamp": "2026-12-14T14:48:31.474273"
+  "timestamp": "2026-12-14T15:08:15.513406"
 }

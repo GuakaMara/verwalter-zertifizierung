@@ -1,0 +1,93 @@
+{
+  "id": "ihk-coburg",
+  "name": "IHK zu Coburg",
+  "city": "Coburg",
+  "lat": 50.2612,
+  "lon": 10.9627,
+  "availability": "online",
+  "status": "ok",
+  "stage": "parser_a",
+  "dates_2026": [
+    "14.10.2027",
+    "15.10.2027",
+    "16.06.2027",
+    "17.02.2027",
+    "17.06.2027",
+    "18.02.2027",
+    "22.04.2027",
+    "23.04.2027"
+  ],
+  "exam_events": [
+    {
+      "dates": [
+        "17.02.2027",
+        "18.02.2027"
+      ],
+      "type": "combined",
+      "schriftlich": "17.02.2027",
+      "muendlich": "18.02.2027",
+      "anmeldeschluss": null,
+      "status": "unknown",
+      "source": "line",
+      "evidence": "17.02.2027 (schriftlich/PC-Prüfung) und 18.02.2027 (mündliche Prüfung)",
+      "confidence": 1.0
+    },
+    {
+      "dates": [
+        "22.04.2027",
+        "23.04.2027"
+      ],
+      "type": "combined",
+      "schriftlich": "22.04.2027",
+      "muendlich": "23.04.2027",
+      "anmeldeschluss": null,
+      "status": "unknown",
+      "source": "line",
+      "evidence": "22.04.2027 (schriftlich/PC-Prüfung) und 23.04.2027 (mündliche Prüfung)",
+      "confidence": 1.0
+    },
+    {
+      "dates": [
+        "16.06.2027",
+        "17.06.2027"
+      ],
+      "type": "combined",
+      "schriftlich": "16.06.2027",
+      "muendlich": "17.06.2027",
+      "anmeldeschluss": null,
+      "status": "unknown",
+      "source": "line",
+      "evidence": "16.06.2027 (schriftlich/PC-Prüfung) und 17.06.2027 (mündliche Prüfung)",
+      "confidence": 1.0
+    },
+    {
+      "dates": [
+        "14.10.2027",
+        "15.10.2027"
+      ],
+      "type": "combined",
+      "schriftlich": "14.10.2027",
+      "muendlich": "15.10.2027",
+      "anmeldeschluss": null,
+      "status": "unknown",
+      "source": "line",
+      "evidence": "14.10.2027 (schriftlich/PC-Prüfung) und 15.10.2027 (mündliche Prüfung)",
+      "confidence": 1.0
+    }
+  ],
+  "fees": [
+    "395,00 €",
+    "210,00 €"
+  ],
+  "keyword_score": "9/12",
+  "strategies_used": [
+    "line",
+    "section",
+    "text_block"
+  ],
+  "url_used": "https://www.ihk.de/coburg/beratung-und-service/gewerbeerlaubnisse/wohnimmobilienverwalter-34-c-abs-1-s-1-nr-4--5819076",
+  "from_cache": false,
+  "validation_errors": [],
+  "validation_warnings": [],
+  "timestamp": "2026-12-14T15:10:47.433199"
+}

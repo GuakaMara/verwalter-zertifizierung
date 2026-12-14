@@ -51,8 +51,8 @@
   ],
   "fees": [
     "850 €",
-    "285,00 €",
-    "200,00 €"
+    "200,00 €",
+    "285,00 €"
   ],
   "keyword_score": "9/12",
   "strategies_used": [
@@ -63,5 +63,5 @@
   "from_cache": false,
   "validation_errors": [],
   "validation_warnings": [],
-  "timestamp": "2026-12-14T14:55:04.654723"
+  "timestamp": "2026-12-14T15:13:45.524098"
 }

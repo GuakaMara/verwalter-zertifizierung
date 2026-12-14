@@ -8,10 +8,10 @@
   "status": "ok",
   "stage": "parser_c",
   "dates_2026": [
-    "18.05.2027",
-    "13.10.2027",
+    "04.05.2027",
     "27.10.2027",
-    "04.05.2027"
+    "13.10.2027",
+    "18.05.2027"
   ],
   "exam_events": [
     {
@@ -54,5 +54,5 @@
   "from_cache": false,
   "validation_errors": [],
   "validation_warnings": [],
-  "timestamp": "2026-12-14T14:56:36.297108"
+  "timestamp": "2026-12-14T15:14:41.813967"
 }
