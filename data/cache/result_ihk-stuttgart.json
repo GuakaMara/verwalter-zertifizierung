@@ -8,8 +8,8 @@
   "status": "ok",
   "stage": "parser_c",
   "dates_2026": [
-    "05.04.2027",
-    "14.06.2027"
+    "14.06.2027",
+    "05.04.2027"
   ],
   "exam_events": [
     {
@@ -40,9 +40,9 @@
     }
   ],
   "fees": [
-    "250.00 €",
+    "150 €",
     "250 €",
-    "150 €"
+    "250.00 €"
   ],
   "keyword_score": "9/12",
   "strategies_used": [
@@ -51,9 +51,6 @@
   "url_used": "https://www.ihk.de/stuttgart/bildung-schulung-pruefung/pruefungen/dienstleistungen/anmeldung-zum-zertifizierten-verwalter-5619738",
   "from_cache": false,
   "validation_errors": [],
-  "validation_warnings": [
-    "NEUE Termine: 05.04.2027, 14.06.2027",
-    "ENTFERNTE Termine: 08.06.2026, 18.05.2026"
-  ],
-  "timestamp": "2026-12-14T10:02:58.660075"
+  "validation_warnings": [],
+  "timestamp": "2026-12-14T12:28:49.164095"
 }

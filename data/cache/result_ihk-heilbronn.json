@@ -64,8 +64,8 @@
   ],
   "fees": [
     "200,00 €",
-    "120,00 €",
-    "69,00 €"
+    "69,00 €",
+    "120,00 €"
   ],
   "keyword_score": "9/12",
   "strategies_used": [
@@ -78,9 +78,7 @@
   "validation_warnings": [
     "Datum in der Vergangenheit: 22.10.2026",
     "Datum in der Vergangenheit: 23.10.2026",
-    "Event komplett vergangen, entfernt: 22.10.2026, 23.10.2026",
-    "NEUE Termine: 04.02.2027, 05.02.2027, 29.04.2027, 30.04.2027",
-    "ENTFERNTE Termine: 05.03.2026, 06.03.2026, 22.10.2026, 23.04.2026, 23.07.2026, 23.10.2026, 24.04.2026, 24.07.2026, 25.06.2026, 26.06.2026"
+    "Event komplett vergangen, entfernt: 22.10.2026, 23.10.2026"
   ],
-  "timestamp": "2026-12-14T10:04:16.567517"
+  "timestamp": "2026-12-14T12:30:28.563159"
 }

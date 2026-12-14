@@ -8,13 +8,13 @@
   "status": "ok",
   "stage": "parser_c",
   "dates_2026": [
-    "06.10.2027",
-    "30.11.2027",
-    "02.02.2027",
+    "04.10.2027",
     "24.06.2027",
     "23.06.2027",
-    "04.10.2027",
+    "06.10.2027",
+    "30.11.2027",
     "01.12.2027",
+    "02.02.2027",
     "03.02.2027"
   ],
   "exam_events": [
@@ -76,10 +76,10 @@
     }
   ],
   "fees": [
-    "250.00 €",
     "50,00 €",
+    "170 €",
     "250 €",
-    "170 €"
+    "250.00 €"
   ],
   "keyword_score": "10/12",
   "strategies_used": [
@@ -88,9 +88,6 @@
   "url_used": "https://www.ihk.de/freiburg/unternehmen-beraten/gruendung-sicherung/unterrichtungsverfahren-und-sach-fachkundepruefungen/zertifizierter-wohnimmobilienverwalter-6795604",
   "from_cache": false,
   "validation_errors": [],
-  "validation_warnings": [
-    "NEUE Termine: 01.12.2027, 02.02.2027, 03.02.2027, 04.10.2027, 06.10.2027, 23.06.2027, 24.06.2027, 30.11.2027",
-    "ENTFERNTE Termine: 02.12.2026, 03.12.2026, 07.10.2026, 08.10.2026"
-  ],
-  "timestamp": "2026-12-14T10:04:36.828647"
+  "validation_warnings": [],
+  "timestamp": "2026-12-14T12:30:55.040238"
 }

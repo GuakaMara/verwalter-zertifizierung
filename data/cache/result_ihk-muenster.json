@@ -77,15 +77,15 @@
   ],
   "fees": [
     "116 €",
-    "125 €",
-    "166 €",
-    "62 €",
-    "265 €",
     "293 €",
     "160 €",
-    "117 €",
     "100 €",
-    "149 €"
+    "117 €",
+    "125 €",
+    "149 €",
+    "62 €",
+    "166 €",
+    "265 €"
   ],
   "keyword_score": "9/12",
   "strategies_used": [
@@ -95,9 +95,6 @@
   "url_used": "https://www.ihk.de/nordwestfalen/bildung/sach-und-fachkundepruefungen/zertifizierter-verwalter-5334538",
   "from_cache": false,
   "validation_errors": [],
-  "validation_warnings": [
-    "NEUE Termine: 05.03.2027, 05.04.2027, 08.10.2027, 08.11.2027, 11.01.2027, 11.12.2026, 28.05.2027, 28.06.2027",
-    "ENTFERNTE Termine: 06.06.2026, 06.07.2026, 09.10.2026, 09.11.2026, 13.03.2026, 13.04.2026"
-  ],
-  "timestamp": "2026-12-14T10:11:46.221125"
+  "validation_warnings": [],
+  "timestamp": "2026-12-14T12:39:34.429714"
 }

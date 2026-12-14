@@ -68,9 +68,9 @@
     }
   ],
   "fees": [
-    "54 €",
     "170 €",
-    "290 €"
+    "290 €",
+    "54 €"
   ],
   "keyword_score": "11/12",
   "strategies_used": [
@@ -119,9 +119,7 @@
     "Event komplett vergangen, entfernt: 15.04.2026, 17.04.2026, 31.03.2026",
     "Event komplett vergangen, entfernt: 28.05.2026, 29.05.2026, 14.05.2026",
     "Event komplett vergangen, entfernt: 19.08.2026, 21.08.2026, 04.08.2026",
-    "Event komplett vergangen, entfernt: 21.10.2026, 23.10.2026, 06.10.2026",
-    "NEUE Termine: 18.11.2026, 20.11.2026",
-    "ENTFERNTE Termine: 04.08.2026, 06.10.2026, 08.07.2026, 09.09.2026, 15.04.2026, 17.04.2026, 18.02.2026, 19.08.2026, 20.02.2026, 21.08.2026, 21.10.2026, 23.10.2026, 31.03.2026"
+    "Event komplett vergangen, entfernt: 21.10.2026, 23.10.2026, 06.10.2026"
   ],
-  "timestamp": "2026-12-14T10:12:07.087083"
+  "timestamp": "2026-12-14T12:40:01.802673"
 }

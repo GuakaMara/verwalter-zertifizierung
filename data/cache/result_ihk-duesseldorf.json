@@ -9,26 +9,22 @@
   "stage": "parser_a",
   "dates_2026": [
     "05.02.2027",
-    "07.12.2026",
-    "14.09.2026",
     "22.02.2027",
-    "23.11.2026",
     "25.02.2027",
     "29.11.2026"
   ],
   "exam_events": [
     {
       "dates": [
-        "07.12.2026",
-        "23.11.2026"
+        "29.11.2026"
       ],
       "type": "schriftlich",
-      "schriftlich": "07.12.2026",
+      "schriftlich": "29.11.2026",
       "muendlich": null,
-      "anmeldeschluss": "23.11.2026",
+      "anmeldeschluss": null,
       "status": "unknown",
-      "source": "table",
-      "evidence": "07.12.2026 ENDE Januar 2027 14.09.2026 23.11.2026",
+      "source": "section",
+      "evidence": "er Prüfungsteil (voraussichtlich) Anmeldung ab (10.00 Uhr) Anmeldeschluss bis 22.02.2027 25.02.2027 29.11.2026 05.02.2027 Wichtige Informationen: Eine Abmeldung kann nur schriftlich per E-Mail oder üb",
       "confidence": 1.0
     },
     {
@@ -60,10 +56,8 @@
   "from_cache": false,
   "validation_errors": [],
   "validation_warnings": [
-    "Datum in der Vergangenheit: 14.09.2026",
-    "Event komplett vergangen, entfernt: 14.09.2026",
-    "NEUE Termine: 05.02.2027, 22.02.2027, 25.02.2027",
-    "ENTFERNTE Termine: 03.09.2026, 04.05.2026, 07.05.2026, 08.06.2026, 09.03.2026, 10.12.2026, 17.08.2026, 20.04.2026, 23.03.2026, 26.03.2026, 31.08.2026"
+    "NEUE Termine: 29.11.2026",
+    "ENTFERNTE Termine: 07.12.2026, 23.11.2026"
   ],
-  "timestamp": "2026-12-14T10:11:25.765538"
+  "timestamp": "2026-12-14T12:39:07.005849"
 }

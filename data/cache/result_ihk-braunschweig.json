@@ -96,9 +96,9 @@
     }
   ],
   "fees": [
-    "245,00 €",
     "170,00 €",
     "122,50 €",
+    "245,00 €",
     "85,00 €"
   ],
   "keyword_score": "11/12",
@@ -110,9 +110,6 @@
   "url_used": "https://www.ihk.de/braunschweig/aus-und-weiterbildung/weiterbildung/zertifizierter-wohnimmobilienverwalter-5605394",
   "from_cache": false,
   "validation_errors": [],
-  "validation_warnings": [
-    "NEUE Termine: 03.02.2027, 07.04.2027, 09.06.2027, 13.10.2027, 14.12.2027, 25.08.2027",
-    "ENTFERNTE Termine: 01.09.2026, 17.06.2026, 17.11.2026"
-  ],
-  "timestamp": "2026-12-14T10:10:45.774864"
+  "validation_warnings": [],
+  "timestamp": "2026-12-14T12:38:13.055881"
 }

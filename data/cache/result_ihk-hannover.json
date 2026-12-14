@@ -12,16 +12,14 @@
   ],
   "exam_events": [],
   "fees": [
-    "173 €",
-    "317 €"
+    "317 €",
+    "173 €"
   ],
   "keyword_score": "9/12",
   "strategies_used": [],
   "url_used": "https://www.ihk.de/hannover/hauptnavigation/ausbildung-und-weiterbildung/pruefungen-und-unterrichtungen/sach-und-fachkundepruefungen-unterrichtungen/sachkundepruefung-zertifizierter-wohnungsverwalter-5585270",
   "from_cache": false,
   "validation_errors": [],
-  "validation_warnings": [
-    "ENTFERNTE Termine: 02.09.2026, 05.11.2026, 16.10.2026, 22.09.2026"
-  ],
-  "timestamp": "2026-12-14T10:10:25.574774"
+  "validation_warnings": [],
+  "timestamp": "2026-12-14T12:37:46.529351"
 }

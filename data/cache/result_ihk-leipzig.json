@@ -8,8 +8,8 @@
   "status": "ok",
   "stage": "parser_c",
   "dates_2026": [
-    "11.03.2027",
     "26.05.2027",
+    "11.03.2027",
     "15.09.2027"
   ],
   "exam_events": [
@@ -77,9 +77,6 @@
   "url_used": "https://www.leipzig.ihk.de/infos-zu-pruefungen/sach-fachkundepruefungen/zertifizierter-verwalter-nach-26a-weg/",
   "from_cache": false,
   "validation_errors": [],
-  "validation_warnings": [
-    "NEUE Termine: 11.03.2027, 15.09.2027, 26.05.2027, 31.12.2026",
-    "ENTFERNTE Termine: 14.10.2026, 15.07.2026, 23.09.2026, 24.06.2026"
-  ],
-  "timestamp": "2026-12-14T10:14:27.547128"
+  "validation_warnings": [],
+  "timestamp": "2026-12-14T12:43:08.396946"
 }

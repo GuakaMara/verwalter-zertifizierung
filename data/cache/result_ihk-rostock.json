@@ -8,54 +8,62 @@
   "status": "ok",
   "stage": "parser_a",
   "dates_2026": [
-    "20.10.2026",
-    "21.07.2026",
-    "21.10.2026",
-    "22.07.2026",
-    "28.04.2026",
-    "29.04.2026"
+    "20.07.2027",
+    "26.01.2027",
+    "26.10.2027",
+    "29.04.2027"
   ],
   "exam_events": [
     {
       "dates": [
-        "28.04.2026",
-        "29.04.2026"
+        "26.01.2027"
       ],
-      "type": "combined",
-      "schriftlich": "28.04.2026",
-      "muendlich": "29.04.2026",
+      "type": "exam_date",
+      "schriftlich": null,
+      "muendlich": null,
       "anmeldeschluss": null,
       "status": "unknown",
       "source": "section",
-      "evidence": "Prüfung zum zertifizierten WEG-Verwalter April 2026 | 28. - 29. April 2026",
+      "evidence": "Prüfung zum zertifizierten WEG-Verwalter Januar 2027 | 26. Januar 2027",
       "confidence": 1.0
     },
     {
       "dates": [
-        "21.07.2026",
-        "22.07.2026"
+        "29.04.2027"
       ],
-      "type": "combined",
-      "schriftlich": "21.07.2026",
-      "muendlich": "22.07.2026",
+      "type": "exam_date",
+      "schriftlich": null,
+      "muendlich": null,
       "anmeldeschluss": null,
       "status": "unknown",
       "source": "section",
-      "evidence": "Prüfung zum zertifizierten WEG-Verwalter Juli 2026 | 21. - 22. Juli 2026",
+      "evidence": "Prüfung zum zertifizierten WEG-Verwalter April 2027 | 29. April 2027",
       "confidence": 1.0
     },
     {
       "dates": [
-        "20.10.2026",
-        "21.10.2026"
+        "20.07.2027"
       ],
-      "type": "combined",
-      "schriftlich": "20.10.2026",
-      "muendlich": "21.10.2026",
+      "type": "exam_date",
+      "schriftlich": null,
+      "muendlich": null,
       "anmeldeschluss": null,
       "status": "unknown",
       "source": "section",
-      "evidence": "Prüfung zum zertifizierten WEG-Verwalter Oktober 2026 | 20. - 21. Oktober 2026",
+      "evidence": "Prüfung zum zertifizierten WEG-Verwalter Juli 2027 | 20. Juli 2027",
+      "confidence": 1.0
+    },
+    {
+      "dates": [
+        "26.10.2027"
+      ],
+      "type": "exam_date",
+      "schriftlich": null,
+      "muendlich": null,
+      "anmeldeschluss": null,
+      "status": "unknown",
+      "source": "section",
+      "evidence": "Prüfung zum zertifizierten WEG-Verwalter Oktober 2027 | 26. Oktober 2027",
       "confidence": 1.0
     }
   ],
@@ -71,16 +79,8 @@
   "from_cache": false,
   "validation_errors": [],
   "validation_warnings": [
-    "Datum in der Vergangenheit: 28.04.2026",
-    "Datum in der Vergangenheit: 29.04.2026",
-    "Datum in der Vergangenheit: 21.07.2026",
-    "Datum in der Vergangenheit: 22.07.2026",
-    "Datum in der Vergangenheit: 20.10.2026",
-    "Datum in der Vergangenheit: 21.10.2026",
-    "Event komplett vergangen, entfernt: 28.04.2026, 29.04.2026",
-    "Event komplett vergangen, entfernt: 21.07.2026, 22.07.2026",
-    "Event komplett vergangen, entfernt: 20.10.2026, 21.10.2026",
+    "NEUE Termine: 20.07.2027, 26.01.2027, 26.10.2027, 29.04.2027",
     "ENTFERNTE Termine: 20.10.2026, 21.07.2026, 21.10.2026, 22.07.2026, 28.04.2026, 29.04.2026"
   ],
-  "timestamp": "2026-12-14T10:10:05.048258"
+  "timestamp": "2026-12-14T12:36:53.284901"
 }

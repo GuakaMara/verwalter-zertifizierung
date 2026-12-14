@@ -1,0 +1,71 @@
+{
+  "id": "ihk-schwerin",
+  "name": "IHK zu Schwerin",
+  "city": "Schwerin",
+  "lat": 53.6355,
+  "lon": 11.4015,
+  "availability": "online",
+  "status": "ok",
+  "stage": "parser_a",
+  "dates_2026": [
+    "02.07.2026",
+    "03.07.2026",
+    "03.12.2026",
+    "04.12.2026",
+    "08.10.2026",
+    "09.10.2026",
+    "12.03.2026",
+    "21.05.2026",
+    "22.10.2026",
+    "23.04.2026",
+    "24.04.2026",
+    "27.08.2026"
+  ],
+  "exam_events": [
+    {
+      "dates": [
+        "03.12.2026",
+        "04.12.2026"
+      ],
+      "type": "combined",
+      "schriftlich": "03.12.2026",
+      "muendlich": "04.12.2026",
+      "anmeldeschluss": "22.10.2026",
+      "status": "unknown",
+      "source": "table",
+      "evidence": "03.12.2026 04.12.2026 22.10.2026",
+      "confidence": 1.0
+    }
+  ],
+  "fees": [],
+  "keyword_score": "10/12",
+  "strategies_used": [
+    "table",
+    "section"
+  ],
+  "url_used": "https://www.ihk.de/schwerin/bildung/sachkundepruefungen-und-unterrichtungsverfahren/zertifizierter-verwalter-weg-5431848",
+  "from_cache": false,
+  "validation_errors": [],
+  "validation_warnings": [
+    "Datum in der Vergangenheit: 23.04.2026",
+    "Datum in der Vergangenheit: 24.04.2026",
+    "Datum in der Vergangenheit: 12.03.2026",
+    "Datum in der Vergangenheit: 23.04.2026",
+    "Datum in der Vergangenheit: 24.04.2026",
+    "Datum in der Vergangenheit: 21.05.2026",
+    "Datum in der Vergangenheit: 02.07.2026",
+    "Datum in der Vergangenheit: 03.07.2026",
+    "Datum in der Vergangenheit: 21.05.2026",
+    "Datum in der Vergangenheit: 08.10.2026",
+    "Datum in der Vergangenheit: 09.10.2026",
+    "Datum in der Vergangenheit: 27.08.2026",
+    "Datum in der Vergangenheit: 08.10.2026",
+    "Datum in der Vergangenheit: 09.10.2026",
+    "Datum in der Vergangenheit: 22.10.2026",
+    "Datum in der Vergangenheit: 22.10.2026",
+    "Event komplett vergangen, entfernt: 23.04.2026, 24.04.2026, 12.03.2026",
+    "Event komplett vergangen, entfernt: 02.07.2026, 03.07.2026, 21.05.2026",
+    "Event komplett vergangen, entfernt: 08.10.2026, 09.10.2026, 27.08.2026"
+  ],
+  "timestamp": "2026-12-14T12:37:19.967357"
+}

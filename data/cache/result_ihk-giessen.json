@@ -78,8 +78,8 @@
     }
   ],
   "fees": [
-    "200,00 €",
     "285,00 €",
+    "200,00 €",
     "850 €"
   ],
   "keyword_score": "9/12",
@@ -90,9 +90,6 @@
   "url_used": "https://www.ihk.de/giessen-friedberg/geschaeftsbereiche/recht-und-steuern/recht/versicherungsvermittlerrichtlinie/ihk-zertifizierung-fuer-wohnimmobilienverwalter-5266286",
   "from_cache": false,
   "validation_errors": [],
-  "validation_warnings": [
-    "NEUE Termine: 02.03.2027, 04.05.2027, 06.04.2027, 09.03.2027, 14.04.2027, 16.02.2027, 17.03.2027, 19.03.2027",
-    "ENTFERNTE Termine: 09.06.2026, 12.03.2026, 16.06.2026, 19.03.2026"
-  ],
-  "timestamp": "2026-12-14T10:09:10.247323"
+  "validation_warnings": [],
+  "timestamp": "2026-12-14T12:35:58.118164"
 }

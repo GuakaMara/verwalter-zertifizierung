@@ -72,9 +72,6 @@
   "url_used": "https://www.ihk.de/pfalz/infrastruktur-und-digitale-wirtschaft/sach-und-fachkundepruefungen-unterrichtungen/sachkundepruefung-zertifizierte-weg-verwalter-5970104",
   "from_cache": false,
   "validation_errors": [],
-  "validation_warnings": [
-    "NEUE Termine: 02.03.2027, 03.03.2027, 15.06.2027, 16.06.2027, 19.01.2027, 20.01.2027",
-    "ENTFERNTE Termine: 05.05.2026, 06.05.2026, 09.06.2026, 10.06.2026, 24.03.2026, 25.03.2026"
-  ],
-  "timestamp": "2026-12-14T10:13:47.518428"
+  "validation_warnings": [],
+  "timestamp": "2026-12-14T12:42:15.097941"
 }

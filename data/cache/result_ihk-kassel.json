@@ -33,9 +33,6 @@
   "url_used": "https://www.ihk.de/kassel-marburg/hauptnavigation/gruendung/branchen-a-bis-z/pruefung-zum-zertifizierten-verwalter-5711706",
   "from_cache": false,
   "validation_errors": [],
-  "validation_warnings": [
-    "NEUE Termine: 26.04.2027",
-    "ENTFERNTE Termine: 20.07.2026, 29.06.2026"
-  ],
-  "timestamp": "2026-12-14T10:08:05.867726"
+  "validation_warnings": [],
+  "timestamp": "2026-12-14T12:34:46.686363"
 }
