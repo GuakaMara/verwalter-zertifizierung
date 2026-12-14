@@ -1,14 +1,14 @@
 {
-  "timestamp": "2026-12-14T12:28:20.253395",
-  "duration_note": "~26s delay between requests",
+  "timestamp": "2026-12-14T22:45:48.210677",
+  "duration_note": "~9s delay between requests",
   "summary": {
     "last_update": "14.12.2026",
-    "last_update_iso": "2026-12-14T12:28:20.253395",
+    "last_update_iso": "2026-12-14T22:45:48.210677",
     "total_ihks": 79,
-    "ihks_with_data": 32,
-    "total_events": 125,
+    "ihks_with_data": 39,
+    "total_events": 160,
     "failed": 0,
-    "skipped": 47
+    "skipped": 40
   },
   "successful": [
     {
@@ -26,7 +26,7 @@
     {
       "id": "ihk-karlsruhe",
       "name": "IHK Karlsruhe",
-      "events": 3,
+      "events": 4,
       "stage": "parser_a"
     },
     {
@@ -38,8 +38,8 @@
     {
       "id": "ihk-heilbronn",
       "name": "IHK Heilbronn-Franken",
-      "events": 3,
-      "stage": "parser_a"
+      "events": 7,
+      "stage": "parser_c"
     },
     {
       "id": "ihk-freiburg",
@@ -50,8 +50,14 @@
     {
       "id": "ihk-muenchen",
       "name": "IHK für München und Oberbayern",
-      "events": 3,
+      "events": 4,
       "stage": "parser_a"
+    },
+    {
+      "id": "ihk-nuernberg",
+      "name": "IHK Nürnberg für Mittelfranken",
+      "events": 6,
+      "stage": "manual"
     },
     {
       "id": "ihk-augsburg",
@@ -60,16 +66,34 @@
       "stage": "parser_a"
     },
     {
+      "id": "ihk-regensburg",
+      "name": "IHK Regensburg für Oberpfalz/Kelheim",
+      "events": 5,
+      "stage": "parser_c"
+    },
+    {
       "id": "ihk-passau",
       "name": "IHK für Niederbayern in Passau",
       "events": 7,
       "stage": "parser_a"
     },
     {
+      "id": "ihk-coburg",
+      "name": "IHK zu Coburg",
+      "events": 4,
+      "stage": "parser_a"
+    },
+    {
       "id": "ihk-berlin",
       "name": "IHK zu Berlin",
-      "events": 6,
+      "events": 7,
       "stage": "parser_a"
+    },
+    {
+      "id": "ihk-bremen",
+      "name": "Handelskammer Bremen",
+      "events": 2,
+      "stage": "parser_c"
     },
     {
       "id": "ihk-hamburg",
@@ -92,7 +116,7 @@
     {
       "id": "ihk-giessen",
       "name": "IHK Gießen-Friedberg",
-      "events": 4,
+      "events": 2,
       "stage": "parser_a"
     },
     {
@@ -114,10 +138,16 @@
       "stage": "parser_a"
     },
     {
+      "id": "ihk-neubrandenburg",
+      "name": "IHK zu Neubrandenburg",
+      "events": 2,
+      "stage": "parser_c"
+    },
+    {
       "id": "ihk-hannover",
       "name": "IHK Hannover",
-      "events": 0,
-      "stage": "parser_a"
+      "events": 5,
+      "stage": "parser_c"
     },
     {
       "id": "ihk-braunschweig",
@@ -134,7 +164,7 @@
     {
       "id": "ihk-duesseldorf",
       "name": "IHK zu Düsseldorf",
-      "events": 2,
+      "events": 1,
       "stage": "parser_a"
     },
     {
@@ -164,7 +194,7 @@
     {
       "id": "ihk-hagen",
       "name": "Südwestfälische IHK zu Hagen",
-      "events": 9,
+      "events": 7,
       "stage": "parser_a"
     },
     {
@@ -196,6 +226,18 @@
       "name": "IHK zu Leipzig",
       "events": 4,
       "stage": "parser_c"
+    },
+    {
+      "id": "ihk-magdeburg",
+      "name": "IHK Magdeburg",
+      "events": 3,
+      "stage": "parser_c"
+    },
+    {
+      "id": "ihk-kiel",
+      "name": "IHK zu Kiel",
+      "events": 6,
+      "stage": "parser_a"
     },
     {
       "id": "ihk-gera",
@@ -237,23 +279,8 @@
       "reason": "refers_to"
     },
     {
-      "id": "ihk-nuernberg",
-      "name": "IHK Nürnberg für Mittelfranken",
-      "reason": "on_request"
-    },
-    {
       "id": "ihk-bayreuth",
       "name": "IHK für Oberfranken Bayreuth",
-      "reason": "on_request"
-    },
-    {
-      "id": "ihk-regensburg",
-      "name": "IHK Regensburg für Oberpfalz/Kelheim",
-      "reason": "on_request"
-    },
-    {
-      "id": "ihk-coburg",
-      "name": "IHK zu Coburg",
       "reason": "on_request"
     },
     {
@@ -280,11 +307,6 @@
       "id": "ihk-frankfurt-oder",
       "name": "IHK Ostbrandenburg",
       "reason": "refers_to"
-    },
-    {
-      "id": "ihk-bremen",
-      "name": "Handelskammer Bremen",
-      "reason": "on_request"
     },
     {
       "id": "ihk-darmstadt",
@@ -315,11 +337,6 @@
       "id": "ihk-limburg",
       "name": "IHK Limburg",
       "reason": "refers_to"
-    },
-    {
-      "id": "ihk-neubrandenburg",
-      "name": "IHK zu Neubrandenburg",
-      "reason": "on_request"
     },
     {
       "id": "ihk-oldenburg",
@@ -407,19 +424,9 @@
       "reason": "refers_to"
     },
     {
-      "id": "ihk-magdeburg",
-      "name": "IHK Magdeburg",
-      "reason": "on_request"
-    },
-    {
       "id": "ihk-halle",
       "name": "IHK Halle-Dessau",
       "reason": "refers_to"
-    },
-    {
-      "id": "ihk-kiel",
-      "name": "IHK zu Kiel",
-      "reason": "on_request"
     },
     {
       "id": "ihk-luebeck",
