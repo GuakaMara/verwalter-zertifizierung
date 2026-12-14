@@ -245,6 +245,7 @@ def build_entries(exam_data, registry):
                 "fee": src["fee"],
                 "lat": round(ref_lat, 4),
                 "lon": round(ref_lon, 4),
+                "via": src["ihk"],  # Prüfung findet bei dieser Kammer statt
                 "_ihk_id": ref_id,
             })
 
@@ -294,7 +295,9 @@ def entry_to_js(e):
         f'state:{val(e["state"])},'
         f'fee:{e["fee"]},'
         f'lat:{val(e["lat"])},'
-        f'lon:{val(e["lon"])}}}'
+        f'lon:{val(e["lon"])}'
+        + (f',via:{val(e["via"])}' if e.get("via") else "")
+        + "}"
     )
 
 

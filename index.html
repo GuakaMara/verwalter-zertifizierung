@@ -33,7 +33,34 @@
     }
   }
   </script>
-  <style>body{margin:0;padding:0;}</style>
+  <style>body{margin:0;padding:0;}
+/* Layout: Prüfungstermine zuerst. News rechts daneben (breit) bzw. darunter (schmal). */
+#root>div{display:flex;flex-direction:column}
+#root>div>nav{order:1}
+#root>div>header{order:2}
+#root #termine{order:3;width:100%;box-sizing:border-box}
+#root #news{order:4;display:block!important}
+#root>div>section:not(#news):not(#termine){order:5}
+#root>div>footer{order:6;width:100%;box-sizing:border-box}
+#termine>h2{display:none}
+@media(max-width:640px){
+  #root>div>header>div:last-child{padding-top:26px!important;padding-bottom:22px!important}
+}
+@media(min-width:1100px){
+  #root>div{display:grid;grid-template-columns:minmax(24px,1fr) minmax(0,660px) minmax(0,380px) minmax(24px,1fr);column-gap:28px;align-items:start}
+  #root>div>nav,#root>div>header,#root>div>section:not(#news):not(#termine),#root>div>footer{grid-column:1/-1}
+  #root>div>nav{grid-row:1}
+  #root>div>header{grid-row:2}
+  #root #termine{grid-column:2;grid-row:3;max-width:none!important;margin:0!important;padding:28px 0!important}
+  #root #news{grid-column:3;grid-row:3;background:transparent!important;border-bottom:0!important}
+  #root #news>div{max-width:none!important;padding:28px 0!important}
+  #root #news h2{font-size:19px!important;margin-bottom:14px!important}
+  #root #news div[style*="background-image"]{height:120px!important}
+  #root>div>section:not(#news):not(#termine){grid-row:4}
+  #root>div>footer{grid-row:5;justify-self:center}
+  #root>div>header>div:last-child,#root>div>nav>div{max-width:1068px!important}
+}
+</style>
   <script type="module" crossorigin src="/assets/index-EXWOLlBA.js"></script>
 </head>
 <body>
