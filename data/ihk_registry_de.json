@@ -167,10 +167,10 @@
     "state": "Bayern",
     "lat": 49.4521,
     "lon": 11.0767,
-    "availability": "on_request",
-    "parser": "A",
+    "availability": "pdf",
+    "parser": "B",
     "url": "https://www.ihk-nuernberg.de/weiterbildung/sach-und-fachkundepruefungen/pruefung-zertifizierter-verwalter",
-    "notes": "JS-schwere Seite, nicht statisch scrape-bar. Kontakt: 0911 1335-2335"
+    "notes": "Termine stehen nur im PDF-Anmeldeformular, das auf der Seite verlinkt ist (Dateiname enthält das Jahr, daher automatische PDF-Suche). Geprüft 14.12.2026: 6 Termine 2027."
   },
   {
     "id": "ihk-augsburg",
@@ -307,11 +307,12 @@
     "state": "Bremen",
     "lat": 53.0793,
     "lon": 8.8017,
-    "availability": "on_request",
-    "parser": "A",
+    "availability": "online_js",
+    "parser": "C",
     "url": "https://www.ihk.de/bremen-bremerhaven/bilden-qualifizieren/sachkundepruefungen/zertifizierter-verwalter-5089098",
-    "notes": "Anmeldung über Online-Formular, aber keine Termine online sichtbar. Kontakt für Termine.",
-    "contact": "Kerstin Heitmann, 0421 3637-273; Jörg Albertzard, 0421 3637-275"
+    "notes": "Termine nur im Lux-Portal (als iframe auf der Anmeldeseite). Geprüft 14.12.2026: 2 Termine 2027.",
+    "contact": "Kerstin Heitmann, 0421 3637-273; Jörg Albertzard, 0421 3637-275",
+    "lux_url": "https://eoa2.bildung1.gfi.ihk.de/kammer/bremen/anmeldung/weg"
   },
   {
     "id": "ihk-hamburg",
@@ -887,12 +888,13 @@
     "state": "Sachsen-Anhalt",
     "lat": 52.1205,
     "lon": 11.6276,
-    "availability": "on_request",
-    "parser": "A",
+    "availability": "online_js",
+    "parser": "C",
     "url": "https://www.ihk.de/magdeburg/bildung/pruefungen/sonstige-pruefungen/pruefungsanmeldung-weg-6012362",
     "fee": "370 €",
-    "notes": "Prüfung wird angeboten, Termine nicht öffentlich sichtbar. Vorbereitungskurs über IHK Bildungsakademie.",
-    "contact": "Birgit Ferner (Bildungsakademie), 0391 50548-293, birgit.ferner@ibamd.de"
+    "notes": "Termine nur im Lux-Portal (iframe). Pool-Termin 2099 wird ignoriert. Geprüft 14.12.2026: 3 Termine 2027.",
+    "contact": "Birgit Ferner (Bildungsakademie), 0391 50548-293, birgit.ferner@ibamd.de",
+    "lux_url": "https://eoa2.bildung1.gfi.ihk.de/kammer/magdeburg/anmeldung/WEG"
   },
   {
     "id": "ihk-halle",

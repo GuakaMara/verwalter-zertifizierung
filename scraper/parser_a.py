@@ -85,7 +85,7 @@ COL_SCHRIFTLICH = re.compile(r"schriftlich|schriftl|written", re.IGNORECASE)
 COL_MUENDLICH = re.compile(r"m[üu]ndlich|praktisch|oral", re.IGNORECASE)
 COL_DEADLINE = re.compile(r"anmelde|frist|deadline|schluss", re.IGNORECASE)
 COL_DATE = re.compile(r"termin|datum|date|pr[üu]fung", re.IGNORECASE)
-COL_STATUS = re.compile(r"status|verf[üu]gbar|plätze|anmerkung|hinweis", re.IGNORECASE)
+COL_STATUS = re.compile(r"status|verf[üu]gbar|plätze|anmerkung|bemerkung|hinweis", re.IGNORECASE)
 
 # Max days between dates in the same exam cycle
 MAX_CYCLE_GAP = 30
@@ -421,8 +421,28 @@ def _extract_with_columns(cells, col_map, row_text):
             all_dates.extend(d["date"] for d in dates_2026)
         elif role == "date" and dates_2026:
             all_dates.extend(d["date"] for d in dates_2026)
+            # Spalte "Termin"/"Prüfung" ohne eigene Schriftlich-Spalte:
+            # das Datum ist der (schriftliche) Prüfungstermin.
+            if "schriftlich" not in col_map and not event.schriftlich:
+                event.schriftlich = dates_2026[0]["date"]
         elif role == "status":
             _detect_status(event, cell_text)
+
+    # Mündlicher Termin in einer Bemerkungs-/Freitextspalte,
+    # z.B. "mündl. Prüfung voraussichtlich 26.01.2027"
+    if not event.muendlich:
+        mapped = {idx for role, idx in col_map.items() if role != "status"}
+        for i, cell in enumerate(cells):
+            if i in mapped:
+                continue
+            txt = cell.get_text(separator=" ", strip=True)
+            m = re.search(r"m[üu]ndl\w*\.?\D{0,60}?(\d{1,2}\.\d{1,2}\.\d{4})", txt, re.IGNORECASE)
+            if m:
+                found = [d for d in extract_all_dates(m.group(1)) if d["year"] in VALID_YEARS]
+                if found:
+                    event.muendlich = found[0]["date"]
+                    all_dates.append(found[0]["date"])
+                    break
 
     event.dates = list(dict.fromkeys(all_dates))
 
@@ -833,6 +853,13 @@ def _is_duplicate(new_event, existing_events):
     """Check if new event overlaps significantly with existing ones."""
     new_dates = set(new_event.dates if isinstance(new_event, ExamEvent) else new_event.get("dates", []))
     if not new_dates:
+        return True
+    # Alle Daten bereits durch frühere (strukturiertere) Events abgedeckt:
+    # dann ist das neue Event nur eine falsch gruppierte Wiederholung.
+    covered = set()
+    for existing in existing_events:
+        covered.update(existing.dates if isinstance(existing, ExamEvent) else existing.get("dates", []))
+    if covered and new_dates.issubset(covered):
         return True
     for existing in existing_events:
         existing_dates = set(existing.dates if isinstance(existing, ExamEvent) else existing.get("dates", []))

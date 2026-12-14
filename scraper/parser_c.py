@@ -40,6 +40,7 @@ def parse(url: str, ihk_id: str, wait_seconds: int = 5, verbose: bool = True, lu
 
     rendered_html = None
     lux_navigated = False
+    api_payloads = []
 
     try:
         with sync_playwright() as p:
@@ -49,6 +50,17 @@ def parse(url: str, ihk_id: str, wait_seconds: int = 5, verbose: bool = True, lu
                 locale="de-DE",
             )
             page = context.new_page()
+
+            # Lux-Portal liefert die Termine als JSON (…/Durchfuehrungen).
+            # Diese Antworten mitschneiden: genauer als der gerenderte Text
+            # (Anmeldefrist, freie Plätze, kein Zeitzonen-Versatz).
+            def _on_response(resp):
+                try:
+                    if "/Durchfuehrungen" in resp.url and resp.status == 200:
+                        api_payloads.append(resp.json())
+                except Exception:
+                    pass
+            page.on("response", _on_response)
 
             # Step 1: Try loading main page (may timeout — that's OK if we have lux_url)
             main_page_loaded = False
@@ -127,7 +139,9 @@ def parse(url: str, ihk_id: str, wait_seconds: int = 5, verbose: bool = True, lu
 
     # Always run both extractors, then merge
     parser_a_result = parser_a.parse(rendered_html, ihk_id, url)
-    lux_events = _extract_lux_dates(rendered_html, verbose) if lux_navigated else []
+    lux_events = _events_from_lux_api(api_payloads, verbose)
+    if not lux_events:
+        lux_events = _extract_lux_dates(rendered_html, verbose) if lux_navigated else []
 
     # Merge: Lux has precise schr/mdl, Parser A has fees/keywords/status
     if lux_events:
@@ -323,6 +337,90 @@ def _try_lux_portal(page, verbose=True) -> bool:
         if verbose:
             print(f"   ⚠️  Lux-Navigation fehlgeschlagen: {str(e)[:100]}")
         return False
+
+
+def _events_from_lux_api(payloads: list, verbose: bool = True) -> list:
+    """
+    Build exam events from the Lux portal JSON API (…/Durchfuehrungen).
+
+    Each entry looks like:
+      {"datum": "2027-01-15", "anmeldefrist": "2026-12-26T22:59:59Z",
+       "anmeldungMoeglich": true, "freiePlaetze": 2, "pooltermin": false,
+       "zusatzinfoOnlineanmeldung": "Die mündliche Prüfung findet am 21.01.2027 statt"}
+    """
+    from datetime import datetime, timezone
+    try:
+        from zoneinfo import ZoneInfo
+        berlin = ZoneInfo("Europe/Berlin")
+    except Exception:
+        berlin = None
+
+    events = []
+    seen = set()
+    for payload in payloads:
+        groups = payload if isinstance(payload, list) else [payload]
+        for group in groups:
+            if not isinstance(group, dict):
+                continue
+            for d in group.get("durchfuehrungen") or []:
+                try:
+                    datum = d.get("datum") or ""
+                    y, mo, da = datum[:10].split("-")
+                except Exception:
+                    continue
+                if y not in VALID_YEARS or d.get("pooltermin") or d.get("durchfuehrungBeendet"):
+                    continue
+                schr = f"{da}.{mo}.{y}"
+
+                # Mündlicher Termin aus dem Zusatztext ("mündlich 17.02." / "… am 21.01.2027 …")
+                mdl = None
+                info = d.get("zusatzinfoOnlineanmeldung") or ""
+                m = re.search(r"m[uü]ndlich\D{0,60}?(\d{1,2})\.\s?(\d{1,2})\.\s?(\d{4})?", info, re.IGNORECASE)
+                if m:
+                    md, mm, my = int(m.group(1)), int(m.group(2)), m.group(3)
+                    if not my:
+                        # Ohne Jahr: gleiches Jahr wie schriftlich, bei Jahreswechsel das Folgejahr
+                        my = str(int(y) + 1) if mm < int(mo) else y
+                    if 1 <= md <= 31 and 1 <= mm <= 12:
+                        mdl = f"{md:02d}.{mm:02d}.{my}"
+
+                # Anmeldefrist: UTC-Zeitstempel → Datum in deutscher Zeit
+                frist = None
+                raw = d.get("anmeldefrist")
+                if raw:
+                    try:
+                        dt = datetime.strptime(raw[:19], "%Y-%m-%dT%H:%M:%S").replace(tzinfo=timezone.utc)
+                        if berlin:
+                            dt = dt.astimezone(berlin)
+                        frist = dt.strftime("%d.%m.%Y")
+                    except Exception:
+                        frist = None
+
+                if d.get("freiePlaetze") == 0:
+                    status = "ausgebucht"
+                elif d.get("anmeldungMoeglich"):
+                    status = "anmeldung_moeglich"
+                else:
+                    status = "unknown"
+
+                key = (schr, mdl)
+                if key in seen:
+                    continue
+                seen.add(key)
+                events.append(ExamEvent(
+                    dates=[x for x in (schr, mdl, frist) if x],
+                    type="combined" if mdl else "exam_date",
+                    schriftlich=schr,
+                    muendlich=mdl,
+                    anmeldeschluss=frist,
+                    status=status,
+                    source="lux_api",
+                    evidence=f"{d.get('name', '')} | {info}"[:300],
+                ))
+
+    if verbose and events:
+        print(f"   🎯 Lux-API: {len(events)} Termine gefunden")
+    return events
 
 
 def _extract_lux_dates(html: str, verbose: bool = True) -> list:
