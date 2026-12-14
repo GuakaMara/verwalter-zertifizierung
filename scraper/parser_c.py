@@ -72,6 +72,14 @@ def parse(url: str, ihk_id: str, wait_seconds: int = 5, verbose: bool = True, lu
                 if verbose:
                     print(f"   ⚠️  Hauptseite Timeout — versuche Alternativen...")
 
+            # Hauptseite merken, falls später zum Portal navigiert wird
+            main_html = ""
+            if main_page_loaded:
+                try:
+                    main_html = page.content()
+                except Exception:
+                    main_html = ""
+
             # Step 2: If main page loaded, try Lux detection (iframes, page content)
             lux_navigated = False
             if main_page_loaded:
@@ -115,8 +123,17 @@ def parse(url: str, ihk_id: str, wait_seconds: int = 5, verbose: bool = True, lu
                     if verbose:
                         print(f"   ⚠️  Lux-URL Timeout: {str(e)[:80]}")
 
+            # Step 3b: Lux-Portal direkt über seine JSON-Schnittstelle abfragen
+            # (unabhängig vom Durchklicken; eigener Tab, damit die Hauptseite bleibt)
+            if lux_url:
+                payloads = _fetch_lux_api(context, lux_url, verbose)
+                if payloads:
+                    api_payloads.extend(payloads)
+
             # Step 4: Collect all rendered HTML (main page + iframes)
             rendered_html = page.content()
+            if main_html and main_html not in rendered_html:
+                rendered_html = main_html + "\n<!-- LUX -->\n" + rendered_html
             for frame in page.frames:
                 if frame != page.main_frame:
                     try:
@@ -339,6 +356,58 @@ def _try_lux_portal(page, verbose=True) -> bool:
         return False
 
 
+_LUX_API_JS = """
+async ([slug, exam]) => {
+  const J = async (u) => { try { const r = await fetch(u); if (!r.ok) return null; return await r.json(); } catch (e) { return null; } };
+  const base = `/fb/api/Elvis/${slug}`;
+  const ps = (await J(`${base}/Pruefungen`)) || [];
+  const keys = (p) => [(p.slug || ''), (p.kuerzel || '')].map(x => String(x).toLowerCase());
+  let hit = ps.filter(p => keys(p).includes(exam.toLowerCase()));
+  if (!hit.length) hit = ps.filter(p => /zertifiziert\\w*\\s+(wohnungs|wohnimmobilien)?verwalter|26a/i.test(p.name || ''));
+  const out = [];
+  for (const p of hit) {
+    const vs = (await J(`${base}/Pruefung/${p.id}/Varianten`)) || [];
+    const full = vs.filter(v => !/wiederhol|wdh|(^|[_\\s])m(\\s|$)|m[üu]ndl/i.test((v.name || '') + ' ' + (v.kuerzel || '')));
+    for (const v of (full.length ? full : vs.slice(0, 1))) {
+      const d = await J(`${base}/Pruefung/${p.id}/Variante/${v.id}/Durchfuehrungen?anmeldungMode=SINGLE`);
+      if (d) out.push(d);
+    }
+  }
+  return out;
+}
+"""
+
+
+def _fetch_lux_api(context, lux_url: str, verbose: bool = True) -> list:
+    """
+    Fragt die JSON-Schnittstelle des Lux-Portals direkt ab:
+    Pruefungen → Varianten (ohne Wiederholung/nur mündlich) → Durchfuehrungen.
+    """
+    m = re.search(r"/kammer/([^/]+)/anmeldung/([^/?#]+)", lux_url)
+    if not m:
+        return []
+    slug, exam = m.group(1), m.group(2)
+    api_page = None
+    try:
+        api_page = context.new_page()
+        api_page.goto(lux_url, wait_until="domcontentloaded", timeout=30000)
+        payloads = api_page.evaluate(_LUX_API_JS, [slug, exam]) or []
+        if verbose:
+            n = sum(len(g.get("durchfuehrungen") or []) for pl in payloads for g in (pl if isinstance(pl, list) else [pl]) if isinstance(g, dict))
+            print(f"   🔌 Lux-API direkt: {len(payloads)} Variante(n), {n} Durchführung(en)")
+        return payloads
+    except Exception as e:
+        if verbose:
+            print(f"   ⚠️  Lux-API direkt fehlgeschlagen: {str(e)[:100]}")
+        return []
+    finally:
+        try:
+            if api_page:
+                api_page.close()
+        except Exception:
+            pass
+
+
 def _events_from_lux_api(payloads: list, verbose: bool = True) -> list:
     """
     Build exam events from the Lux portal JSON API (…/Durchfuehrungen).
@@ -375,7 +444,11 @@ def _events_from_lux_api(payloads: list, verbose: bool = True) -> list:
                 # Mündlicher Termin aus dem Zusatztext ("mündlich 17.02." / "… am 21.01.2027 …")
                 mdl = None
                 info = d.get("zusatzinfoOnlineanmeldung") or ""
-                m = re.search(r"m[uü]ndlich\D{0,60}?(\d{1,2})\.\s?(\d{1,2})\.\s?(\d{4})?", info, re.IGNORECASE)
+                lab = re.search(r"m[uü]ndl", info, re.IGNORECASE)
+                if lab:
+                    # Volles Datum (auch "25. Februar 2027", Bereiche, zweistellige Jahre)
+                    mdl = parser_a._first_date_in(info[lab.start():])
+                m = None if mdl else re.search(r"m[uü]ndl\w*\D{0,60}?(\d{1,2})\.\s?(\d{1,2})\.\s?(\d{4})?", info, re.IGNORECASE)
                 if m:
                     md, mm, my = int(m.group(1)), int(m.group(2)), m.group(3)
                     if not my:

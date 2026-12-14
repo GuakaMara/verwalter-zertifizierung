@@ -64,9 +64,11 @@
     "state": "Baden-Württemberg",
     "lat": 49.1427,
     "lon": 9.2109,
-    "availability": "online",
-    "parser": "A",
-    "url": "https://www.ihk.de/heilbronn-franken/produktmarken/branchen/gewerbeportal/immobilien/wohnimmobilienverwalter/einfuehrung-zertifizierter-verwalter-6049444"
+    "availability": "online_js",
+    "parser": "C",
+    "url": "https://www.ihk.de/heilbronn-franken/produktmarken/branchen/gewerbeportal/immobilien/wohnimmobilienverwalter/einfuehrung-zertifizierter-verwalter-6049444",
+    "lux_url": "https://eoa2.bildung1.gfi.ihk.de/kammer/heilbronn-franken/anmeldung/weg",
+    "notes": "Tabelle auf der Seite zeigt nur die nächsten Termine, das Lux-Portal weitere. Beide Quellen werden zusammengeführt. Geprüft 14.12.2026."
   },
   {
     "id": "ihk-freiburg",
@@ -237,10 +239,11 @@
     "state": "Bayern",
     "lat": 49.0134,
     "lon": 12.1016,
-    "availability": "on_request",
-    "parser": "A",
-    "url": "https://www.ihk.de/regensburg/branchen/immobilienverwalter-und-makler/zertifizierter-wohnimmobilienverwalter-5437204",
-    "notes": "Info-Seite ohne konkrete Termine. Anmeldung via Online-Formular."
+    "availability": "online_js",
+    "parser": "C",
+    "url": "https://www.ihk.de/regensburg/branchen/immobilienverwalter-und-makler/hinweisseite-zertifizierter-verwalter-6535242",
+    "notes": "Termine nur im Lux-Portal. Geprüft 14.12.2026: 5 Termine 2027, mündlich voraussichtlich am gleichen Tag.",
+    "lux_url": "https://eoa2.bildung1.gfi.ihk.de/kammer/regensburg/anmeldung/weg"
   },
   {
     "id": "ihk-passau",
@@ -519,11 +522,12 @@
     "state": "Mecklenburg-Vorpommern",
     "lat": 53.5574,
     "lon": 13.2603,
-    "availability": "on_request",
-    "parser": "A",
+    "availability": "online_js",
+    "parser": "C",
     "url": "https://www.neubrandenburg.ihk.de/aus-und-weiterbildung/sach-fachkundeunterrichtung/sachkundepruefung",
-    "notes": "Prüfungstermine: Auf Anfrage (steht so auf der Website).",
-    "contact": "Carola Pfitzner, 0395 5597-403"
+    "notes": "Termine im Lux-Portal. Geprüft 14.12.2026: 2 Termine 2027.",
+    "contact": "Carola Pfitzner, 0395 5597-403",
+    "lux_url": "https://eoa2.bildung1.gfi.ihk.de/kammer/neubrandenburg/anmeldung/weg"
   },
   {
     "id": "ihk-hannover",
@@ -949,9 +953,12 @@
     "state": "Schleswig-Holstein",
     "lat": 54.3233,
     "lon": 10.1228,
-    "availability": "on_request",
+    "availability": "online_js",
     "url": "https://www.ihk.de/schleswig-holstein/bildung/ihk-pruefungen/zvw-ki-5738474",
-    "fee": "250 €"
+    "fee": "250 €",
+    "parser": "C",
+    "lux_url": "https://eoa2.bildung1.gfi.ihk.de/kammer/kiel/anmeldung/weg",
+    "notes": "Anmeldung über Lux-Portal (iframe). Am 14.12.2026 waren dort keine Termine eingestellt."
   },
   {
     "id": "ihk-luebeck",
