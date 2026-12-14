@@ -1,0 +1,38 @@
+{
+  "id": "ihk-nuernberg",
+  "name": "IHK Nürnberg für Mittelfranken",
+  "city": "Nürnberg",
+  "lat": 49.4521,
+  "lon": 11.0767,
+  "availability": "pdf",
+  "status": "ok",
+  "stage": "parser_a",
+  "dates_2026": [
+    "11.12.2026"
+  ],
+  "exam_events": [
+    {
+      "dates": [
+        "11.12.2026"
+      ],
+      "type": "exam_date",
+      "schriftlich": null,
+      "muendlich": null,
+      "anmeldeschluss": null,
+      "status": "unknown",
+      "source": "list",
+      "evidence": "Fachthemen Fachthemen Untermenü öffnen Fachthemen Untermenü schließen Fachthemen (Internationale) Fachkräfte (Internationale) Fachkräfte Untermenü öffnen (Internationale) Fachkräfte Untermenü schließen (Internationale) Fachkräfte IHK-Welcome Desk | IHK-Firmenservice Internationale Fachkräfte IHK-Wel",
+      "confidence": 1.0
+    }
+  ],
+  "fees": [],
+  "keyword_score": "5/12",
+  "strategies_used": [
+    "list"
+  ],
+  "url_used": "https://www.ihk-nuernberg.de/weiterbildung/sach-und-fachkundepruefungen/pruefung-zertifizierter-verwalter",
+  "from_cache": false,
+  "validation_errors": [],
+  "validation_warnings": [],
+  "timestamp": "2026-12-14T13:19:59.868726"
+}

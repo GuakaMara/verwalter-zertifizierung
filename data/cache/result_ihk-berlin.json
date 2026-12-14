@@ -35,8 +35,8 @@
         "18.11.2026",
         "03.12.2026"
       ],
-      "type": "exam_date",
-      "schriftlich": null,
+      "type": "schriftlich",
+      "schriftlich": "18.11.2026",
       "muendlich": null,
       "anmeldeschluss": "28.10.2026",
       "status": "unknown",
@@ -49,8 +49,8 @@
         "11.02.2027",
         "14.01.2027"
       ],
-      "type": "exam_date",
-      "schriftlich": null,
+      "type": "schriftlich",
+      "schriftlich": "11.02.2027",
       "muendlich": null,
       "anmeldeschluss": "14.01.2027",
       "status": "unknown",
@@ -64,8 +64,8 @@
         "18.03.2027",
         "24.02.2027"
       ],
-      "type": "exam_date",
-      "schriftlich": null,
+      "type": "schriftlich",
+      "schriftlich": "10.03.2027",
       "muendlich": null,
       "anmeldeschluss": "24.02.2027",
       "status": "unknown",
@@ -76,16 +76,29 @@
     {
       "dates": [
         "10.06.2027",
-        "23.06.2027",
-        "15.07.2027"
+        "06.05.2027"
       ],
-      "type": "combined",
+      "type": "schriftlich",
       "schriftlich": "10.06.2027",
-      "muendlich": "23.06.2027",
-      "anmeldeschluss": null,
+      "muendlich": null,
+      "anmeldeschluss": "06.05.2027",
       "status": "unknown",
-      "source": "section",
-      "evidence": "riftlich 10.03.2027 Mündlich 17 .03./18.03.2027 24.02.2027 Schriftlich 27. 05.2027 Mündlich 09 .06./10.06.2027 06.05.2027 Schriftlich 07 .07.2027 Mündlich 14 .07./15.07.2027 23.06.2027 Schriftlich 10.09.2027 Mündlich 22.09./23.09.2027 27.08.2027 Schriftlich 24 .11.2027 Münd",
+      "source": "table",
+      "evidence": "Schriftlich 27. 05.2027 Mündlich 09 .06./10.06.2027 06.05.2027",
+      "confidence": 1.0
+    },
+    {
+      "dates": [
+        "15.07.2027",
+        "23.06.2027"
+      ],
+      "type": "schriftlich",
+      "schriftlich": "15.07.2027",
+      "muendlich": null,
+      "anmeldeschluss": "23.06.2027",
+      "status": "unknown",
+      "source": "table",
+      "evidence": "Schriftlich 07 .07.2027 Mündlich 14 .07./15.07.2027 23.06.2027",
       "confidence": 1.0
     },
     {
@@ -94,8 +107,8 @@
         "23.09.2027",
         "27.08.2027"
       ],
-      "type": "exam_date",
-      "schriftlich": null,
+      "type": "schriftlich",
+      "schriftlich": "10.09.2027",
       "muendlich": null,
       "anmeldeschluss": "27.08.2027",
       "status": "unknown",
@@ -108,8 +121,8 @@
         "09.12.2027",
         "10.11.2027"
       ],
-      "type": "exam_date",
-      "schriftlich": null,
+      "type": "schriftlich",
+      "schriftlich": "09.12.2027",
       "muendlich": null,
       "anmeldeschluss": "10.11.2027",
       "status": "unknown",
@@ -119,12 +132,12 @@
     }
   ],
   "fees": [
-    "50,00 €",
     "65,00 €",
-    "280,00 €",
-    "330,00 €",
     "250,00 €",
-    "360,00 €"
+    "330,00 €",
+    "360,00 €",
+    "50,00 €",
+    "280,00 €"
   ],
   "keyword_score": "10/12",
   "strategies_used": [
@@ -140,7 +153,8 @@
     "Datum in der Vergangenheit: 24.09.2026",
     "Datum in der Vergangenheit: 31.08.2026",
     "Datum in der Vergangenheit: 28.10.2026",
-    "Event komplett vergangen, entfernt: 16.09.2026, 24.09.2026, 31.08.2026"
+    "Event komplett vergangen, entfernt: 16.09.2026, 24.09.2026, 31.08.2026",
+    "NEUE Termine: 06.05.2027"
   ],
-  "timestamp": "2026-12-14T12:48:35.852873"
+  "timestamp": "2026-12-14T13:21:10.979714"
 }

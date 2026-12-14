@@ -8,9 +8,12 @@
   "status": "ok",
   "stage": "parser_c",
   "dates_2026": [
+    "18.02.2027",
+    "15.09.2027",
     "11.03.2027",
     "26.05.2027",
-    "15.09.2027"
+    "05.05.2027",
+    "25.08.2027"
   ],
   "exam_events": [
     {
@@ -28,41 +31,44 @@
     },
     {
       "dates": [
-        "11.03.2027"
+        "11.03.2027",
+        "18.02.2027"
       ],
       "type": "exam_date",
       "schriftlich": "11.03.2027",
       "muendlich": null,
-      "anmeldeschluss": null,
-      "status": "unknown",
-      "source": "browser_lux_portal",
-      "evidence": "",
+      "anmeldeschluss": "18.02.2027",
+      "status": "anmeldung_moeglich",
+      "source": "browser_lux_api",
+      "evidence": "WEG März 2027 (schriftlich) | die mündliche Prüfung findet am gleichen Tag statt",
       "confidence": 1.0
     },
     {
       "dates": [
-        "26.05.2027"
+        "26.05.2027",
+        "05.05.2027"
       ],
       "type": "exam_date",
       "schriftlich": "26.05.2027",
       "muendlich": null,
-      "anmeldeschluss": null,
-      "status": "unknown",
-      "source": "browser_lux_portal",
-      "evidence": "",
+      "anmeldeschluss": "05.05.2027",
+      "status": "anmeldung_moeglich",
+      "source": "browser_lux_api",
+      "evidence": "WEG Mai 2027 (schriftlich) | die mündliche Prüfung findet am gleichen Tag statt",
       "confidence": 1.0
     },
     {
       "dates": [
-        "15.09.2027"
+        "15.09.2027",
+        "25.08.2027"
       ],
       "type": "exam_date",
       "schriftlich": "15.09.2027",
       "muendlich": null,
-      "anmeldeschluss": null,
-      "status": "unknown",
-      "source": "browser_lux_portal",
-      "evidence": "",
+      "anmeldeschluss": "25.08.2027",
+      "status": "anmeldung_moeglich",
+      "source": "browser_lux_api",
+      "evidence": "WEG September 2027 (schriftlich) | die mündliche Prüfung findet am gleichen Tag statt",
       "confidence": 1.0
     }
   ],
@@ -77,6 +83,8 @@
   "url_used": "https://www.leipzig.ihk.de/infos-zu-pruefungen/sach-fachkundepruefungen/zertifizierter-verwalter-nach-26a-weg/",
   "from_cache": false,
   "validation_errors": [],
-  "validation_warnings": [],
-  "timestamp": "2026-12-14T12:55:09.444334"
+  "validation_warnings": [
+    "NEUE Termine: 05.05.2027, 18.02.2027, 25.08.2027"
+  ],
+  "timestamp": "2026-12-14T13:31:17.065469"
 }

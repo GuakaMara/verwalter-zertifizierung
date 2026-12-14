@@ -37,26 +37,42 @@
     {
       "dates": [
         "20.01.2027",
-        "26.01.2027",
-        "08.02.2027"
+        "21.12.2026",
+        "26.01.2027"
       ],
       "type": "combined",
-      "schriftlich": "26.01.2027",
-      "muendlich": "08.02.2027",
-      "anmeldeschluss": "20.01.2027",
+      "schriftlich": "20.01.2027",
+      "muendlich": "26.01.2027",
+      "anmeldeschluss": "21.12.2026",
       "status": "unknown",
-      "source": "text_block",
-      "evidence": "ine Mit den Pfeiltasten können Sie die Tabelle horizontal scrollen. Termin Anmeldeschluss Bemerkung 20.01.2027 21.12.2026 mündl. Prüfung voraussichtlich 26.01.2027 10.03.2027 08.02.2027 mündl. Prüfung voraussichtlich 16.03.2027 14.04.2027 15.03.2027 mündl. Prüfung voraussich",
+      "source": "table",
+      "evidence": "20.01.2027 21.12.2026 mündl. Prüfung voraussichtlich 26.01.2027",
+      "confidence": 1.0
+    },
+    {
+      "dates": [
+        "10.03.2027",
+        "08.02.2027",
+        "16.03.2027"
+      ],
+      "type": "combined",
+      "schriftlich": "10.03.2027",
+      "muendlich": "16.03.2027",
+      "anmeldeschluss": "08.02.2027",
+      "status": "unknown",
+      "source": "table",
+      "evidence": "10.03.2027 08.02.2027 mündl. Prüfung voraussichtlich 16.03.2027",
       "confidence": 1.0
     },
     {
       "dates": [
         "14.04.2027",
-        "15.03.2027"
+        "15.03.2027",
+        "20.04.2027"
       ],
-      "type": "exam_date",
-      "schriftlich": null,
-      "muendlich": null,
+      "type": "combined",
+      "schriftlich": "14.04.2027",
+      "muendlich": "20.04.2027",
       "anmeldeschluss": "15.03.2027",
       "status": "unknown",
       "source": "table",
@@ -75,7 +91,8 @@
   "from_cache": false,
   "validation_errors": [],
   "validation_warnings": [
-    "Datum in der Vergangenheit: 25.03.2026"
+    "Datum in der Vergangenheit: 25.03.2026",
+    "NEUE Termine: 10.03.2027, 16.03.2027, 20.04.2027, 21.12.2026"
   ],
-  "timestamp": "2026-12-14T12:47:53.129126"
+  "timestamp": "2026-12-14T13:19:33.969883"
 }

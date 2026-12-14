@@ -8,45 +8,49 @@
   "status": "ok",
   "stage": "parser_c",
   "dates_2026": [
-    "14.06.2027",
     "21.04.2027",
-    "05.04.2027",
-    "30.06.2027"
+    "15.03.2027",
+    "14.06.2027",
+    "24.05.2027",
+    "30.06.2027",
+    "05.04.2027"
   ],
   "exam_events": [
     {
       "dates": [
         "05.04.2027",
-        "21.04.2027"
+        "21.04.2027",
+        "15.03.2027"
       ],
       "type": "combined",
       "schriftlich": "05.04.2027",
       "muendlich": "21.04.2027",
-      "anmeldeschluss": null,
-      "status": "unknown",
-      "source": "browser_lux_portal",
-      "evidence": "",
+      "anmeldeschluss": "15.03.2027",
+      "status": "anmeldung_moeglich",
+      "source": "browser_lux_api",
+      "evidence": "WEG 2027-04-05-s | Mündlicher Teil am 21.04.2027",
       "confidence": 1.0
     },
     {
       "dates": [
         "14.06.2027",
-        "30.06.2027"
+        "30.06.2027",
+        "24.05.2027"
       ],
       "type": "combined",
       "schriftlich": "14.06.2027",
       "muendlich": "30.06.2027",
-      "anmeldeschluss": null,
-      "status": "unknown",
-      "source": "browser_lux_portal",
-      "evidence": "",
+      "anmeldeschluss": "24.05.2027",
+      "status": "anmeldung_moeglich",
+      "source": "browser_lux_api",
+      "evidence": "WEG 2027-06-14-s | Mündlicher Teil am 30.06.2027",
       "confidence": 1.0
     }
   ],
   "fees": [
     "250 €",
-    "250.00 €",
-    "150 €"
+    "150 €",
+    "250.00 €"
   ],
   "keyword_score": "9/12",
   "strategies_used": [
@@ -56,7 +60,7 @@
   "from_cache": false,
   "validation_errors": [],
   "validation_warnings": [
-    "NEUE Termine: 21.04.2027, 30.06.2027"
+    "NEUE Termine: 15.03.2027, 24.05.2027"
   ],
-  "timestamp": "2026-12-14T12:46:07.840344"
+  "timestamp": "2026-12-14T13:17:03.218272"
 }

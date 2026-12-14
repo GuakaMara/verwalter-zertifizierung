@@ -1,0 +1,80 @@
+{
+  "id": "ihk-magdeburg",
+  "name": "IHK Magdeburg",
+  "city": "Magdeburg",
+  "lat": 52.1205,
+  "lon": 11.6276,
+  "availability": "online_js",
+  "status": "ok",
+  "stage": "parser_c",
+  "dates_2026": [
+    "16.06.2027",
+    "22.04.2027",
+    "17.02.2027",
+    "21.04.2027",
+    "06.01.2027",
+    "24.02.2027",
+    "03.02.2027",
+    "03.06.2027",
+    "07.04.2027"
+  ],
+  "exam_events": [
+    {
+      "dates": [
+        "03.02.2027",
+        "17.02.2027",
+        "06.01.2027"
+      ],
+      "type": "combined",
+      "schriftlich": "03.02.2027",
+      "muendlich": "17.02.2027",
+      "anmeldeschluss": "06.01.2027",
+      "status": "anmeldung_moeglich",
+      "source": "browser_lux_api",
+      "evidence": "WEG-Verwalter Februar 2027 (schriftlich) | mündlich 17.02.",
+      "confidence": 1.0
+    },
+    {
+      "dates": [
+        "07.04.2027",
+        "21.04.2027",
+        "24.02.2027"
+      ],
+      "type": "combined",
+      "schriftlich": "07.04.2027",
+      "muendlich": "21.04.2027",
+      "anmeldeschluss": "24.02.2027",
+      "status": "anmeldung_moeglich",
+      "source": "browser_lux_api",
+      "evidence": "WEG-Verwalter April 2027 (schriftlich) | mündlich 21.04.",
+      "confidence": 1.0
+    },
+    {
+      "dates": [
+        "03.06.2027",
+        "16.06.2027",
+        "22.04.2027"
+      ],
+      "type": "combined",
+      "schriftlich": "03.06.2027",
+      "muendlich": "16.06.2027",
+      "anmeldeschluss": "22.04.2027",
+      "status": "anmeldung_moeglich",
+      "source": "browser_lux_api",
+      "evidence": "WEG-Verwalter Juni 2027 (schriftlich) | mündlich 16.06.",
+      "confidence": 1.0
+    }
+  ],
+  "fees": [
+    "370.00 €"
+  ],
+  "keyword_score": "8/12",
+  "strategies_used": [
+    "browser+lux_dates"
+  ],
+  "url_used": "https://www.ihk.de/magdeburg/bildung/pruefungen/sonstige-pruefungen/pruefungsanmeldung-weg-6012362",
+  "from_cache": false,
+  "validation_errors": [],
+  "validation_warnings": [],
+  "timestamp": "2026-12-14T13:32:01.898594"
+}

@@ -1,0 +1,62 @@
+{
+  "id": "ihk-bremen",
+  "name": "Handelskammer Bremen",
+  "city": "Bremen",
+  "lat": 53.0793,
+  "lon": 8.8017,
+  "availability": "online_js",
+  "status": "ok",
+  "stage": "parser_c",
+  "dates_2026": [
+    "19.05.2027",
+    "21.04.2027",
+    "12.05.2027",
+    "31.03.2027",
+    "14.04.2027",
+    "28.04.2027"
+  ],
+  "exam_events": [
+    {
+      "dates": [
+        "14.04.2027",
+        "21.04.2027",
+        "31.03.2027"
+      ],
+      "type": "combined",
+      "schriftlich": "14.04.2027",
+      "muendlich": "21.04.2027",
+      "anmeldeschluss": "31.03.2027",
+      "status": "anmeldung_moeglich",
+      "source": "browser_lux_api",
+      "evidence": "WEG schriftlich 14.04.2027 | mündliche Prüfung am 21.04.2027",
+      "confidence": 1.0
+    },
+    {
+      "dates": [
+        "12.05.2027",
+        "19.05.2027",
+        "28.04.2027"
+      ],
+      "type": "combined",
+      "schriftlich": "12.05.2027",
+      "muendlich": "19.05.2027",
+      "anmeldeschluss": "28.04.2027",
+      "status": "anmeldung_moeglich",
+      "source": "browser_lux_api",
+      "evidence": "WEG schriftlich 12.05.2027 | mündliche Prüfung am 19.05.2027",
+      "confidence": 1.0
+    }
+  ],
+  "fees": [
+    "332.00 €"
+  ],
+  "keyword_score": "7/12",
+  "strategies_used": [
+    "browser+lux_dates"
+  ],
+  "url_used": "https://www.ihk.de/bremen-bremerhaven/bilden-qualifizieren/sachkundepruefungen/zertifizierter-verwalter-5089098",
+  "from_cache": false,
+  "validation_errors": [],
+  "validation_warnings": [],
+  "timestamp": "2026-12-14T13:21:34.196451"
+}

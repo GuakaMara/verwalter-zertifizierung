@@ -8,20 +8,22 @@
   "status": "ok",
   "stage": "parser_c",
   "dates_2026": [
-    "26.04.2027"
+    "26.04.2027",
+    "05.04.2027"
   ],
   "exam_events": [
     {
       "dates": [
-        "26.04.2027"
+        "26.04.2027",
+        "05.04.2027"
       ],
       "type": "exam_date",
       "schriftlich": "26.04.2027",
       "muendlich": null,
-      "anmeldeschluss": null,
-      "status": "unknown",
-      "source": "browser_lux_portal",
-      "evidence": "",
+      "anmeldeschluss": "05.04.2027",
+      "status": "anmeldung_moeglich",
+      "source": "browser_lux_api",
+      "evidence": "WEG Verwalter mdl. Wdhg. 26.4.2027 | ",
       "confidence": 1.0
     }
   ],
@@ -33,6 +35,8 @@
   "url_used": "https://www.ihk.de/kassel-marburg/hauptnavigation/gruendung/branchen-a-bis-z/pruefung-zum-zertifizierten-verwalter-5711706",
   "from_cache": false,
   "validation_errors": [],
-  "validation_warnings": [],
-  "timestamp": "2026-12-14T12:49:43.682120"
+  "validation_warnings": [
+    "NEUE Termine: 05.04.2027"
+  ],
+  "timestamp": "2026-12-14T13:23:30.591525"
 }
