@@ -68,9 +68,9 @@
     }
   ],
   "fees": [
-    "170 €",
     "54 €",
-    "290 €"
+    "290 €",
+    "170 €"
   ],
   "keyword_score": "11/12",
   "strategies_used": [
@@ -84,28 +84,15 @@
     "Datum in der Vergangenheit: 18.02.2026",
     "Datum in der Vergangenheit: 20.02.2026",
     "Datum in der Vergangenheit: 03.02.2026",
-    "Datum in der Vergangenheit: 18.02.2026",
-    "Datum in der Vergangenheit: 20.02.2026",
-    "Datum in der Vergangenheit: 04.03.2026",
     "Datum in der Vergangenheit: 15.04.2026",
     "Datum in der Vergangenheit: 17.04.2026",
     "Datum in der Vergangenheit: 31.03.2026",
-    "Datum in der Vergangenheit: 27.05.2026",
-    "Datum in der Vergangenheit: 28.05.2026",
-    "Datum in der Vergangenheit: 29.05.2026",
     "Datum in der Vergangenheit: 28.05.2026",
     "Datum in der Vergangenheit: 29.05.2026",
     "Datum in der Vergangenheit: 14.05.2026",
-    "Datum in der Vergangenheit: 29.07.2026",
-    "Datum in der Vergangenheit: 04.08.2026",
     "Datum in der Vergangenheit: 19.08.2026",
     "Datum in der Vergangenheit: 21.08.2026",
     "Datum in der Vergangenheit: 04.08.2026",
-    "Datum in der Vergangenheit: 19.08.2026",
-    "Datum in der Vergangenheit: 21.08.2026",
-    "Datum in der Vergangenheit: 26.08.2026",
-    "Datum in der Vergangenheit: 23.09.2026",
-    "Datum in der Vergangenheit: 06.10.2026",
     "Datum in der Vergangenheit: 21.10.2026",
     "Datum in der Vergangenheit: 23.10.2026",
     "Datum in der Vergangenheit: 06.10.2026",
@@ -116,5 +103,5 @@
     "Event komplett vergangen, entfernt: 19.08.2026, 21.08.2026, 04.08.2026",
     "Event komplett vergangen, entfernt: 21.10.2026, 23.10.2026, 06.10.2026"
   ],
-  "timestamp": "2026-12-14T15:29:54.103459"
+  "timestamp": "2026-12-14T15:40:52.044147"
 }
