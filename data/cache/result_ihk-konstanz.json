@@ -29,12 +29,13 @@
       "dates": [
         "23.02.2027",
         "02.02.2027",
+        "02.03.2027",
         "04.03.2027"
       ],
       "type": "combined",
       "schriftlich": "23.02.2027",
-      "muendlich": "04.03.2027",
-      "anmeldeschluss": null,
+      "muendlich": "02.03.2027",
+      "anmeldeschluss": "02.02.2027",
       "status": "unknown",
       "source": "table",
       "evidence": "23. Februar 2027 , (Anmeldeschluss: 2. Februar 2027) mündliche Prüfung: 2.03./4.03.2027",
@@ -44,12 +45,13 @@
       "dates": [
         "27.04.2027",
         "06.04.2027",
+        "04.05.2027",
         "05.05.2027"
       ],
       "type": "combined",
       "schriftlich": "27.04.2027",
-      "muendlich": "05.05.2027",
-      "anmeldeschluss": null,
+      "muendlich": "04.05.2027",
+      "anmeldeschluss": "06.04.2027",
       "status": "unknown",
       "source": "table",
       "evidence": "27. April 2027 , (Anmeldeschluss: 6. April 2027) mündliche Prüfung: 4.05./5.05.2027",
@@ -59,12 +61,13 @@
       "dates": [
         "21.09.2027",
         "31.08.2027",
+        "28.09.2027",
         "30.09.2027"
       ],
       "type": "combined",
       "schriftlich": "21.09.2027",
-      "muendlich": "30.09.2027",
-      "anmeldeschluss": null,
+      "muendlich": "28.09.2027",
+      "anmeldeschluss": "31.08.2027",
       "status": "unknown",
       "source": "table",
       "evidence": "21. September 2027 , (Anmeldeschluss: 31. August 2027) mündliche Prüfung: 28.09./30.09.2027",
@@ -74,12 +77,13 @@
       "dates": [
         "10.11.2027",
         "20.10.2027",
+        "16.11.2027",
         "19.11.2027"
       ],
       "type": "combined",
       "schriftlich": "10.11.2027",
-      "muendlich": "19.11.2027",
-      "anmeldeschluss": null,
+      "muendlich": "16.11.2027",
+      "anmeldeschluss": "20.10.2027",
       "status": "unknown",
       "source": "table",
       "evidence": "10. November 2027 , (Anmeldeschluss: 20. Oktober 2027) mündliche Prüfung: 16.11./19.11.2027",
@@ -99,6 +103,8 @@
   "url_used": "https://www.ihk.de/konstanz/berufliche-bildung/unterrichtungen-sachkunde/zertifizierter-hausverwalter/pruefungstermine-5689984",
   "from_cache": false,
   "validation_errors": [],
-  "validation_warnings": [],
-  "timestamp": "2026-12-14T13:56:56.788355"
+  "validation_warnings": [
+    "NEUE Termine: 02.03.2027, 04.05.2027, 16.11.2027, 28.09.2027"
+  ],
+  "timestamp": "2026-12-14T14:20:19.915458"
 }

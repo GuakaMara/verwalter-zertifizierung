@@ -97,7 +97,7 @@
     "validation_warnings": [
       "Datum in der Vergangenheit: 23.10.2026"
     ],
-    "timestamp": "2026-12-14T13:55:39.133741"
+    "timestamp": "2026-12-14T14:18:52.456891"
   },
   {
     "id": "ihk-reutlingen",
@@ -122,11 +122,11 @@
     "status": "ok",
     "stage": "parser_c",
     "dates_2026": [
-      "24.05.2027",
-      "14.06.2027",
-      "30.06.2027",
       "15.03.2027",
+      "14.06.2027",
       "05.04.2027",
+      "30.06.2027",
+      "24.05.2027",
       "21.04.2027"
     ],
     "exam_events": [
@@ -163,8 +163,8 @@
     ],
     "fees": [
       "250.00 €",
-      "250 €",
-      "150 €"
+      "150 €",
+      "250 €"
     ],
     "keyword_score": "9/12",
     "strategies_used": [
@@ -174,7 +174,7 @@
     "from_cache": false,
     "validation_errors": [],
     "validation_warnings": [],
-    "timestamp": "2026-12-14T13:55:59.125195"
+    "timestamp": "2026-12-14T14:19:15.621289"
   },
   {
     "id": "ihk-karlsruhe",
@@ -191,8 +191,10 @@
       "11.08.2027",
       "15.02.2027",
       "16.04.2027",
+      "17.12.2026",
       "23.02.2027",
       "23.04.2026",
+      "27.10.2027",
       "30.12.2026"
     ],
     "exam_events": [
@@ -234,12 +236,25 @@
         "source": "line",
         "evidence": "11.08.2027 – schriftliche/mündliche Prüfung | Anmeldung ab 07.06.2027 möglich",
         "confidence": 1.0
+      },
+      {
+        "dates": [
+          "27.10.2027"
+        ],
+        "type": "combined",
+        "schriftlich": "27.10.2027",
+        "muendlich": "27.10.2027",
+        "anmeldeschluss": null,
+        "status": "anmeldung_moeglich",
+        "source": "line",
+        "evidence": "27.10.2027 – schriftliche/mündliche Prüfung | Anmeldung ab 09.08.2027 möglich",
+        "confidence": 1.0
       }
     ],
     "fees": [
-      "240 €",
+      "50 €",
       "145 €",
-      "50 €"
+      "240 €"
     ],
     "keyword_score": "9/12",
     "strategies_used": [
@@ -250,8 +265,10 @@
     "url_used": "https://www.ihk.de/karlsruhe/fachthemen/recht/gewerbetreibende-nach-34c-gewo/wohnimmobilienverwalter/zertifizierter-wohnimmobilienverwalter-4926478",
     "from_cache": false,
     "validation_errors": [],
-    "validation_warnings": [],
-    "timestamp": "2026-12-14T13:56:36.783082"
+    "validation_warnings": [
+      "NEUE Termine: 27.10.2027"
+    ],
+    "timestamp": "2026-12-14T14:19:56.829136"
   },
   {
     "id": "ihk-konstanz",
@@ -284,12 +301,13 @@
         "dates": [
           "23.02.2027",
           "02.02.2027",
+          "02.03.2027",
           "04.03.2027"
         ],
         "type": "combined",
         "schriftlich": "23.02.2027",
-        "muendlich": "04.03.2027",
-        "anmeldeschluss": null,
+        "muendlich": "02.03.2027",
+        "anmeldeschluss": "02.02.2027",
         "status": "unknown",
         "source": "table",
         "evidence": "23. Februar 2027 , (Anmeldeschluss: 2. Februar 2027) mündliche Prüfung: 2.03./4.03.2027",
@@ -299,12 +317,13 @@
         "dates": [
           "27.04.2027",
           "06.04.2027",
+          "04.05.2027",
           "05.05.2027"
         ],
         "type": "combined",
         "schriftlich": "27.04.2027",
-        "muendlich": "05.05.2027",
-        "anmeldeschluss": null,
+        "muendlich": "04.05.2027",
+        "anmeldeschluss": "06.04.2027",
         "status": "unknown",
         "source": "table",
         "evidence": "27. April 2027 , (Anmeldeschluss: 6. April 2027) mündliche Prüfung: 4.05./5.05.2027",
@@ -314,12 +333,13 @@
         "dates": [
           "21.09.2027",
           "31.08.2027",
+          "28.09.2027",
           "30.09.2027"
         ],
         "type": "combined",
         "schriftlich": "21.09.2027",
-        "muendlich": "30.09.2027",
-        "anmeldeschluss": null,
+        "muendlich": "28.09.2027",
+        "anmeldeschluss": "31.08.2027",
         "status": "unknown",
         "source": "table",
         "evidence": "21. September 2027 , (Anmeldeschluss: 31. August 2027) mündliche Prüfung: 28.09./30.09.2027",
@@ -329,12 +349,13 @@
         "dates": [
           "10.11.2027",
           "20.10.2027",
+          "16.11.2027",
           "19.11.2027"
         ],
         "type": "combined",
         "schriftlich": "10.11.2027",
-        "muendlich": "19.11.2027",
-        "anmeldeschluss": null,
+        "muendlich": "16.11.2027",
+        "anmeldeschluss": "20.10.2027",
         "status": "unknown",
         "source": "table",
         "evidence": "10. November 2027 , (Anmeldeschluss: 20. Oktober 2027) mündliche Prüfung: 16.11./19.11.2027",
@@ -354,8 +375,10 @@
     "url_used": "https://www.ihk.de/konstanz/berufliche-bildung/unterrichtungen-sachkunde/zertifizierter-hausverwalter/pruefungstermine-5689984",
     "from_cache": false,
     "validation_errors": [],
-    "validation_warnings": [],
-    "timestamp": "2026-12-14T13:56:56.788355"
+    "validation_warnings": [
+      "NEUE Termine: 02.03.2027, 04.05.2027, 16.11.2027, 28.09.2027"
+    ],
+    "timestamp": "2026-12-14T14:20:19.915458"
   },
   {
     "id": "ihk-heilbronn",
@@ -422,8 +445,8 @@
       }
     ],
     "fees": [
-      "200,00 €",
       "120,00 €",
+      "200,00 €",
       "69,00 €"
     ],
     "keyword_score": "9/12",
@@ -439,7 +462,7 @@
       "Datum in der Vergangenheit: 23.10.2026",
       "Event komplett vergangen, entfernt: 22.10.2026, 23.10.2026"
     ],
-    "timestamp": "2026-12-14T13:57:16.626263"
+    "timestamp": "2026-12-14T14:20:42.986006"
   },
   {
     "id": "ihk-freiburg",
@@ -451,18 +474,18 @@
     "status": "ok",
     "stage": "parser_c",
     "dates_2026": [
-      "30.11.2027",
-      "15.11.2027",
-      "06.10.2027",
-      "23.06.2027",
-      "02.02.2027",
-      "01.12.2027",
-      "18.01.2027",
       "19.09.2027",
-      "08.06.2027",
-      "03.02.2027",
+      "18.01.2027",
+      "01.12.2027",
       "24.06.2027",
-      "04.10.2027"
+      "04.10.2027",
+      "02.02.2027",
+      "23.06.2027",
+      "03.02.2027",
+      "08.06.2027",
+      "06.10.2027",
+      "15.11.2027",
+      "30.11.2027"
     ],
     "exam_events": [
       {
@@ -527,10 +550,10 @@
       }
     ],
     "fees": [
-      "250.00 €",
-      "250 €",
       "50,00 €",
-      "170 €"
+      "250.00 €",
+      "170 €",
+      "250 €"
     ],
     "keyword_score": "10/12",
     "strategies_used": [
@@ -540,7 +563,7 @@
     "from_cache": false,
     "validation_errors": [],
     "validation_warnings": [],
-    "timestamp": "2026-12-14T13:57:36.403483"
+    "timestamp": "2026-12-14T14:21:06.118029"
   },
   {
     "id": "ihk-pforzheim",
@@ -703,7 +726,7 @@
     "validation_warnings": [
       "Datum in der Vergangenheit: 25.03.2026"
     ],
-    "timestamp": "2026-12-14T13:58:13.192367"
+    "timestamp": "2026-12-14T14:21:46.943694"
   },
   {
     "id": "ihk-nuernberg",
@@ -905,7 +928,7 @@
     "from_cache": false,
     "validation_errors": [],
     "validation_warnings": [],
-    "timestamp": "2026-12-14T13:58:33.143624"
+    "timestamp": "2026-12-14T14:22:10.107516"
   },
   {
     "id": "ihk-bayreuth",
@@ -1111,7 +1134,7 @@
       "Event komplett vergangen, entfernt: 05.05.2026, 06.05.2026, 21.04.2026",
       "Event komplett vergangen, entfernt: 13.10.2026, 14.10.2026, 29.09.2026"
     ],
-    "timestamp": "2026-12-14T13:58:53.119849"
+    "timestamp": "2026-12-14T14:22:33.136176"
   },
   {
     "id": "ihk-coburg",
@@ -1161,6 +1184,7 @@
     "dates_2026": [
       "03.12.2026",
       "06.05.2027",
+      "07.07.2027",
       "09.12.2027",
       "10.03.2027",
       "10.06.2027",
@@ -1176,7 +1200,9 @@
       "23.09.2027",
       "24.02.2027",
       "24.09.2026",
+      "24.11.2027",
       "27.08.2027",
+      "28.01.2027",
       "28.10.2026",
       "31.08.2026"
     ],
@@ -1294,12 +1320,12 @@
       }
     ],
     "fees": [
-      "280,00 €",
-      "330,00 €",
-      "65,00 €",
-      "360,00 €",
+      "50,00 €",
       "250,00 €",
-      "50,00 €"
+      "330,00 €",
+      "280,00 €",
+      "360,00 €",
+      "65,00 €"
     ],
     "keyword_score": "10/12",
     "strategies_used": [
@@ -1318,7 +1344,7 @@
       "Datum in der Vergangenheit: 28.10.2026",
       "Event komplett vergangen, entfernt: 16.09.2026, 24.09.2026, 23.09.2026, 31.08.2026"
     ],
-    "timestamp": "2026-12-14T13:59:13.060450"
+    "timestamp": "2026-12-14T14:22:56.612039"
   },
   {
     "id": "ihk-potsdam",
@@ -1370,12 +1396,12 @@
     "status": "ok",
     "stage": "parser_c",
     "dates_2026": [
-      "12.05.2027",
-      "19.05.2027",
-      "14.04.2027",
-      "31.03.2027",
       "28.04.2027",
-      "21.04.2027"
+      "31.03.2027",
+      "14.04.2027",
+      "12.05.2027",
+      "21.04.2027",
+      "19.05.2027"
     ],
     "exam_events": [
       {
@@ -1420,7 +1446,7 @@
     "from_cache": false,
     "validation_errors": [],
     "validation_warnings": [],
-    "timestamp": "2026-12-14T13:59:32.872763"
+    "timestamp": "2026-12-14T14:23:19.711271"
   },
   {
     "id": "ihk-hamburg",
@@ -1510,7 +1536,7 @@
       "Event komplett vergangen, entfernt: 08.06.2026",
       "ENTFERNTE Termine: 04.05.2026, 06.04.2026, 08.06.2026, 11.05.2026"
     ],
-    "timestamp": "2026-12-14T14:00:43.516199"
+    "timestamp": "2026-12-14T14:24:34.345338"
   },
   {
     "id": "ihk-frankfurt",
@@ -1634,8 +1660,8 @@
       }
     ],
     "fees": [
-      "205,00 €",
-      "305,00 €"
+      "305,00 €",
+      "205,00 €"
     ],
     "keyword_score": "8/12",
     "strategies_used": [
@@ -1646,7 +1672,7 @@
     "from_cache": false,
     "validation_errors": [],
     "validation_warnings": [],
-    "timestamp": "2026-12-14T14:01:03.145149"
+    "timestamp": "2026-12-14T14:24:57.122334"
   },
   {
     "id": "ihk-darmstadt",
@@ -1670,8 +1696,8 @@
     "status": "ok",
     "stage": "parser_c",
     "dates_2026": [
-      "05.04.2027",
-      "26.04.2027"
+      "26.04.2027",
+      "05.04.2027"
     ],
     "exam_events": [
       {
@@ -1698,7 +1724,7 @@
     "from_cache": false,
     "validation_errors": [],
     "validation_warnings": [],
-    "timestamp": "2026-12-14T14:01:22.929282"
+    "timestamp": "2026-12-14T14:25:20.679694"
   },
   {
     "id": "ihk-giessen",
@@ -1724,20 +1750,6 @@
     "exam_events": [
       {
         "dates": [
-          "16.02.2027",
-          "19.03.2027"
-        ],
-        "type": "exam_date",
-        "schriftlich": null,
-        "muendlich": null,
-        "anmeldeschluss": null,
-        "status": "anmeldung_moeglich",
-        "source": "table",
-        "evidence": "16.02.2027 - 19.03.2027 Anmeldung möglich https://veranstaltungen.giessen-friedberg.ihk24.de/b?p=onlineprfungsvorbereitungzertifizierterverwalternach26wega",
-        "confidence": 1.0
-      },
-      {
-        "dates": [
           "02.03.2027",
           "09.03.2027"
         ],
@@ -1752,37 +1764,23 @@
       },
       {
         "dates": [
-          "17.03.2027",
-          "14.04.2027"
+          "04.05.2027",
+          "11.05.2027"
         ],
         "type": "combined",
-        "schriftlich": "17.03.2027",
-        "muendlich": "14.04.2027",
+        "schriftlich": "04.05.2027",
+        "muendlich": "11.05.2027",
         "anmeldeschluss": null,
-        "status": "anmeldung_moeglich",
+        "status": "unknown",
         "source": "table",
-        "evidence": "17.03.2027 - 14.04.2027 Anmeldung möglich https://veranstaltungen.giessen-friedberg.ihk24.de/b?p=onlineprfungsvorbereitungzertifizierterverwalternach26weganmq",
-        "confidence": 1.0
-      },
-      {
-        "dates": [
-          "06.04.2027",
-          "04.05.2027"
-        ],
-        "type": "combined",
-        "schriftlich": "06.04.2027",
-        "muendlich": "04.05.2027",
-        "anmeldeschluss": null,
-        "status": "anmeldung_moeglich",
-        "source": "table",
-        "evidence": "06.04.2027 - 04.05.2027 Anmeldung möglich https://veranstaltungen.giessen-friedberg.ihk24.de/b?p=onlineprfungsvorbereitungzertifizierterverwalternach26wega4nx",
+        "evidence": "Di, 04.05.2027 Flutgraben 4, Gießen Di, 11.05.2027 Flutgraben 4, Gießen verfügbar",
         "confidence": 1.0
       }
     ],
     "fees": [
-      "200,00 €",
+      "285,00 €",
       "850 €",
-      "285,00 €"
+      "200,00 €"
     ],
     "keyword_score": "9/12",
     "strategies_used": [
@@ -1792,8 +1790,11 @@
     "url_used": "https://www.ihk.de/giessen-friedberg/geschaeftsbereiche/recht-und-steuern/recht/versicherungsvermittlerrichtlinie/ihk-zertifizierung-fuer-wohnimmobilienverwalter-5266286",
     "from_cache": false,
     "validation_errors": [],
-    "validation_warnings": [],
-    "timestamp": "2026-12-14T14:02:26.661094"
+    "validation_warnings": [
+      "NEUE Termine: 11.05.2027",
+      "ENTFERNTE Termine: 06.04.2027, 14.04.2027, 16.02.2027, 17.03.2027, 19.03.2027"
+    ],
+    "timestamp": "2026-12-14T14:26:28.623592"
   },
   {
     "id": "ihk-wiesbaden",
@@ -1853,8 +1854,8 @@
       }
     ],
     "fees": [
-      "185 €",
-      "235 €"
+      "235 €",
+      "185 €"
     ],
     "keyword_score": "9/12",
     "strategies_used": [
@@ -1870,7 +1871,7 @@
       "Datum in der Vergangenheit: 29.09.2026",
       "Event komplett vergangen, entfernt: 17.09.2026, 29.09.2026"
     ],
-    "timestamp": "2026-12-14T14:02:46.446987"
+    "timestamp": "2026-12-14T14:26:51.762945"
   },
   {
     "id": "ihk-fulda",
@@ -2001,7 +2002,7 @@
     "from_cache": false,
     "validation_errors": [],
     "validation_warnings": [],
-    "timestamp": "2026-12-14T14:03:08.410122"
+    "timestamp": "2026-12-14T14:27:16.815648"
   },
   {
     "id": "ihk-schwerin",
@@ -2066,7 +2067,7 @@
       "Event komplett vergangen, entfernt: 02.07.2026, 03.07.2026, 21.05.2026",
       "Event komplett vergangen, entfernt: 08.10.2026, 09.10.2026, 27.08.2026"
     ],
-    "timestamp": "2026-12-14T14:03:28.220043"
+    "timestamp": "2026-12-14T14:27:40.525455"
   },
   {
     "id": "ihk-neubrandenburg",
@@ -2092,21 +2093,21 @@
     "status": "ok",
     "stage": "parser_c",
     "dates_2026": [
-      "21.01.2027",
-      "02.06.2027",
-      "27.03.2027",
-      "15.01.2027",
       "22.06.2027",
-      "25.02.2027",
-      "09.09.2027",
       "13.08.2027",
-      "15.02.2027",
-      "26.01.2027",
-      "16.04.2027",
-      "02.09.2027",
-      "22.04.2027",
       "29.06.2027",
-      "26.12.2026"
+      "15.01.2027",
+      "15.02.2027",
+      "25.02.2027",
+      "22.04.2027",
+      "21.01.2027",
+      "26.12.2026",
+      "16.04.2027",
+      "02.06.2027",
+      "09.09.2027",
+      "27.03.2027",
+      "02.09.2027",
+      "26.01.2027"
     ],
     "exam_events": [
       {
@@ -2186,8 +2187,8 @@
       }
     ],
     "fees": [
-      "185 €",
-      "343.00 €"
+      "343.00 €",
+      "185 €"
     ],
     "keyword_score": "8/12",
     "strategies_used": [
@@ -2197,7 +2198,7 @@
     "from_cache": false,
     "validation_errors": [],
     "validation_warnings": [],
-    "timestamp": "2026-12-14T14:03:48.041853"
+    "timestamp": "2026-12-14T14:28:03.516805"
   },
   {
     "id": "ihk-braunschweig",
@@ -2209,90 +2210,102 @@
     "status": "ok",
     "stage": "parser_a",
     "dates_2026": [
+      "02.06.2027",
       "03.02.2027",
+      "06.10.2027",
       "07.04.2027",
+      "07.12.2027",
       "09.06.2027",
       "13.10.2027",
       "14.12.2027",
-      "25.08.2027"
+      "18.08.2027",
+      "25.08.2027",
+      "27.01.2027",
+      "31.03.2027"
     ],
     "exam_events": [
       {
         "dates": [
+          "27.01.2027",
           "03.02.2027"
         ],
         "type": "combined",
-        "schriftlich": "03.02.2027",
+        "schriftlich": "27.01.2027",
         "muendlich": "03.02.2027",
         "anmeldeschluss": null,
         "status": "unknown",
-        "source": "section",
-        "evidence": "Prüfungstermine: 27. Januar und 03. Februar 2027 (schriftliche und mündliche Prüfung) 03. Februar 2027 (mündliche Wiederholungsprüfu",
+        "source": "line",
+        "evidence": "27. Januar 2027 und 03. Februar 2027 (schriftliche und mündliche Prüfung)",
         "confidence": 1.0
       },
       {
         "dates": [
+          "31.03.2027",
           "07.04.2027"
         ],
         "type": "combined",
-        "schriftlich": "07.04.2027",
+        "schriftlich": "31.03.2027",
         "muendlich": "07.04.2027",
         "anmeldeschluss": null,
         "status": "unknown",
-        "source": "section",
-        "evidence": "(schriftliche und mündliche Prüfung) 03. Februar 2027 (mündliche Wiederholungsprüfung) 31. März und 07. April 2027 (schriftliche und mündliche Prüfung) 07. April 2027 (mündliche Wiederholungsprüfung) ",
+        "source": "line",
+        "evidence": "31. März 2027 und 07. April 2027 (schriftliche und mündliche Prüfung)",
         "confidence": 1.0
       },
       {
         "dates": [
+          "02.06.2027",
           "09.06.2027"
         ],
         "type": "combined",
-        "schriftlich": "09.06.2027",
+        "schriftlich": "02.06.2027",
         "muendlich": "09.06.2027",
         "anmeldeschluss": null,
         "status": "unknown",
-        "source": "section",
-        "evidence": "7 (schriftliche und mündliche Prüfung) 07. April 2027 (mündliche Wiederholungsprüfung) 02. Juni und 09. Juni 2027 (schriftliche und mündliche Prüfung) 09. Juni 2027 (mündliche Wiederholungsprüfung) 18",
+        "source": "line",
+        "evidence": "02. Juni 2027 und 09. Juni 2027 (schriftliche und mündliche Prüfung)",
         "confidence": 1.0
       },
       {
         "dates": [
+          "18.08.2027",
           "25.08.2027"
         ],
         "type": "combined",
-        "schriftlich": "25.08.2027",
+        "schriftlich": "18.08.2027",
         "muendlich": "25.08.2027",
         "anmeldeschluss": null,
         "status": "unknown",
-        "source": "section",
-        "evidence": " (schriftliche und mündliche Prüfung) 09. Juni 2027 (mündliche Wiederholungsprüfung) 18. August und 25. August 2027 (schriftliche und mündliche Prüfung) 25. August 2027 (mündliche Wiederholungsprüfung",
+        "source": "line",
+        "evidence": "18. August 2027 und 25. August 2027 (schriftliche und mündliche Prüfung)",
         "confidence": 1.0
       },
       {
         "dates": [
+          "06.10.2027",
           "13.10.2027"
         ],
         "type": "combined",
-        "schriftlich": "13.10.2027",
+        "schriftlich": "06.10.2027",
         "muendlich": "13.10.2027",
         "anmeldeschluss": null,
         "status": "unknown",
-        "source": "section",
-        "evidence": "chriftliche und mündliche Prüfung) 25. August 2027 (mündliche Wiederholungsprüfung) 06. Oktober und 13. Oktober 2027 (schriftliche und mündliche Prüfung) 13. Oktober 2027 (mündliche Wiederholungsprüfu",
+        "source": "line",
+        "evidence": "06. Oktober 2027 und 13. Oktober 2027 (schriftliche und mündliche Prüfung)",
         "confidence": 1.0
       },
       {
         "dates": [
+          "07.12.2027",
           "14.12.2027"
         ],
         "type": "combined",
-        "schriftlich": "14.12.2027",
+        "schriftlich": "07.12.2027",
         "muendlich": "14.12.2027",
         "anmeldeschluss": null,
         "status": "unknown",
-        "source": "section",
-        "evidence": "riftliche und mündliche Prüfung) 13. Oktober 2027 (mündliche Wiederholungsprüfung) 07. Dezember und 14. Dezember 2027 (schriftliche und mündliche Prüfung) 14. Dezember 2027 (mündliche Wiederholungsprü",
+        "source": "line",
+        "evidence": "07. Dezember 2027 und 14. Dezember 2027 (schriftliche und mündliche Prüfung)",
         "confidence": 1.0
       }
     ],
@@ -2304,6 +2317,7 @@
     ],
     "keyword_score": "11/12",
     "strategies_used": [
+      "line",
       "section",
       "list",
       "text_block"
@@ -2311,8 +2325,10 @@
     "url_used": "https://www.ihk.de/braunschweig/aus-und-weiterbildung/weiterbildung/zertifizierter-wohnimmobilienverwalter-5605394",
     "from_cache": false,
     "validation_errors": [],
-    "validation_warnings": [],
-    "timestamp": "2026-12-14T14:04:31.272041"
+    "validation_warnings": [
+      "NEUE Termine: 02.06.2027, 06.10.2027, 07.12.2027, 18.08.2027, 27.01.2027, 31.03.2027"
+    ],
+    "timestamp": "2026-12-14T14:28:52.822234"
   },
   {
     "id": "ihk-oldenburg",
@@ -2402,7 +2418,7 @@
     "from_cache": false,
     "validation_errors": [],
     "validation_warnings": [],
-    "timestamp": "2026-12-14T14:04:51.051665"
+    "timestamp": "2026-12-14T14:29:15.949171"
   },
   {
     "id": "ihk-emden",
@@ -2446,19 +2462,6 @@
     "exam_events": [
       {
         "dates": [
-          "29.11.2026"
-        ],
-        "type": "schriftlich",
-        "schriftlich": "29.11.2026",
-        "muendlich": null,
-        "anmeldeschluss": null,
-        "status": "unknown",
-        "source": "section",
-        "evidence": "er Prüfungsteil (voraussichtlich) Anmeldung ab (10.00 Uhr) Anmeldeschluss bis 22.02.2027 25.02.2027 29.11.2026 05.02.2027 Wichtige Informationen: Eine Abmeldung kann nur schriftlich per E-Mail oder üb",
-        "confidence": 1.0
-      },
-      {
-        "dates": [
           "22.02.2027",
           "25.02.2027",
           "05.02.2027"
@@ -2485,8 +2488,10 @@
     "url_used": "https://www.ihk.de/duesseldorf/ausbildung/pruefungen-und-unterweisungen2/sachkundepruefungen/einfuehrung-zertifizierter-verwalter-5142948",
     "from_cache": false,
     "validation_errors": [],
-    "validation_warnings": [],
-    "timestamp": "2026-12-14T14:05:10.799832"
+    "validation_warnings": [
+      "ENTFERNTE Termine: 29.11.2026"
+    ],
+    "timestamp": "2026-12-14T14:29:39.183417"
   },
   {
     "id": "ihk-dortmund",
@@ -2590,16 +2595,16 @@
       }
     ],
     "fees": [
+      "166 €",
+      "149 €",
       "116 €",
       "293 €",
-      "62 €",
-      "160 €",
-      "265 €",
-      "100 €",
-      "149 €",
       "117 €",
+      "265 €",
+      "160 €",
       "125 €",
-      "166 €"
+      "100 €",
+      "62 €"
     ],
     "keyword_score": "9/12",
     "strategies_used": [
@@ -2610,7 +2615,7 @@
     "from_cache": false,
     "validation_errors": [],
     "validation_warnings": [],
-    "timestamp": "2026-12-14T14:05:30.856546"
+    "timestamp": "2026-12-14T14:30:02.548799"
   },
   {
     "id": "ihk-bielefeld",
@@ -2682,9 +2687,9 @@
       }
     ],
     "fees": [
+      "290 €",
       "170 €",
-      "54 €",
-      "290 €"
+      "54 €"
     ],
     "keyword_score": "11/12",
     "strategies_used": [
@@ -2695,7 +2700,6 @@
     "from_cache": false,
     "validation_errors": [],
     "validation_warnings": [
-      "Datum in der Vergangenheit: 07.01.2026",
       "Datum in der Vergangenheit: 18.02.2026",
       "Datum in der Vergangenheit: 20.02.2026",
       "Datum in der Vergangenheit: 03.02.2026",
@@ -2725,14 +2729,13 @@
       "Datum in der Vergangenheit: 23.10.2026",
       "Datum in der Vergangenheit: 06.10.2026",
       "Datum in der Vergangenheit: 03.11.2026",
-      "Event komplett vergangen, entfernt: 07.01.2026",
       "Event komplett vergangen, entfernt: 18.02.2026, 20.02.2026, 03.02.2026",
       "Event komplett vergangen, entfernt: 15.04.2026, 17.04.2026, 31.03.2026",
       "Event komplett vergangen, entfernt: 28.05.2026, 29.05.2026, 14.05.2026",
       "Event komplett vergangen, entfernt: 19.08.2026, 21.08.2026, 04.08.2026",
       "Event komplett vergangen, entfernt: 21.10.2026, 23.10.2026, 06.10.2026"
     ],
-    "timestamp": "2026-12-14T14:05:51.149026"
+    "timestamp": "2026-12-14T14:30:26.241586"
   },
   {
     "id": "ihk-aachen",
@@ -2868,7 +2871,7 @@
       "Datum in der Vergangenheit: 23.01.2026",
       "Event komplett vergangen, entfernt: 23.01.2026"
     ],
-    "timestamp": "2026-12-14T14:06:11.022702"
+    "timestamp": "2026-12-14T14:30:49.296968"
   },
   {
     "id": "ihk-wuppertal",
@@ -2917,11 +2920,12 @@
       {
         "dates": [
           "01.02.2027",
+          "15.02.2027",
           "16.02.2027"
         ],
         "type": "combined",
         "schriftlich": "01.02.2027",
-        "muendlich": "16.02.2027",
+        "muendlich": "15.02.2027",
         "anmeldeschluss": null,
         "status": "unknown",
         "source": "table",
@@ -2931,11 +2935,12 @@
       {
         "dates": [
           "05.04.2027",
+          "28.04.2027",
           "29.04.2027"
         ],
         "type": "combined",
         "schriftlich": "05.04.2027",
-        "muendlich": "29.04.2027",
+        "muendlich": "28.04.2027",
         "anmeldeschluss": null,
         "status": "unknown",
         "source": "table",
@@ -2945,11 +2950,12 @@
       {
         "dates": [
           "07.06.2027",
+          "16.06.2027",
           "17.06.2027"
         ],
         "type": "combined",
         "schriftlich": "07.06.2027",
-        "muendlich": "17.06.2027",
+        "muendlich": "16.06.2027",
         "anmeldeschluss": null,
         "status": "unknown",
         "source": "table",
@@ -2959,11 +2965,12 @@
       {
         "dates": [
           "07.09.2027",
+          "29.09.2027",
           "30.09.2027"
         ],
         "type": "combined",
         "schriftlich": "07.09.2027",
-        "muendlich": "30.09.2027",
+        "muendlich": "29.09.2027",
         "anmeldeschluss": null,
         "status": "unknown",
         "source": "table",
@@ -2986,9 +2993,10 @@
     "validation_errors": [],
     "validation_warnings": [
       "Datum in der Vergangenheit: 01.01.2026",
-      "Event komplett vergangen, entfernt: 01.01.2026"
+      "Event komplett vergangen, entfernt: 01.01.2026",
+      "NEUE Termine: 15.02.2027, 16.06.2027, 28.04.2027, 29.09.2027"
     ],
-    "timestamp": "2026-12-14T14:06:30.886586"
+    "timestamp": "2026-12-14T14:31:12.499722"
   },
   {
     "id": "ihk-hagen",
@@ -3039,20 +3047,6 @@
       },
       {
         "dates": [
-          "16.12.2026",
-          "08.01.2027"
-        ],
-        "type": "combined",
-        "schriftlich": "16.12.2026",
-        "muendlich": "08.01.2027",
-        "anmeldeschluss": null,
-        "status": "ausgebucht",
-        "source": "section",
-        "evidence": "arum sollte ich zertifizierter Verwalter werden? Informationen zur Prüfung Anmeldung zur Prüfung ab 16.12.2026 möglich Was ist ein zertifizierter Verwalter? Als zertifizierter Verwalter darf sich bezeichnen, wer vor einer Industrie- und Handelskammer durch eine Prüfung nachgewiesen hat, dass er über",
-        "confidence": 1.0
-      },
-      {
-        "dates": [
           "16.02.2027",
           "22.02.2027"
         ],
@@ -3091,20 +3085,6 @@
         "status": "unknown",
         "source": "table",
         "evidence": "08.06.2027 14.06.2027 08.03.2027",
-        "confidence": 1.0
-      },
-      {
-        "dates": [
-          "12.07.2027",
-          "09.08.2027"
-        ],
-        "type": "combined",
-        "schriftlich": "12.07.2027",
-        "muendlich": "09.08.2027",
-        "anmeldeschluss": null,
-        "status": "unknown",
-        "source": "section",
-        "evidence": " 08.01.2027 08.06.2027 14.06.2027 08.03.2027 07.09.2027 09.09.2027 07.06.2027 12.10.2027 14.10.2027 12.07.2027 09.11.2027 16.11.2027 09.08.2027 Ablauf der Prüfung Die Prüfung „Zertifizierter Verwalter“ setzt sich aus einem schriftlic",
         "confidence": 1.0
       },
       {
@@ -3165,9 +3145,10 @@
       "Datum in der Vergangenheit: 03.08.2026",
       "Datum in der Vergangenheit: 10.11.2026",
       "Datum in der Vergangenheit: 27.10.2026",
-      "Event komplett vergangen, entfernt: 03.08.2026"
+      "Event komplett vergangen, entfernt: 03.08.2026",
+      "ENTFERNTE Termine: 08.01.2027, 09.08.2027, 12.07.2027, 16.12.2026"
     ],
-    "timestamp": "2026-12-14T14:06:50.711018"
+    "timestamp": "2026-12-14T14:31:35.677520"
   },
   {
     "id": "ihk-bochum",
@@ -3351,7 +3332,7 @@
     "from_cache": false,
     "validation_errors": [],
     "validation_warnings": [],
-    "timestamp": "2026-12-14T14:07:10.515715"
+    "timestamp": "2026-12-14T14:31:58.766114"
   },
   {
     "id": "ihk-mainz",
@@ -3440,7 +3421,7 @@
     "from_cache": false,
     "validation_errors": [],
     "validation_warnings": [],
-    "timestamp": "2026-12-14T14:07:30.315603"
+    "timestamp": "2026-12-14T14:32:21.785326"
   },
   {
     "id": "ihk-trier",
@@ -3609,7 +3590,7 @@
       "Datum in der Vergangenheit: 21.09.2026",
       "Event komplett vergangen, entfernt: 21.09.2026"
     ],
-    "timestamp": "2026-12-14T14:07:50.601015"
+    "timestamp": "2026-12-14T14:32:45.063312"
   },
   {
     "id": "ihk-leipzig",
@@ -3622,10 +3603,10 @@
     "stage": "parser_c",
     "dates_2026": [
       "11.03.2027",
-      "05.05.2027",
       "18.02.2027",
-      "26.05.2027",
       "25.08.2027",
+      "05.05.2027",
+      "26.05.2027",
       "15.09.2027"
     ],
     "exam_events": [
@@ -3700,7 +3681,7 @@
     "from_cache": false,
     "validation_errors": [],
     "validation_warnings": [],
-    "timestamp": "2026-12-14T14:08:10.384276"
+    "timestamp": "2026-12-14T14:33:07.849528"
   },
   {
     "id": "ihk-chemnitz",
@@ -3724,14 +3705,14 @@
     "status": "ok",
     "stage": "parser_c",
     "dates_2026": [
-      "06.01.2027",
-      "16.06.2027",
       "17.02.2027",
       "07.04.2027",
-      "24.02.2027",
       "03.06.2027",
+      "16.06.2027",
+      "06.01.2027",
       "22.04.2027",
       "03.02.2027",
+      "24.02.2027",
       "21.04.2027"
     ],
     "exam_events": [
@@ -3792,7 +3773,7 @@
     "from_cache": false,
     "validation_errors": [],
     "validation_warnings": [],
-    "timestamp": "2026-12-14T14:08:52.228020"
+    "timestamp": "2026-12-14T14:33:54.120331"
   },
   {
     "id": "ihk-halle",
@@ -3864,18 +3845,18 @@
     "status": "ok",
     "stage": "parser_c",
     "dates_2026": [
-      "30.03.2027",
-      "25.05.2027",
       "15.06.2027",
-      "27.07.2027",
-      "28.09.2027",
+      "25.05.2027",
+      "20.04.2027",
+      "17.08.2027",
+      "19.10.2027",
       "13.12.2027",
+      "27.07.2027",
+      "30.03.2027",
+      "16.02.2027",
       "22.11.2027",
       "26.01.2027",
-      "19.10.2027",
-      "16.02.2027",
-      "17.08.2027",
-      "20.04.2027"
+      "28.09.2027"
     ],
     "exam_events": [
       {
@@ -3974,7 +3955,7 @@
     "from_cache": false,
     "validation_errors": [],
     "validation_warnings": [],
-    "timestamp": "2026-12-14T14:09:29.192501"
+    "timestamp": "2026-12-14T14:34:34.971436"
   },
   {
     "id": "ihk-suhl",

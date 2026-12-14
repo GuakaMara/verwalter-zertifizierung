@@ -8,90 +8,102 @@
   "status": "ok",
   "stage": "parser_a",
   "dates_2026": [
+    "02.06.2027",
     "03.02.2027",
+    "06.10.2027",
     "07.04.2027",
+    "07.12.2027",
     "09.06.2027",
     "13.10.2027",
     "14.12.2027",
-    "25.08.2027"
+    "18.08.2027",
+    "25.08.2027",
+    "27.01.2027",
+    "31.03.2027"
   ],
   "exam_events": [
     {
       "dates": [
+        "27.01.2027",
         "03.02.2027"
       ],
       "type": "combined",
-      "schriftlich": "03.02.2027",
+      "schriftlich": "27.01.2027",
       "muendlich": "03.02.2027",
       "anmeldeschluss": null,
       "status": "unknown",
-      "source": "section",
-      "evidence": "Prüfungstermine: 27. Januar und 03. Februar 2027 (schriftliche und mündliche Prüfung) 03. Februar 2027 (mündliche Wiederholungsprüfu",
+      "source": "line",
+      "evidence": "27. Januar 2027 und 03. Februar 2027 (schriftliche und mündliche Prüfung)",
       "confidence": 1.0
     },
     {
       "dates": [
+        "31.03.2027",
         "07.04.2027"
       ],
       "type": "combined",
-      "schriftlich": "07.04.2027",
+      "schriftlich": "31.03.2027",
       "muendlich": "07.04.2027",
       "anmeldeschluss": null,
       "status": "unknown",
-      "source": "section",
-      "evidence": "(schriftliche und mündliche Prüfung) 03. Februar 2027 (mündliche Wiederholungsprüfung) 31. März und 07. April 2027 (schriftliche und mündliche Prüfung) 07. April 2027 (mündliche Wiederholungsprüfung) ",
+      "source": "line",
+      "evidence": "31. März 2027 und 07. April 2027 (schriftliche und mündliche Prüfung)",
       "confidence": 1.0
     },
     {
       "dates": [
+        "02.06.2027",
         "09.06.2027"
       ],
       "type": "combined",
-      "schriftlich": "09.06.2027",
+      "schriftlich": "02.06.2027",
       "muendlich": "09.06.2027",
       "anmeldeschluss": null,
       "status": "unknown",
-      "source": "section",
-      "evidence": "7 (schriftliche und mündliche Prüfung) 07. April 2027 (mündliche Wiederholungsprüfung) 02. Juni und 09. Juni 2027 (schriftliche und mündliche Prüfung) 09. Juni 2027 (mündliche Wiederholungsprüfung) 18",
+      "source": "line",
+      "evidence": "02. Juni 2027 und 09. Juni 2027 (schriftliche und mündliche Prüfung)",
       "confidence": 1.0
     },
     {
       "dates": [
+        "18.08.2027",
         "25.08.2027"
       ],
       "type": "combined",
-      "schriftlich": "25.08.2027",
+      "schriftlich": "18.08.2027",
       "muendlich": "25.08.2027",
       "anmeldeschluss": null,
       "status": "unknown",
-      "source": "section",
-      "evidence": " (schriftliche und mündliche Prüfung) 09. Juni 2027 (mündliche Wiederholungsprüfung) 18. August und 25. August 2027 (schriftliche und mündliche Prüfung) 25. August 2027 (mündliche Wiederholungsprüfung",
+      "source": "line",
+      "evidence": "18. August 2027 und 25. August 2027 (schriftliche und mündliche Prüfung)",
       "confidence": 1.0
     },
     {
       "dates": [
+        "06.10.2027",
         "13.10.2027"
       ],
       "type": "combined",
-      "schriftlich": "13.10.2027",
+      "schriftlich": "06.10.2027",
       "muendlich": "13.10.2027",
       "anmeldeschluss": null,
       "status": "unknown",
-      "source": "section",
-      "evidence": "chriftliche und mündliche Prüfung) 25. August 2027 (mündliche Wiederholungsprüfung) 06. Oktober und 13. Oktober 2027 (schriftliche und mündliche Prüfung) 13. Oktober 2027 (mündliche Wiederholungsprüfu",
+      "source": "line",
+      "evidence": "06. Oktober 2027 und 13. Oktober 2027 (schriftliche und mündliche Prüfung)",
       "confidence": 1.0
     },
     {
       "dates": [
+        "07.12.2027",
         "14.12.2027"
       ],
       "type": "combined",
-      "schriftlich": "14.12.2027",
+      "schriftlich": "07.12.2027",
       "muendlich": "14.12.2027",
       "anmeldeschluss": null,
       "status": "unknown",
-      "source": "section",
-      "evidence": "riftliche und mündliche Prüfung) 13. Oktober 2027 (mündliche Wiederholungsprüfung) 07. Dezember und 14. Dezember 2027 (schriftliche und mündliche Prüfung) 14. Dezember 2027 (mündliche Wiederholungsprü",
+      "source": "line",
+      "evidence": "07. Dezember 2027 und 14. Dezember 2027 (schriftliche und mündliche Prüfung)",
       "confidence": 1.0
     }
   ],
@@ -103,6 +115,7 @@
   ],
   "keyword_score": "11/12",
   "strategies_used": [
+    "line",
     "section",
     "list",
     "text_block"
@@ -110,6 +123,8 @@
   "url_used": "https://www.ihk.de/braunschweig/aus-und-weiterbildung/weiterbildung/zertifizierter-wohnimmobilienverwalter-5605394",
   "from_cache": false,
   "validation_errors": [],
-  "validation_warnings": [],
-  "timestamp": "2026-12-14T14:04:31.272041"
+  "validation_warnings": [
+    "NEUE Termine: 02.06.2027, 06.10.2027, 07.12.2027, 18.08.2027, 27.01.2027, 31.03.2027"
+  ],
+  "timestamp": "2026-12-14T14:28:52.822234"
 }

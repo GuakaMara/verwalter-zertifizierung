@@ -16,19 +16,6 @@
   "exam_events": [
     {
       "dates": [
-        "29.11.2026"
-      ],
-      "type": "schriftlich",
-      "schriftlich": "29.11.2026",
-      "muendlich": null,
-      "anmeldeschluss": null,
-      "status": "unknown",
-      "source": "section",
-      "evidence": "er Prüfungsteil (voraussichtlich) Anmeldung ab (10.00 Uhr) Anmeldeschluss bis 22.02.2027 25.02.2027 29.11.2026 05.02.2027 Wichtige Informationen: Eine Abmeldung kann nur schriftlich per E-Mail oder üb",
-      "confidence": 1.0
-    },
-    {
-      "dates": [
         "22.02.2027",
         "25.02.2027",
         "05.02.2027"
@@ -55,6 +42,8 @@
   "url_used": "https://www.ihk.de/duesseldorf/ausbildung/pruefungen-und-unterweisungen2/sachkundepruefungen/einfuehrung-zertifizierter-verwalter-5142948",
   "from_cache": false,
   "validation_errors": [],
-  "validation_warnings": [],
-  "timestamp": "2026-12-14T14:05:10.799832"
+  "validation_warnings": [
+    "ENTFERNTE Termine: 29.11.2026"
+  ],
+  "timestamp": "2026-12-14T14:29:39.183417"
 }

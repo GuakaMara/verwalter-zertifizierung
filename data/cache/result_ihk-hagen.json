@@ -47,20 +47,6 @@
     },
     {
       "dates": [
-        "16.12.2026",
-        "08.01.2027"
-      ],
-      "type": "combined",
-      "schriftlich": "16.12.2026",
-      "muendlich": "08.01.2027",
-      "anmeldeschluss": null,
-      "status": "ausgebucht",
-      "source": "section",
-      "evidence": "arum sollte ich zertifizierter Verwalter werden? Informationen zur Prüfung Anmeldung zur Prüfung ab 16.12.2026 möglich Was ist ein zertifizierter Verwalter? Als zertifizierter Verwalter darf sich bezeichnen, wer vor einer Industrie- und Handelskammer durch eine Prüfung nachgewiesen hat, dass er über",
-      "confidence": 1.0
-    },
-    {
-      "dates": [
         "16.02.2027",
         "22.02.2027"
       ],
@@ -99,20 +85,6 @@
       "status": "unknown",
       "source": "table",
       "evidence": "08.06.2027 14.06.2027 08.03.2027",
-      "confidence": 1.0
-    },
-    {
-      "dates": [
-        "12.07.2027",
-        "09.08.2027"
-      ],
-      "type": "combined",
-      "schriftlich": "12.07.2027",
-      "muendlich": "09.08.2027",
-      "anmeldeschluss": null,
-      "status": "unknown",
-      "source": "section",
-      "evidence": " 08.01.2027 08.06.2027 14.06.2027 08.03.2027 07.09.2027 09.09.2027 07.06.2027 12.10.2027 14.10.2027 12.07.2027 09.11.2027 16.11.2027 09.08.2027 Ablauf der Prüfung Die Prüfung „Zertifizierter Verwalter“ setzt sich aus einem schriftlic",
       "confidence": 1.0
     },
     {
@@ -173,7 +145,8 @@
     "Datum in der Vergangenheit: 03.08.2026",
     "Datum in der Vergangenheit: 10.11.2026",
     "Datum in der Vergangenheit: 27.10.2026",
-    "Event komplett vergangen, entfernt: 03.08.2026"
+    "Event komplett vergangen, entfernt: 03.08.2026",
+    "ENTFERNTE Termine: 08.01.2027, 09.08.2027, 12.07.2027, 16.12.2026"
   ],
-  "timestamp": "2026-12-14T14:06:50.711018"
+  "timestamp": "2026-12-14T14:31:35.677520"
 }

@@ -13,8 +13,10 @@
     "11.08.2027",
     "15.02.2027",
     "16.04.2027",
+    "17.12.2026",
     "23.02.2027",
     "23.04.2026",
+    "27.10.2027",
     "30.12.2026"
   ],
   "exam_events": [
@@ -56,12 +58,25 @@
       "source": "line",
       "evidence": "11.08.2027 – schriftliche/mündliche Prüfung | Anmeldung ab 07.06.2027 möglich",
       "confidence": 1.0
+    },
+    {
+      "dates": [
+        "27.10.2027"
+      ],
+      "type": "combined",
+      "schriftlich": "27.10.2027",
+      "muendlich": "27.10.2027",
+      "anmeldeschluss": null,
+      "status": "anmeldung_moeglich",
+      "source": "line",
+      "evidence": "27.10.2027 – schriftliche/mündliche Prüfung | Anmeldung ab 09.08.2027 möglich",
+      "confidence": 1.0
     }
   ],
   "fees": [
-    "240 €",
+    "50 €",
     "145 €",
-    "50 €"
+    "240 €"
   ],
   "keyword_score": "9/12",
   "strategies_used": [
@@ -72,6 +87,8 @@
   "url_used": "https://www.ihk.de/karlsruhe/fachthemen/recht/gewerbetreibende-nach-34c-gewo/wohnimmobilienverwalter/zertifizierter-wohnimmobilienverwalter-4926478",
   "from_cache": false,
   "validation_errors": [],
-  "validation_warnings": [],
-  "timestamp": "2026-12-14T13:56:36.783082"
+  "validation_warnings": [
+    "NEUE Termine: 27.10.2027"
+  ],
+  "timestamp": "2026-12-14T14:19:56.829136"
 }
