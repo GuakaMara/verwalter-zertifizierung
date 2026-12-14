@@ -170,7 +170,42 @@
     "availability": "pdf",
     "parser": "B",
     "url": "https://www.ihk-nuernberg.de/weiterbildung/sach-und-fachkundepruefungen/pruefung-zertifizierter-verwalter",
-    "notes": "Termine stehen nur im PDF-Anmeldeformular, das auf der Seite verlinkt ist (Dateiname enthält das Jahr, daher automatische PDF-Suche). Geprüft 14.12.2026: 6 Termine 2027."
+    "notes": "Termine stehen nur im PDF-Anmeldeformular. Das PDF enthält zwei übereinanderliegende Textebenen (2026 und 2027) und ist maschinell nicht sauber lesbar, daher manuell gepflegt. JÄHRLICH PRÜFEN: neues Formular auf der Seite.",
+    "manual_dates": [
+      {
+        "schriftlich": "29.01.2027",
+        "anmeldeschluss": "29.12.2026",
+        "source": "PDF Anmeldeformular-WEG-Verwalter-2027.pdf (gelesen 14.12.2026)"
+      },
+      {
+        "schriftlich": "19.03.2027",
+        "anmeldeschluss": "19.02.2027",
+        "source": "PDF Anmeldeformular-WEG-Verwalter-2027.pdf (gelesen 14.12.2026)"
+      },
+      {
+        "schriftlich": "28.05.2027",
+        "anmeldeschluss": "28.04.2027",
+        "source": "PDF Anmeldeformular-WEG-Verwalter-2027.pdf (gelesen 14.12.2026)"
+      },
+      {
+        "schriftlich": "30.07.2027",
+        "anmeldeschluss": "30.06.2027",
+        "source": "PDF Anmeldeformular-WEG-Verwalter-2027.pdf (gelesen 14.12.2026)"
+      },
+      {
+        "schriftlich": "24.09.2027",
+        "anmeldeschluss": "24.08.2027",
+        "source": "PDF Anmeldeformular-WEG-Verwalter-2027.pdf (gelesen 14.12.2026)"
+      },
+      {
+        "schriftlich": "19.11.2027",
+        "anmeldeschluss": "19.10.2027",
+        "source": "PDF Anmeldeformular-WEG-Verwalter-2027.pdf (gelesen 14.12.2026)"
+      }
+    ],
+    "fees": [
+      "369,50 €"
+    ]
   },
   {
     "id": "ihk-augsburg",
