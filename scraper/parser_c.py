@@ -178,7 +178,9 @@ def parse(url: str, ihk_id: str, wait_seconds: int = 5, verbose: bool = True, lu
             extra_events = []
             for e in parser_a_result.exam_events:
                 e_dates = set(_event_dates(e))
-                if not e_dates & lux_date_set:  # kein Overlap mit Lux
+                # Nur klar erkannte Termine der Seite ergänzen: ein loses Datum im
+                # Fließtext (z.B. "bis 31.12.2026") ist kein Prüfungstermin.
+                if not e_dates & lux_date_set and e.schriftlich:  # kein Overlap mit Lux
                     extra_events.append(e)
 
             if extra_events:
