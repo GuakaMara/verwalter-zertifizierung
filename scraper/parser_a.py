@@ -299,9 +299,15 @@ def parse(html: str, ihk_id: str, url: str = "") -> ScrapeResult:
     # "Anmeldung möglich ab"-Daten bestehen, sind keine Prüfungstermine.
     noise = ignored_dates | _period_dates(full_text)
     if noise:
+        # Zusammen mit den Daten der sauber erkannten Termine: ein Event, das nur
+        # aus solchen Daten besteht, ist eine falsch gruppierte Wiederholung.
+        known = set(noise)
+        for e in events:
+            if getattr(e, "_structured", False):
+                known.update(e.dates)
         events = [
             e for e in events
-            if getattr(e, "_structured", False) or not set(e.dates).issubset(noise)
+            if getattr(e, "_structured", False) or not set(e.dates).issubset(known)
         ]
 
     # Sort chronologically
