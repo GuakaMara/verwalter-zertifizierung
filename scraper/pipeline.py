@@ -292,7 +292,11 @@ def _run_fallback_chain(ihk: dict, opts: dict, verbose: bool) -> ScrapeResult:
     # Termin, sonst wird das verlinkte PDF ausgewertet.
     prefers_pdf = avail == "pdf" or parser_type == "B"
     has_clear_event = any(getattr(e, "schriftlich", None) for e in result.exam_events)
-    if result.success and (result.exam_events or not needs_browser) and (has_clear_event or not prefers_pdf):
+    # merge_lux: Seite UND Portal haben Termine, die zusammengeführt werden
+    # müssen (Parser C übernimmt Portal-Termine und ergänzt die der Seite).
+    force_browser = bool(ihk.get("merge_lux")) and not opts.get("skip_browser") and parser_c.is_available()
+    if (result.success and not force_browser and (result.exam_events or not needs_browser)
+            and (has_clear_event or not prefers_pdf)):
         if verbose:
             _print_result(result)
         return result
@@ -354,7 +358,15 @@ def _run_fallback_chain(ihk: dict, opts: dict, verbose: bool) -> ScrapeResult:
                     if verbose:
                         print(f"   🔍 Lux-URL aus HTML erkannt: {effective_lux_url[:80]}")
 
+            parser_a_fallback = result if (force_browser and result.success and result.exam_events) else None
             result = parser_c.parse(url, ihk_id, lux_url=effective_lux_url)
+
+            if not result.success and parser_a_fallback is not None:
+                # Portal lieferte nichts: die Termine der Seite behalten
+                if verbose:
+                    print("   ↩️  Parser C ohne Ergebnis — Parser-A-Termine bleiben")
+                    _print_result(parser_a_fallback)
+                return parser_a_fallback
 
             if result.success:
                 if verbose:

@@ -176,6 +176,10 @@ def build_entries(exam_data, registry):
             mdl = event.get("muendlich")
             frist = event.get("anmeldeschluss")
 
+            # Nur mündlicher Termin bekannt (z.B. Wiederholer): keine Vollprüfung
+            if not schr and mdl:
+                continue
+
             # Fallback: wenn schriftlich fehlt, erstes Datum nehmen
             if not schr and event.get("dates"):
                 schr = event["dates"][0]

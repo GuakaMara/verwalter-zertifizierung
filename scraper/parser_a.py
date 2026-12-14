@@ -70,6 +70,12 @@ PAT_LINE_PAIR = re.compile(
     re.IGNORECASE
 )
 
+# Line-based pattern: "D1 (schriftlich …) und D2 (mündliche Prüfung)"
+PAT_LINE_SCHR_MDL = re.compile(
+    r"(" + _DATE_ANY + r")\s*\(\s*schriftlich[^)]{0,40}\)\s*(?:und|sowie|/|,|;)?\s*(" + _DATE_ANY + r")\s*\(\s*m[üu]ndlich",
+    re.IGNORECASE
+)
+
 # Negative context: dates preceded by these are NOT exam dates
 PAT_NOT_EXAM_DATE = re.compile(
     r"(?:Stand|Gültig\s+(?:ab|seit)|seit\s+dem|ab\s+dem|bis\s+zum|vom|Fassung|Version"
@@ -205,6 +211,10 @@ def _preprocess_html(html: str) -> str:
     html = re.sub(
         r"\b(\d{1,2})\.\s*(" + _MONTHS_RE + r")\s+und\s+(\d{1,2}\.\s*(?:" + _MONTHS_RE + r")\s+(\d{4}))",
         r"\1. \2 \4 und \3", html, flags=re.IGNORECASE)
+    # "4. / 11. Februar 2027" → "4. Februar 2027 / 11. Februar 2027"
+    html = re.sub(
+        r"\b(\d{1,2})\.\s*/\s*(\d{1,2})\.\s*(" + _MONTHS_RE + r")\s+(\d{4})\b",
+        r"\1. \3 \4 / \2. \3 \4", html, flags=re.IGNORECASE)
     return html
 
 
@@ -350,6 +360,24 @@ def _extract_from_lines(soup):
                 i += 1
                 continue
 
+        # "17.02.2027 (schriftlich/PC-Prüfung) und 18.02.2027 (mündliche Prüfung)"
+        sm = PAT_LINE_SCHR_MDL.search(line)
+        if sm:
+            d1 = _first_date_in(sm.group(1))
+            d2 = _first_date_in(sm.group(2))
+            if d1 and d2:
+                event = ExamEvent(dates=[d1, d2])
+                event.source = "line"
+                event.evidence = line[:300]
+                event.type = "combined"
+                event.schriftlich = d1
+                event.muendlich = d2
+                event._structured = True
+                _detect_status(event, line)
+                events.append(event)
+                i += 1
+                continue
+
         # Look for pattern: "DD.MM.YYYY – schriftliche/mündliche Prüfung"
         match = PAT_LINE_EXAM.search(line)
         if match:
@@ -441,6 +469,10 @@ def _extract_from_tables(soup, ignored_dates=None):
                     ignored_dates.update(d["date"] for d in extract_all_dates(reg_text))
                 if not event.dates:
                     continue
+                # Tabelle hat eine Schriftlich-Spalte, die Zeile aber keinen
+                # schriftlichen Termin (z.B. reine Wiederholer-Mündliche): keine Vollprüfung.
+                if "schriftlich" in col_map and not event.schriftlich:
+                    continue
             else:
                 # Table row = usually one event, even with >3 dates use proximity
                 event = _build_single_event(row_text, dates_2026)
@@ -482,6 +514,15 @@ def _detect_table_columns(header_row):
             col_map["date"] = i
         elif COL_STATUS.search(text):
             col_map["status"] = i
+
+    # Nur "Anmeldeschluss" erkannt (z.B. Kopfzeile "2026 / 2027 | Anmeldeschluss"):
+    # die erste unbeschriftete Spalte ist die Terminspalte.
+    if "deadline" in col_map and "schriftlich" not in col_map and "date" not in col_map:
+        used = set(col_map.values())
+        for i in range(len(cells)):
+            if i not in used:
+                col_map["date"] = i
+                break
 
     return col_map if col_map else None
 
@@ -585,6 +626,10 @@ def _extract_with_columns(cells, col_map, row_text):
                         all_dates.insert(0, lab_schr)
                 else:
                     event.schriftlich = dates_2026[0]["date"]
+                    # "4. Februar 2027 / 11. Februar 2027": zweiter Tag = mündlich
+                    if (len(dates_2026) == 2 and not event.muendlich and "muendlich" not in col_map
+                            and re.search(r"\d{4}\s*/\s*\d", cell_text)):
+                        event.muendlich = dates_2026[1]["date"]
         elif role == "status":
             _detect_status(event, cell_text)
 

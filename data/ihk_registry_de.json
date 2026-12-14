@@ -68,7 +68,8 @@
     "parser": "C",
     "url": "https://www.ihk.de/heilbronn-franken/produktmarken/branchen/gewerbeportal/immobilien/wohnimmobilienverwalter/einfuehrung-zertifizierter-verwalter-6049444",
     "lux_url": "https://eoa2.bildung1.gfi.ihk.de/kammer/heilbronn-franken/anmeldung/weg",
-    "notes": "Tabelle auf der Seite zeigt nur die nächsten Termine, das Lux-Portal weitere. Beide Quellen werden zusammengeführt. Geprüft 14.12.2026."
+    "notes": "Tabelle auf der Seite zeigt nur die nächsten Termine, das Lux-Portal weitere. Beide Quellen werden zusammengeführt. Geprüft 14.12.2026.",
+    "merge_lux": true
   },
   {
     "id": "ihk-freiburg",
@@ -263,10 +264,10 @@
     "state": "Bayern",
     "lat": 50.2612,
     "lon": 10.9627,
-    "availability": "on_request",
+    "availability": "online",
     "parser": "A",
-    "url": "https://www.ihk.de/coburg/bildung/weiterbildung/fortbildungspruefungen/",
-    "notes": "Prüfung angeboten, Termine auf Anfrage. Kontakt: Doris Köhler, 09561 742 623"
+    "url": "https://www.ihk.de/coburg/beratung-und-service/gewerbeerlaubnisse/wohnimmobilienverwalter-34-c-abs-1-s-1-nr-4--5819076",
+    "notes": "Termine als Textzeilen auf der Seite (\"TT.MM.JJJJ (schriftlich/PC-Prüfung) und TT.MM.JJJJ (mündliche Prüfung)\"). Anmeldeschluss jeweils 30 Kalendertage vorher. Geprüft 14.12.2026: 4 Termine 2027."
   },
   {
     "id": "ihk-wuerzburg",
@@ -954,11 +955,11 @@
     "lat": 54.3233,
     "lon": 10.1228,
     "availability": "online_js",
-    "url": "https://www.ihk.de/schleswig-holstein/bildung/ihk-pruefungen/zvw-ki-5738474",
+    "url": "https://www.ihk.de/schleswig-holstein/bildung/fachkundepruefungen-unterrichtungen/zertifzierter-verwalter-5738394",
     "fee": "250 €",
     "parser": "C",
     "lux_url": "https://eoa2.bildung1.gfi.ihk.de/kammer/kiel/anmeldung/weg",
-    "notes": "Anmeldung über Lux-Portal (iframe). Am 14.12.2026 waren dort keine Termine eingestellt."
+    "notes": "Termintabelle (schriftlich / mündlich | Anmeldeschluss) auf der Infoseite. Anmeldung über Lux-Portal. Geprüft 14.12.2026: 5 Termine 2027."
   },
   {
     "id": "ihk-luebeck",
