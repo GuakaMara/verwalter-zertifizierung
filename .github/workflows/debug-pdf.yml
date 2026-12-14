@@ -1,0 +1,26 @@
+name: Debug PDF
+
+on:
+  workflow_dispatch:
+    inputs:
+      url:
+        description: 'PDF-URL'
+        required: true
+
+permissions:
+  contents: read
+
+jobs:
+  debug:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install requests pdfplumber
+      - name: PDF untersuchen
+        env:
+          PDF_URL: ${{ inputs.url }}
+        run: python3 tools/debug_pdf.py "$PDF_URL"
