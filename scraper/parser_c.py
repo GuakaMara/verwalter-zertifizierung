@@ -384,6 +384,9 @@ def _events_from_lux_api(payloads: list, verbose: bool = True) -> list:
                     if 1 <= md <= 31 and 1 <= mm <= 12:
                         mdl = f"{md:02d}.{mm:02d}.{my}"
 
+                if not mdl and re.search(r"m[uü]ndlich.{0,60}(gleichen|selben)\s+Tag", info, re.IGNORECASE):
+                    mdl = schr
+
                 # Anmeldefrist: UTC-Zeitstempel → Datum in deutscher Zeit
                 frist = None
                 raw = d.get("anmeldefrist")

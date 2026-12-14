@@ -352,7 +352,7 @@ def _extract_from_tables(soup):
 
         for row in rows[1:] if col_map else rows:
             cells = row.find_all(["td", "th"])
-            row_text = row.get_text(separator=" ", strip=True)
+            row_text = _normalize_date_spacing(row.get_text(separator=" ", strip=True))
             row_dates = extract_all_dates(row_text)
             dates_2026 = [d for d in row_dates if d["year"] in VALID_YEARS]
 
@@ -398,6 +398,51 @@ def _detect_table_columns(header_row):
     return col_map if col_map else None
 
 
+def _normalize_date_spacing(text):
+    """ "28 .01.2027" / "27. 05.2027" / "10 .02./11.02.2027" → ohne Leerzeichen."""
+    text = re.sub(r"(\d{1,2})\s*\.\s*(\d{1,2})\s*\.\s*(\d{4})", r"\1.\2.\3", text)
+    text = re.sub(r"(\d{1,2})\s*\.\s*(\d{1,2})\s*\.\s*/", r"\1.\2./", text)
+    return text
+
+
+def _first_date_in(text):
+    """
+    Erstes Datum im Text (TT.MM.JJJJ) im gültigen Jahr. Versteht auch
+    Bereiche ohne Jahr am Anfang ("10.02./11.02.2027" → 10.02.2027) und
+    zweistellige Jahre ("15.12.26").
+    """
+    text = _normalize_date_spacing(text)
+    m = re.search(r"(\d{1,2})\.(\d{1,2})\.\s*/\s*\d{1,2}\.\d{1,2}\.(\d{4})", text)
+    cands = []
+    if m and 1 <= int(m.group(2)) <= 12 and 1 <= int(m.group(1)) <= 31:
+        cands.append((m.start(), normalize_date(m.group(1), m.group(2), m.group(3)), m.group(3)))
+    for d in extract_all_dates(text):
+        cands.append((d["pos"], d["date"], d["year"]))
+    m2 = re.search(r"(?<!\d)(\d{1,2})\.(\d{1,2})\.(\d{2})(?!\d)", text)
+    if m2 and 1 <= int(m2.group(2)) <= 12 and 1 <= int(m2.group(1)) <= 31:
+        y = "20" + m2.group(3)
+        cands.append((m2.start(), normalize_date(m2.group(1), m2.group(2), y), y))
+    cands = [c for c in cands if c[2] in VALID_YEARS]
+    if not cands:
+        return None
+    cands.sort(key=lambda c: c[0])
+    return cands[0][1]
+
+
+def _split_labeled_cell(cell_text):
+    """
+    Zelle mit beiden Terminen, z.B.
+      "Schriftlich 28.01.2027 Mündlich 10.02./11.02.2027"
+      "Montag 01. März 2027 (mündlich 09.03.2027)"
+    → (schriftlich, muendlich). Ohne "mündlich"-Label: (None, None).
+    """
+    text = _normalize_date_spacing(cell_text)
+    m = re.search(r"m[üu]ndl", text, re.IGNORECASE)
+    if not m:
+        return None, None
+    return _first_date_in(text[:m.start()]), _first_date_in(text[m.start():])
+
+
 def _extract_with_columns(cells, col_map, row_text):
     """Extract event data using known column positions."""
     event = ExamEvent(dates=[])
@@ -406,7 +451,7 @@ def _extract_with_columns(cells, col_map, row_text):
     for role, idx in col_map.items():
         if idx >= len(cells):
             continue
-        cell_text = cells[idx].get_text(separator=" ", strip=True)
+        cell_text = _normalize_date_spacing(cells[idx].get_text(separator=" ", strip=True))
         cell_dates = extract_all_dates(cell_text)
         dates_2026 = [d for d in cell_dates if d["year"] in VALID_YEARS]
 
@@ -424,7 +469,18 @@ def _extract_with_columns(cells, col_map, row_text):
             # Spalte "Termin"/"Prüfung" ohne eigene Schriftlich-Spalte:
             # das Datum ist der (schriftliche) Prüfungstermin.
             if "schriftlich" not in col_map and not event.schriftlich:
-                event.schriftlich = dates_2026[0]["date"]
+                lab_schr, lab_mdl = _split_labeled_cell(cell_text)
+                if lab_schr or lab_mdl:
+                    # Beide Termine mit Label in derselben Zelle
+                    event.schriftlich = lab_schr
+                    if lab_mdl and not event.muendlich:
+                        event.muendlich = lab_mdl
+                        if lab_mdl not in all_dates:
+                            all_dates.append(lab_mdl)
+                    if lab_schr and lab_schr not in all_dates:
+                        all_dates.insert(0, lab_schr)
+                else:
+                    event.schriftlich = dates_2026[0]["date"]
         elif role == "status":
             _detect_status(event, cell_text)
 
@@ -444,6 +500,8 @@ def _extract_with_columns(cells, col_map, row_text):
                     all_dates.append(found[0]["date"])
                     break
 
+    if event.schriftlich:
+        all_dates = [event.schriftlich] + [d for d in all_dates if d != event.schriftlich]
     event.dates = list(dict.fromkeys(all_dates))
 
     if event.schriftlich and event.muendlich:

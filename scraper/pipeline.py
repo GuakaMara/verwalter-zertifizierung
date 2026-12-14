@@ -288,7 +288,11 @@ def _run_fallback_chain(ihk: dict, opts: dict, verbose: bool) -> ScrapeResult:
     # Prüfungstermine liefert. Ein einzelnes Datum im Fließtext (z.B. "Stand")
     # darf den Browser-Parser nicht verhindern.
     needs_browser = avail == "online_js" or bool(ihk.get("lux_url"))
-    if result.success and (result.exam_events or not needs_browser):
+    # PDF-Kammern: Parser A zählt nur mit einem klar erkannten schriftlichen
+    # Termin, sonst wird das verlinkte PDF ausgewertet.
+    prefers_pdf = avail == "pdf" or parser_type == "B"
+    has_clear_event = any(getattr(e, "schriftlich", None) for e in result.exam_events)
+    if result.success and (result.exam_events or not needs_browser) and (has_clear_event or not prefers_pdf):
         if verbose:
             _print_result(result)
         return result
