@@ -44,7 +44,8 @@
     "lon": 8.4037,
     "availability": "online",
     "parser": "A",
-    "url": "https://www.ihk.de/karlsruhe/fachthemen/recht/gewerbetreibende-nach-34c-gewo/wohnimmobilienverwalter/zertifizierter-wohnimmobilienverwalter-4926478"
+    "url": "https://www.ihk.de/karlsruhe/fachthemen/recht/gewerbetreibende-nach-34c-gewo/wohnimmobilienverwalter/zertifizierter-wohnimmobilienverwalter-4926478",
+    "lux_check": "karlsruhe"
   },
   {
     "id": "ihk-konstanz",
@@ -161,7 +162,8 @@
     "parser": "B",
     "url": "https://www.ihk-muenchen.de/berufszugang/zulassungspflichtige-berufe/zertifizierter-wohnimmobilienverwalter/",
     "pdf_url": "https://www.ihk-muenchen.de/ihk/documents/Sach-und-Fachkundepr%C3%BCfung/Verwalter/Pruefungstermine-zertifizierter-Verwalter-nach-WEG.pdf",
-    "fee": "350 €"
+    "fee": "350 €",
+    "lux_check": "munchen"
   },
   {
     "id": "ihk-nuernberg",
@@ -302,7 +304,8 @@
     "lon": 13.405,
     "availability": "online",
     "parser": "A",
-    "url": "https://www.ihk.de/berlin/pruefungen-lehrgaenge/pruefungen/sach-und-fachkundepruefung/pruefung-zertifizierter-verwalter-5530956"
+    "url": "https://www.ihk.de/berlin/pruefungen-lehrgaenge/pruefungen/sach-und-fachkundepruefung/pruefung-zertifizierter-verwalter-5530956",
+    "lux_check": "berlin"
   },
   {
     "id": "ihk-potsdam",
@@ -375,7 +378,8 @@
     "lon": 8.6821,
     "availability": "online",
     "parser": "A",
-    "url": "https://www.frankfurt-main.ihk.de/hauptnavigation/sach-und-fachkundepruefungen-gewerbezulassungen/pruefung-zum-zertifizierten-verwalter-5589704"
+    "url": "https://www.frankfurt-main.ihk.de/hauptnavigation/sach-und-fachkundepruefungen-gewerbezulassungen/pruefung-zum-zertifizierten-verwalter-5589704",
+    "lux_check": "frankfurt-am-main"
   },
   {
     "id": "ihk-darmstadt",
@@ -414,7 +418,8 @@
     "availability": "online",
     "parser": "A",
     "url": "https://www.ihk.de/giessen-friedberg/geschaeftsbereiche/recht-und-steuern/recht/versicherungsvermittlerrichtlinie/ihk-zertifizierung-fuer-wohnimmobilienverwalter-5266286",
-    "notes": "URL needs verification - placeholder may 404"
+    "notes": "URL needs verification - placeholder may 404",
+    "lux_check": "giessen-friedberg"
   },
   {
     "id": "ihk-wiesbaden",
@@ -553,7 +558,8 @@
     "lon": 10.5268,
     "availability": "online",
     "parser": "A",
-    "url": "https://www.ihk.de/braunschweig/aus-und-weiterbildung/weiterbildung/zertifizierter-wohnimmobilienverwalter-5605394"
+    "url": "https://www.ihk.de/braunschweig/aus-und-weiterbildung/weiterbildung/zertifizierter-wohnimmobilienverwalter-5605394",
+    "lux_check": "braunschweig"
   },
   {
     "id": "ihk-oldenburg",
@@ -601,7 +607,8 @@
     "availability": "online",
     "parser": "A",
     "url": "https://www.ihk.de/elbeweser/branchen-channel/immobilienwirtschaft/anmeldung-zum-zertifizierten-verwalter-5685282",
-    "notes": "IHK Elbe-Weser (Stade). Termine direkt auf der Seite. Anmeldung über externes Portal (eoa2.bildung1.gfi.ihk.de)."
+    "notes": "IHK Elbe-Weser (Stade). Termine direkt auf der Seite. Anmeldung über externes Portal (eoa2.bildung1.gfi.ihk.de).",
+    "lux_check": "elbe-weser"
   },
   {
     "id": "ihk-emden",
@@ -637,7 +644,8 @@
     "lon": 6.7735,
     "availability": "online",
     "parser": "A",
-    "url": "https://www.ihk.de/duesseldorf/ausbildung/pruefungen-und-unterweisungen2/sachkundepruefungen/einfuehrung-zertifizierter-verwalter-5142948"
+    "url": "https://www.ihk.de/duesseldorf/ausbildung/pruefungen-und-unterweisungen2/sachkundepruefungen/einfuehrung-zertifizierter-verwalter-5142948",
+    "lux_check": "dusseldorf"
   },
   {
     "id": "ihk-dortmund",
@@ -685,7 +693,8 @@
     "lon": 8.5325,
     "availability": "online",
     "parser": "A",
-    "url": "https://www.ostwestfalen.ihk.de/pruefung/sach-und-fachkundepruefungen-und-unterrichtung/wohnimmobilienverwalter/"
+    "url": "https://www.ostwestfalen.ihk.de/pruefung/sach-und-fachkundepruefungen-und-unterrichtung/wohnimmobilienverwalter/",
+    "lux_check": "bielefeld"
   },
   {
     "id": "ihk-aachen",
@@ -818,7 +827,8 @@
     "lon": 7.589,
     "availability": "online",
     "parser": "A",
-    "url": "https://www.ihk.de/koblenz/bildung/berufszugang/zertifizierter-wohnimmmobilienverwalter/pruefung-zertifizierter-verwalter-5605052"
+    "url": "https://www.ihk.de/koblenz/bildung/berufszugang/zertifizierter-wohnimmmobilienverwalter/pruefung-zertifizierter-verwalter-5605052",
+    "lux_check": "koblenz"
   },
   {
     "id": "ihk-mainz",
@@ -892,7 +902,8 @@
     "lon": 13.7373,
     "availability": "online",
     "parser": "A",
-    "url": "https://www.ihk.de/dresden/hauptnavigation/gewerbe-und-berufszugang/pruefung-zertifizierter-verwalter-5929696"
+    "url": "https://www.ihk.de/dresden/hauptnavigation/gewerbe-und-berufszugang/pruefung-zertifizierter-verwalter-5929696",
+    "lux_check": "dresden"
   },
   {
     "id": "ihk-leipzig",

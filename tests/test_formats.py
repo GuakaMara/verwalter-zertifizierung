@@ -214,6 +214,19 @@ check("Wächter: ein Termin verschoben", rule(D((1, 26), (4, 14)), D((1, 20), (4
 check("Wächter: zu viele neue Termine", rule(set(), {date(2027, 1, d) for d in range(1, 13)}), "FLUT")
 check("Wächter: starker Schwund", rule(D((1, 15), (3, 10), (5, 5), (7, 7)), D((7, 7))), "SCHWUND")
 
+# Gegenprobe Portal ↔ Webseite
+def cc(web, portal_dates):
+    entry = {"id": "x", "name": "X", "exam_events": [{"schriftlich": d, "dates": [d]} for d in web]}
+    hints = []
+    v = guard.crosscheck(entry, [{"schriftlich": d} for d in portal_dates], date(2026, 12, 15), hints)
+    return (v[0] if v else None, sorted(e["schriftlich"] for e in entry["exam_events"]))
+
+check("Gegenprobe: Portal bestätigt Webseite", cc(["27.01.2027", "31.03.2027"], ["31.03.2027"]),
+      (None, ["27.01.2027", "31.03.2027"]))
+check("Gegenprobe: Webseite eine Woche daneben", cc(["03.02.2027", "07.04.2027"], ["31.03.2027"])[0], "ABWEICHUNG")
+check("Gegenprobe: Portal-Termin fehlt auf der Webseite, wird ergänzt", cc(["27.01.2027"], ["02.06.2027"]),
+      (None, ["02.06.2027", "27.01.2027"]))
+
 print()
 if FAILED:
     print(f"⛔ {len(FAILED)} Test(s) fehlgeschlagen: {', '.join(FAILED)}")

@@ -57,6 +57,10 @@ jobs:
           ALERT_SMTP_USER: ${{ secrets.ALERT_SMTP_USER }}
           ALERT_SMTP_PASS: ${{ secrets.ALERT_SMTP_PASS }}
 
+      - name: Gegenprobe über das Anmeldeportal (zweite Quelle)
+        continue-on-error: true
+        run: python3 scripts/crosscheck_lux.py
+
       - name: Wächter (hält verdächtige Änderungen zurück)
         run: python3 scripts/guard.py
         env:

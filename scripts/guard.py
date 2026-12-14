@@ -23,6 +23,11 @@ Zwei Ebenen:
    - VERLEGUNG     1 Termin um wenige Tage verrückt   → hält 1 Lauf, dann akzeptiert
    - VERSCHIEBUNG  ≥2 Termine um wenige Tage verrückt → hält bis zur Freigabe
    - FLUT          ≥10 neue oder >14 Termine          → hält bis zur Freigabe
+   - ABWEICHUNG    Lux-Portal (zweite Quelle) nennt
+                   einen Termin wenige Tage neben dem
+                   der Webseite                       → hält bis zur Freigabe
+     Nennt das Portal einen Termin, den die Webseite gar nicht hat, wird er
+     ergänzt und gemeldet.
 
 3. Gesamtbremse (Lauf bricht ab, nichts wird veröffentlicht):
    - Zahl der Termine oder der Kammern mit Terminen bricht stark ein
@@ -51,6 +56,7 @@ EXAM_FILE = DATA / "ihk_exam_dates.json"
 STATE_FILE = DATA / "guard_state.json"
 APPROVALS_FILE = DATA / "guard_approvals.json"
 REPORT_FILE = DATA / "guard_report.json"
+CROSSCHECK_FILE = DATA / "lux_crosscheck.json"
 
 SCRAPED = ("online", "online_js", "pdf", "manual")
 
@@ -206,7 +212,40 @@ def classify(old_f, new_f):
     return None
 
 
-def evaluate(old_list, new_data, state, approvals, today, mode="aktiv"):
+def crosscheck(entry, portal_events, today, hints):
+    """
+    Gegenprobe mit dem Lux-Portal. Gibt ein Verdict zurück, wenn Portal und
+    Webseite sich widersprechen, und ergänzt Portal-Termine, die der Webseite fehlen.
+    """
+    name = entry.get("name", entry.get("id"))
+    new_f = future_dates(entry, today)
+    portal = {}
+    for pe in portal_events or []:
+        d = _d(pe.get("schriftlich") or "")
+        if d and d >= today:
+            portal[d] = pe
+    conflicts = []
+    for d, pe in sorted(portal.items()):
+        if d in new_f:
+            continue
+        near = [n for n in new_f if n not in portal and 0 < abs((n - d).days) <= SHIFT_WINDOW_DAYS]
+        if near:
+            conflicts.append(f"Portal {d.strftime('%d.%m.%Y')} / Webseite {near[0].strftime('%d.%m.%Y')}")
+        else:
+            entry.setdefault("exam_events", []).append({
+                "dates": [x for x in (pe.get("schriftlich"), pe.get("muendlich"), pe.get("anmeldeschluss")) if x],
+                "type": "combined" if pe.get("muendlich") else "exam_date",
+                "schriftlich": pe.get("schriftlich"), "muendlich": pe.get("muendlich"),
+                "anmeldeschluss": pe.get("anmeldeschluss"), "status": pe.get("status", "unknown"),
+                "source": "lux_crosscheck", "evidence": pe.get("evidence", ""),
+            })
+            hints.append(f"{name}: Termin {d.strftime('%d.%m.%Y')} steht nur im Anmeldeportal, nicht auf der Webseite → ergänzt")
+    if conflicts:
+        return "ABWEICHUNG", "Anmeldeportal und Webseite widersprechen sich: " + "; ".join(conflicts), False
+    return None
+
+
+def evaluate(old_list, new_data, state, approvals, today, mode="aktiv", portal=None):
     """Kernlogik: gibt (new_data, report, new_state, approvals) zurück."""
     old_by_id = {x["id"]: x for x in old_list}
     approvals = dict(approvals)
@@ -242,6 +281,12 @@ def evaluate(old_list, new_data, state, approvals, today, mode="aktiv"):
             verdict = classify(old_f, new_f)
             fixes.extend(own_fixes)
 
+        if portal and cid in portal:
+            cc = crosscheck(entry, portal[cid], today, hints)
+            new_f = future_dates(entry, today)
+            if cc and not verdict:
+                verdict = cc
+
         if not verdict and not old_f and new_f:
             hints.append(
                 f"{name}: hat wieder Termine ("
@@ -262,7 +307,6 @@ def evaluate(old_list, new_data, state, approvals, today, mode="aktiv"):
 
         if approvals.get(cid) == fp:
             released.append(f"{name}: {rule} manuell freigegeben ({reason})")
-            approvals.pop(cid, None)
             continue
 
         prev = state.get(cid, {})
@@ -324,7 +368,18 @@ def main():
     state = _load_json(STATE_FILE, {})
     approvals = _load_json(APPROVALS_FILE, {})
 
-    new_data, report, new_state, approvals = evaluate(_load_previous(), new_data, state, approvals, today, mode)
+    # Gegenprobe nur verwenden, wenn sie aus diesem Lauf stammt
+    portal = None
+    cc = _load_json(CROSSCHECK_FILE, {})
+    try:
+        fresh = (datetime.now() - datetime.fromisoformat(cc.get("timestamp"))).total_seconds() < 6 * 3600
+    except Exception:
+        fresh = False
+    if cc.get("ok") and fresh:
+        portal = cc.get("chambers") or {}
+
+    new_data, report, new_state, approvals = evaluate(_load_previous(), new_data, state, approvals, today, mode, portal)
+    report["gegenprobe"] = f"{len(portal)} Kammern" if portal is not None else "nicht verfügbar"
     old_total, new_total = report.pop("_old_total"), report.pop("_new_total")
     old_chambers, new_chambers = report.pop("_old_chambers"), report.pop("_new_chambers")
     abort, holds, released = report["abbruch"], report["angehalten"], report["freigegeben"]
@@ -332,7 +387,8 @@ def main():
 
     # ── Ausgabe ──
     lines = ["🛡️  WÄCHTER — Plausibilitätsprüfung",
-             f"   Termine: {old_total} → {new_total}   Kammern: {old_chambers} → {new_chambers}   Modus: {mode}"]
+             f"   Termine: {old_total} → {new_total}   Kammern: {old_chambers} → {new_chambers}   Modus: {mode}"
+             f"   Gegenprobe Portal: {report['gegenprobe']}"]
     if abort:
         lines.append(f"   ⛔ ABBRUCH: {abort}")
     for h in holds:
