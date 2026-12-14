@@ -82,7 +82,7 @@ EXAM_KEYWORDS = [
 
 # Column header patterns for table structure detection
 COL_SCHRIFTLICH = re.compile(r"schriftlich|schriftl|written", re.IGNORECASE)
-COL_MUENDLICH = re.compile(r"m[üu]ndlich|oral", re.IGNORECASE)
+COL_MUENDLICH = re.compile(r"m[üu]ndlich|praktisch|oral", re.IGNORECASE)
 COL_DEADLINE = re.compile(r"anmelde|frist|deadline|schluss", re.IGNORECASE)
 COL_DATE = re.compile(r"termin|datum|date|pr[üu]fung", re.IGNORECASE)
 COL_STATUS = re.compile(r"status|verf[üu]gbar|plätze|anmerkung|hinweis", re.IGNORECASE)

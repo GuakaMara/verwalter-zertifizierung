@@ -17,9 +17,11 @@
     "state": "Baden-Württemberg",
     "lat": 48.4914,
     "lon": 9.2043,
-    "availability": "online",
+    "availability": "refers_to",
     "parser": "A",
-    "url": "https://www.reutlingen.ihk.de/gruendung/gruenden-nach-branchen/erlaubnis-gemaess-34-c-gewo/zertifizierter-weg-verwalter/"
+    "url": "https://www.reutlingen.ihk.de/gruendung/gruenden-nach-branchen/erlaubnis-gemaess-34-c-gewo/zertifizierter-weg-verwalter/",
+    "refers_to": "ihk-stuttgart",
+    "note": "Bietet laut eigener Seite derzeit keine Prüfungstermine mehr an, verweist auf IHK Region Stuttgart. Geprüft 14.12.2026."
   },
   {
     "id": "ihk-stuttgart",
@@ -97,13 +99,14 @@
     "state": "Baden-Württemberg",
     "lat": 48.0623,
     "lon": 8.4935,
-    "availability": "on_request",
+    "availability": "not_offered",
     "parser": "none",
     "contact": {
       "name": "Florian Merz",
       "phone": "07721 922-129"
     },
-    "note": "Bietet Prüfung an, aber keine Termine online. Nur auf Anfrage."
+    "note": "Bietet die Prüfung laut eigener Seite ab 2027 nicht mehr an. Geprüft 14.12.2026.",
+    "url": "https://www.ihk.de/sbh/bildung-schulung-pruefung2/fortbildungspruefungstermine/sonstige-pruefungen/zertifizierten-weg-verwalter-5696182"
   },
   {
     "id": "ihk-bodensee",
@@ -468,8 +471,10 @@
     "state": "Mecklenburg-Vorpommern",
     "lat": 53.6355,
     "lon": 11.4015,
-    "availability": "on_request",
-    "url": "https://www.ihk.de/schwerin/bildung/sachkundepruefungen-und-unterrichtungsverfahren/zertifizierter-verwalter-weg-5431848"
+    "availability": "online",
+    "url": "https://www.ihk.de/schwerin/bildung/sachkundepruefungen-und-unterrichtungsverfahren/zertifizierter-verwalter-weg-5431848",
+    "parser": "A",
+    "notes": "Termine als Tabelle direkt auf der Seite (Spalte \"praktische Prüfung\" = mündlich). Geprüft 14.12.2026."
   },
   {
     "id": "ihk-neubrandenburg",
