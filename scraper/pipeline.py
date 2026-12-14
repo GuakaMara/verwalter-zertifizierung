@@ -284,12 +284,19 @@ def _run_fallback_chain(ihk: dict, opts: dict, verbose: bool) -> ScrapeResult:
     result = parser_a.parse(html, ihk_id, url)
     result.http_status = fetch.get("status_code")
 
-    if result.success:
+    # Portal-Kammern (online_js / lux_url): Parser A zählt nur, wenn er echte
+    # Prüfungstermine liefert. Ein einzelnes Datum im Fließtext (z.B. "Stand")
+    # darf den Browser-Parser nicht verhindern.
+    needs_browser = avail == "online_js" or bool(ihk.get("lux_url"))
+    if result.success and (result.exam_events or not needs_browser):
         if verbose:
             _print_result(result)
         return result
     elif verbose:
-        print(f"   ⚠️  Parser A: 0 Termine gefunden")
+        if result.success:
+            print(f"   ⚠️  Parser A: nur Rohdaten ohne Termine — weiter mit Browser")
+        else:
+            print(f"   ⚠️  Parser A: 0 Termine gefunden")
 
     # ── Stufe 1b: Parser B (PDF) ──
     # Skip PDF discovery for online_js IHKs — they should go straight to Parser C

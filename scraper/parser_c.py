@@ -378,10 +378,20 @@ def _extract_lux_dates(html: str, verbose: bool = True) -> list:
                 continue
 
             date_str = f"{int(day):02d}.{month:02d}.{year}"
+            # Klammerzusatz direkt hinter dem Termin auswerten, z.B.
+            # "(Die mündliche Prüfung findet am 21.01.2027 statt)"
+            mdl_date = None
+            tail = re.sub(r'<[^>]+>', ' ', html[m.end():m.end() + 400])
+            tail_m = re.match(r'\s*\(([^)]{0,250})\)', tail)
+            if tail_m:
+                mdl_m = re.search(r'm[uü]ndlich[^)]*?(\d{2}\.\d{2}\.\d{4})', tail_m.group(1), re.IGNORECASE)
+                if mdl_m and mdl_m.group(1)[-4:] in VALID_YEARS:
+                    mdl_date = mdl_m.group(1)
             event = ExamEvent(
-                dates=[date_str],
-                type="exam_date",
+                dates=[date_str] + ([mdl_date] if mdl_date else []),
+                type="combined" if mdl_date else "exam_date",
                 schriftlich=date_str,
+                muendlich=mdl_date,
                 source="lux_portal",
             )
             events.append(event)
