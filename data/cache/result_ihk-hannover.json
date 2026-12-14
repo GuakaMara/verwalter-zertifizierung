@@ -6,20 +6,104 @@
   "lon": 9.732,
   "availability": "online_js",
   "status": "ok",
-  "stage": "parser_a",
+  "stage": "parser_c",
   "dates_2026": [
-    "06.10.2026"
+    "16.04.2027",
+    "22.06.2027",
+    "09.09.2027",
+    "15.02.2027",
+    "25.02.2027",
+    "15.01.2027",
+    "22.04.2027",
+    "02.09.2027",
+    "21.01.2027",
+    "29.06.2027"
   ],
-  "exam_events": [],
+  "exam_events": [
+    {
+      "dates": [
+        "15.01.2027",
+        "21.01.2027"
+      ],
+      "type": "combined",
+      "schriftlich": "15.01.2027",
+      "muendlich": "21.01.2027",
+      "anmeldeschluss": null,
+      "status": "unknown",
+      "source": "browser_lux_portal",
+      "evidence": "",
+      "confidence": 1.0
+    },
+    {
+      "dates": [
+        "15.02.2027",
+        "25.02.2027"
+      ],
+      "type": "combined",
+      "schriftlich": "15.02.2027",
+      "muendlich": "25.02.2027",
+      "anmeldeschluss": null,
+      "status": "unknown",
+      "source": "browser_lux_portal",
+      "evidence": "",
+      "confidence": 1.0
+    },
+    {
+      "dates": [
+        "16.04.2027",
+        "22.04.2027"
+      ],
+      "type": "combined",
+      "schriftlich": "16.04.2027",
+      "muendlich": "22.04.2027",
+      "anmeldeschluss": null,
+      "status": "unknown",
+      "source": "browser_lux_portal",
+      "evidence": "",
+      "confidence": 1.0
+    },
+    {
+      "dates": [
+        "22.06.2027",
+        "29.06.2027"
+      ],
+      "type": "combined",
+      "schriftlich": "22.06.2027",
+      "muendlich": "29.06.2027",
+      "anmeldeschluss": null,
+      "status": "unknown",
+      "source": "browser_lux_portal",
+      "evidence": "",
+      "confidence": 1.0
+    },
+    {
+      "dates": [
+        "02.09.2027",
+        "09.09.2027"
+      ],
+      "type": "combined",
+      "schriftlich": "02.09.2027",
+      "muendlich": "09.09.2027",
+      "anmeldeschluss": null,
+      "status": "unknown",
+      "source": "browser_lux_portal",
+      "evidence": "",
+      "confidence": 1.0
+    }
+  ],
   "fees": [
-    "317 €",
-    "173 €"
+    "185 €",
+    "343.00 €"
   ],
-  "keyword_score": "9/12",
-  "strategies_used": [],
+  "keyword_score": "8/12",
+  "strategies_used": [
+    "browser+lux_dates"
+  ],
   "url_used": "https://www.ihk.de/hannover/hauptnavigation/ausbildung-und-weiterbildung/pruefungen-und-unterrichtungen/sach-und-fachkundepruefungen-unterrichtungen/sachkundepruefung-zertifizierter-wohnungsverwalter-5585270",
   "from_cache": false,
   "validation_errors": [],
-  "validation_warnings": [],
-  "timestamp": "2026-12-14T12:37:46.529351"
+  "validation_warnings": [
+    "NEUE Termine: 02.09.2027, 09.09.2027, 15.01.2027, 15.02.2027, 16.04.2027, 21.01.2027, 22.04.2027, 22.06.2027, 25.02.2027, 29.06.2027"
+  ],
+  "timestamp": "2026-12-14T12:51:53.726675"
 }

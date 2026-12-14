@@ -9,16 +9,19 @@
   "stage": "parser_c",
   "dates_2026": [
     "14.06.2027",
-    "05.04.2027"
+    "21.04.2027",
+    "05.04.2027",
+    "30.06.2027"
   ],
   "exam_events": [
     {
       "dates": [
-        "05.04.2027"
+        "05.04.2027",
+        "21.04.2027"
       ],
-      "type": "exam_date",
+      "type": "combined",
       "schriftlich": "05.04.2027",
-      "muendlich": null,
+      "muendlich": "21.04.2027",
       "anmeldeschluss": null,
       "status": "unknown",
       "source": "browser_lux_portal",
@@ -27,11 +30,12 @@
     },
     {
       "dates": [
-        "14.06.2027"
+        "14.06.2027",
+        "30.06.2027"
       ],
-      "type": "exam_date",
+      "type": "combined",
       "schriftlich": "14.06.2027",
-      "muendlich": null,
+      "muendlich": "30.06.2027",
       "anmeldeschluss": null,
       "status": "unknown",
       "source": "browser_lux_portal",
@@ -40,9 +44,9 @@
     }
   ],
   "fees": [
-    "150 €",
     "250 €",
-    "250.00 €"
+    "250.00 €",
+    "150 €"
   ],
   "keyword_score": "9/12",
   "strategies_used": [
@@ -51,6 +55,8 @@
   "url_used": "https://www.ihk.de/stuttgart/bildung-schulung-pruefung/pruefungen/dienstleistungen/anmeldung-zum-zertifizierten-verwalter-5619738",
   "from_cache": false,
   "validation_errors": [],
-  "validation_warnings": [],
-  "timestamp": "2026-12-14T12:28:49.164095"
+  "validation_warnings": [
+    "NEUE Termine: 21.04.2027, 30.06.2027"
+  ],
+  "timestamp": "2026-12-14T12:46:07.840344"
 }

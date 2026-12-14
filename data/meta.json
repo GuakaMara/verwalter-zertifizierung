@@ -1,9 +1,9 @@
 {
   "last_update": "14.12.2026",
-  "last_update_iso": "2026-12-14T12:28:20.253395",
+  "last_update_iso": "2026-12-14T12:45:51.338476",
   "total_ihks": 79,
   "ihks_with_data": 32,
-  "total_events": 125,
+  "total_events": 130,
   "failed": 0,
   "skipped": 47
 }

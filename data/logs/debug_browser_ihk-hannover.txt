@@ -1,12 +1,18 @@
 === URL: https://www.ihk.de/hannover/hauptnavigation/ausbildung-und-weiterbildung/pruefungen-und-unterrichtungen/sach-und-fachkundepruefungen-unterrichtungen/sachkundepruefung-zertifizierter-wohnungsverwalter-5585270 ===
-=== PAGE TEXT (4951 chars) ===
+=== PAGE TEXT (5169 chars) ===
+Zum Hauptinhalt springen
+Cookie-Hinweis
+
+Cookies erleichtern die Bereitstellung unserer Dienste. Mit der Nutzung unserer Dienste erklären Sie sich damit einverstanden, dass wir Cookies verwenden.
+
+OK
 Kontakt
 Suche
 Menü
 
 Sie befinden sich hier
 
-Home  Aus- und Weiterbildung Prüfen, Unterrichten, Veranstaltungen Sach- und Fachkundeprüfungen & Unterrichtungen  Anmeldung zur Prüfung zum zertifizierten Verwalter nach § 26a Wohnungseigentumsgesetz (WEG)
+Home  Aus- und Weiterbildung  Prüfen, Unterrichten, Veranstaltungen  Sach- und Fachkundeprüfungen & Unterrichtungen  Anmeldung zur Prüfung zum zertifizierten Verwalter nach § 26a Wohnungseigentumsgesetz (WEG)
 Nr. 5585270
 Prüfungen & Unterrichtungen
 Anmeldung zur Prüfung zum zertifizierten Verwalter nach § 26a Wohnungseigentumsgesetz (WEG)
@@ -39,7 +45,7 @@ Prüfungstermine und Anmeldung
 Die Prüfungsgebühr für die Vollprüfung (schriftlich/mündlich) beträgt 317 Euro.
 Der Anmeldeschluss ist 30 Tage vor dem Prüfungsteil, an dem Sie zuerst teilnehmen wollen. Für einen Rücktritt nach Anmeldeschluss erhebt die IHK eine Gebühr in Höhe von 173 Euro.
 Anmeldung für die Prüfung zum zertifizierten Verwalter
-Stand: 03.04.2025
+Stand: 06.10.2026
 teilen drucken
 Kontakt
 
@@ -67,6 +73,7 @@ Linkedin
 Leichte Sprache
  
 Erklärung zur Barrierefreiheit
+Widerrufsbutton
  
 Datenschutz
  
@@ -74,28 +81,24 @@ Impressum
  
 Erneuern oder ändern Sie Ihre Cookie-Einwilligung
 Wir nutzen Cookies und andere Technologien.
-Wir verwenden Cookies, um Ihnen eine benutzerfreundliche Nutzung unserer Website zu ermöglichen. Einige Cookies sind für die Grundfunktionen notwendig, andere sind optional und dienen Analyse, Personalisierung und sozialen Medien. Die Verwendung optionaler Cookies erfolgt nur mit Ihrer Zustimmung, die Sie jederzeit ändern oder widerrufen können.
-Technisch notwendig
- (3)
-?
-Speichern
-Alles ablehnen
-Alles akzeptieren
-Impressum
-Datenschutzhinweis
-Einstellungen
-Powered by CCM19
+Wir verwenden Cookies, um Ihnen eine benutzerfreundliche Nutzung unserer Website zu ermöglichen. Einige Cookies sind für die Grundfunktionen notwendig, andere sind optional und dienen Analyse, Personalisierung und sozialen Medien. Die Verwendung optionaler Cookies erfolgt nur mit Ihrer Zustimmung, die Sie j
 
 === IFRAMES ===
 Frame 0: https://www.ihk.de/hannover/hauptnavigation/ausbildung-und-weiterbildung/pruefungen-und-unterrichtungen/sach-und-fachkundepruefungen-unterrichtungen/sachkundepruefung-zertifizierter-wohnungsverwalter-5585270
-  Text: Kontakt
+  Text: Zum Hauptinhalt springen
+Cookie-Hinweis
+
+Cookies erleichtern die Bereitstellung unserer Dienste. Mit der Nutzung unserer Dienste erklären Sie sich damit einverstanden, dass wir Cookies verwenden.
+
+OK
+Kontakt
 Suche
 Menü
 
 Sie befinden sich hier
 
-Home  Aus- und Weiterbildung Prüfen, Unterrichten, Veranstaltungen Sach- und Fachkundeprüfungen & Unterrichtungen  Anmeldung zur Prüfung zum zertifizierten Verwalter nach § 26a Wohnungseigentumsgesetz (WEG)
+Home  Aus- und Weiterbildung  Prüfen, Unterrichten, Veranstaltungen  Sach- und Fachkundeprüfungen & Unterrichtungen  Anmeldung zur Prüfung zum zertifizierten Verwalter nach § 26a Wohnungseigentumsgesetz (WEG)
 Nr. 5585270
 Prüfungen & Unterrichtungen
 Anmeldung zur Prüfung zum zertifizierten Verwalter nach § 26a Wohnungseigentumsgesetz (WEG)
-Durch das Wohnungseigentumsmodernisierungsgesetz vom 16. Oktober 2020 (BGBl. I S. 2187) wurde der grundsätzliche Anspruch jeder Wohnungseigentümerin und jedes Wohnungseigentümers auf Bestellung eines zertifizierten Verwalters eingeführt (§ 19 Absatz 2 Nummer 6 des Wohnungseigentumsgesetzes – WEG). Als zertifizierter Verwalter darf sich – soweit nicht ein der Prüfung gleichgestellter Abschluss nachgewiesen werden kann - nach § 26a Absatz 1 WEG bezeichnen, wer vor einer Industrie- und Handelskammer durch eine Prüfung nachgewiesen hat, dass er über die für die Tätigkeit als Verwalter notwendigen rechtlichen, kauf
+Durch das Wohnungseigentumsmodernisierungsgesetz vom 16. Oktober 2020 (BGBl. I S. 2187) wurde der grundsätzliche Anspruch jeder Wohnungseigentümerin und jedes Wohnungseigentümers auf Bestellung eines zertifizierten Verwalters eingeführt (§ 19 Absatz 2 Nummer 6 des Wohnungseigentumsgesetzes – WEG). Als zertifizierter Verwalter darf sich – soweit nicht ein der Prüfung gleichgestellter Abschluss nachgewiesen werden
