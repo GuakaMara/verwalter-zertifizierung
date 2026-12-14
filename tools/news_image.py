@@ -17,7 +17,7 @@ IMAGE_WIDTH = 920
 IMAGE_HEIGHT = 400
 IMAGE_QUALITY = 82
 PEXELS_PER_QUERY = 5
-CLAUDE_MODEL = "claude-sonnet-4-6"
+CLAUDE_MODEL = "claude-sonnet-5-5"
 
 def get_api_keys():
     anthropic_key = os.environ.get("ANTHROPIC_API_KEY")
