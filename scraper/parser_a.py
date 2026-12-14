@@ -63,6 +63,13 @@ PAT_LINE_EXAM = re.compile(
     re.IGNORECASE
 )
 
+# Line-based pattern: "D1 und D2 (schriftliche und mündliche Prüfung)"
+_DATE_ANY = r"\d{1,2}\.\s*(?:\d{1,2}\.|(?:" + "|".join(MONTHS_DE.keys()) + r")\s+)\s*\d{4}"
+PAT_LINE_PAIR = re.compile(
+    r"(" + _DATE_ANY + r")\s+und\s+(" + _DATE_ANY + r")\s*\(\s*schriftlich\w*\s+und\s+m[üu]ndlich",
+    re.IGNORECASE
+)
+
 # Negative context: dates preceded by these are NOT exam dates
 PAT_NOT_EXAM_DATE = re.compile(
     r"(?:Stand|Gültig\s+(?:ab|seit)|seit\s+dem|ab\s+dem|bis\s+zum|vom|Fassung|Version"
@@ -84,6 +91,7 @@ EXAM_KEYWORDS = [
 COL_SCHRIFTLICH = re.compile(r"schriftlich|schriftl|written", re.IGNORECASE)
 COL_MUENDLICH = re.compile(r"m[üu]ndlich|praktisch|oral", re.IGNORECASE)
 COL_DEADLINE = re.compile(r"anmelde|frist|deadline|schluss", re.IGNORECASE)
+COL_REG_START = re.compile(r"anmeld\w*\s+(?:m[öo]glich\s+)?ab|anmeldebeginn|anmeldestart", re.IGNORECASE)
 COL_DATE = re.compile(r"termin|datum|date|pr[üu]fung", re.IGNORECASE)
 COL_STATUS = re.compile(r"status|verf[üu]gbar|plätze|anmerkung|bemerkung|hinweis", re.IGNORECASE)
 
@@ -185,8 +193,41 @@ def _find_non_exam_dates(text):
     return non_exam
 
 
+_MONTHS_RE = "|".join(MONTHS_DE.keys())
+_INLINE_TAGS = r"(?:</?(?:span|strong|b|em|i|u|font)\b[^>]*>\s*)+"
+
+
+def _preprocess_html(html: str) -> str:
+    """Kleine Reparaturen am HTML, bevor geparst wird."""
+    # Datum durch Inline-Tag zerrissen: 27<span>.10.2027 → <span>27.10.2027
+    html = re.sub(r"(?<![\d.])(\d{1,2})(" + _INLINE_TAGS + r")(\.\d{1,2}\.\d{4})", r"\2\1\3", html)
+    # "27. Januar und 03. Februar 2027" → "27. Januar 2027 und 03. Februar 2027"
+    html = re.sub(
+        r"\b(\d{1,2})\.\s*(" + _MONTHS_RE + r")\s+und\s+(\d{1,2}\.\s*(?:" + _MONTHS_RE + r")\s+(\d{4}))",
+        r"\1. \2 \4 und \3", html, flags=re.IGNORECASE)
+    return html
+
+
+def _period_dates(text: str) -> set:
+    """
+    Daten, die als Zeitraum "TT.MM.JJJJ - TT.MM.JJJJ" mit mehr als 14 Tagen
+    Abstand vorkommen (Lehrgangszeiträume, keine Prüfungstermine).
+    """
+    out = set()
+    for m in re.finditer(r"(\d{1,2}\.\d{1,2}\.\d{4})\s*[-–—]\s*(\d{1,2}\.\d{1,2}\.\d{4})", text):
+        a, b = m.group(1).split("."), m.group(2).split(".")
+        try:
+            d1 = parse_date(normalize_date(*a)); d2 = parse_date(normalize_date(*b))
+        except Exception:
+            continue
+        if d1 and d2 and (d2 - d1).days > 14:
+            out.add(normalize_date(*a)); out.add(normalize_date(*b))
+    return out
+
+
 def parse(html: str, ihk_id: str, url: str = "") -> ScrapeResult:
     """Parser A: Extract exam dates from static HTML."""
+    html = _preprocess_html(html)
     soup = BeautifulSoup(html, "html.parser")
     full_text = soup.get_text(separator=" ", strip=True)
 
@@ -214,7 +255,8 @@ def parse(html: str, ihk_id: str, url: str = "") -> ScrapeResult:
         result.strategies_used.append("line")
 
     # ── Strategy 1: Smart Table Extraction (highest priority) ──
-    table_events = _extract_from_tables(soup)
+    ignored_dates = set()
+    table_events = _extract_from_tables(soup, ignored_dates)
     events.extend(table_events)
     if table_events:
         result.strategies_used.append("table")
@@ -242,6 +284,15 @@ def parse(html: str, ihk_id: str, url: str = "") -> ScrapeResult:
             events.append(ev)
     if text_events:
         result.strategies_used.append("text_block")
+
+    # Rauschen entfernen: Events, die nur aus Lehrgangszeiträumen oder
+    # "Anmeldung möglich ab"-Daten bestehen, sind keine Prüfungstermine.
+    noise = ignored_dates | _period_dates(full_text)
+    if noise:
+        events = [
+            e for e in events
+            if getattr(e, "_structured", False) or not set(e.dates).issubset(noise)
+        ]
 
     # Sort chronologically
     def sort_key(e):
@@ -280,6 +331,24 @@ def _extract_from_lines(soup):
     i = 0
     while i < len(lines):
         line = lines[i].strip()
+
+        # "27. Januar 2027 und 03. Februar 2027 (schriftliche und mündliche Prüfung)"
+        pair = PAT_LINE_PAIR.search(line)
+        if pair:
+            d1 = _first_date_in(pair.group(1))
+            d2 = _first_date_in(pair.group(2))
+            if d1 and d2:
+                event = ExamEvent(dates=[d1, d2])
+                event.source = "line"
+                event.evidence = line[:300]
+                event.type = "combined"
+                event.schriftlich = d1
+                event.muendlich = d2
+                event._structured = True
+                _detect_status(event, line)
+                events.append(event)
+                i += 1
+                continue
 
         # Look for pattern: "DD.MM.YYYY – schriftliche/mündliche Prüfung"
         match = PAT_LINE_EXAM.search(line)
@@ -339,9 +408,12 @@ def _extract_from_lines(soup):
 
 # ─── Strategy 1: Smart Table Extraction ─────────────────────────────────────
 
-def _extract_from_tables(soup):
+def _extract_from_tables(soup, ignored_dates=None):
     """Extract events from HTML tables with column header detection."""
-    events = []
+    structured = []   # aus Tabellen mit erkannter Kopfzeile
+    loose = []        # aus Tabellen ohne Kopfzeile
+    if ignored_dates is None:
+        ignored_dates = set()
 
     for table in soup.find_all("table"):
         rows = table.find_all("tr")
@@ -349,6 +421,7 @@ def _extract_from_tables(soup):
             continue
 
         col_map = _detect_table_columns(rows[0])
+        events = structured if col_map and ("schriftlich" in col_map or "date" in col_map) else loose
 
         for row in rows[1:] if col_map else rows:
             cells = row.find_all(["td", "th"])
@@ -361,6 +434,13 @@ def _extract_from_tables(soup):
 
             if col_map:
                 event = _extract_with_columns(cells, col_map, row_text)
+                # Spalte "Anmeldung möglich ab": keine Prüfungstermine
+                idx = col_map.get("reg_start")
+                if idx is not None and idx < len(cells):
+                    reg_text = _normalize_date_spacing(cells[idx].get_text(separator=" ", strip=True))
+                    ignored_dates.update(d["date"] for d in extract_all_dates(reg_text))
+                if not event.dates:
+                    continue
             else:
                 # Table row = usually one event, even with >3 dates use proximity
                 event = _build_single_event(row_text, dates_2026)
@@ -368,9 +448,15 @@ def _extract_from_tables(soup):
             event.source = "table"
             event.evidence = row_text[:300]
             _detect_status(event, row_text)
+            if events is structured:
+                event._structured = True
             events.append(event)
 
-    return events
+    # Gibt es eine echte Termintabelle mit Kopfzeile, sind Tabellen ohne
+    # Kopfzeile auf derselben Seite meist etwas anderes (z.B. Lehrgänge).
+    if any(e.schriftlich for e in structured):
+        return structured
+    return structured + loose
 
 
 def _detect_table_columns(header_row):
@@ -384,7 +470,9 @@ def _detect_table_columns(header_row):
         if not text:
             continue
 
-        if COL_SCHRIFTLICH.search(text):
+        if COL_REG_START.search(text):
+            col_map["reg_start"] = i
+        elif COL_SCHRIFTLICH.search(text):
             col_map["schriftlich"] = i
         elif COL_MUENDLICH.search(text):
             col_map["muendlich"] = i
@@ -402,6 +490,7 @@ def _normalize_date_spacing(text):
     """ "28 .01.2027" / "27. 05.2027" / "10 .02./11.02.2027" → ohne Leerzeichen."""
     text = re.sub(r"(\d{1,2})\s*\.\s*(\d{1,2})\s*\.\s*(\d{4})", r"\1.\2.\3", text)
     text = re.sub(r"(\d{1,2})\s*\.\s*(\d{1,2})\s*\.\s*/", r"\1.\2./", text)
+    text = re.sub(r"\b(\d{1,2})\.(\d{2})\./", r"\1.\2./", text)
     return text
 
 
@@ -412,7 +501,7 @@ def _first_date_in(text):
     zweistellige Jahre ("15.12.26").
     """
     text = _normalize_date_spacing(text)
-    m = re.search(r"(\d{1,2})\.(\d{1,2})\.\s*/\s*\d{1,2}\.\d{1,2}\.(\d{4})", text)
+    m = re.search(r"(\d{1,2})\.(\d{1,2})\.\s*(?:/|oder|und|bis|[-–—])\s*\d{1,2}\.\d{1,2}\.(\d{4})", text)
     cands = []
     if m and 1 <= int(m.group(2)) <= 12 and 1 <= int(m.group(1)) <= 31:
         cands.append((m.start(), normalize_date(m.group(1), m.group(2), m.group(3)), m.group(3)))
@@ -455,11 +544,26 @@ def _extract_with_columns(cells, col_map, row_text):
         cell_dates = extract_all_dates(cell_text)
         dates_2026 = [d for d in cell_dates if d["year"] in VALID_YEARS]
 
+        if role == "reg_start":
+            continue
+
         if role == "schriftlich" and dates_2026:
             event.schriftlich = dates_2026[0]["date"]
             all_dates.extend(d["date"] for d in dates_2026)
+            # "(Anmeldeschluss: 2. Februar 2027)" in derselben Zelle
+            lab = re.search(r"anmelde(?:schluss|frist)", cell_text, re.IGNORECASE)
+            if lab and "deadline" not in col_map:
+                before = _first_date_in(cell_text[:lab.start()])
+                after = _first_date_in(cell_text[lab.start():])
+                if before:
+                    event.schriftlich = before
+                if after and after != event.schriftlich:
+                    event.anmeldeschluss = after
         elif role == "muendlich" and dates_2026:
-            event.muendlich = dates_2026[0]["date"]
+            # Bereich "2.03./4.03.2027" oder "15.02. oder 16.02.2027": erster Tag
+            event.muendlich = _first_date_in(cell_text) or dates_2026[0]["date"]
+            if event.muendlich not in all_dates:
+                all_dates.append(event.muendlich)
             all_dates.extend(d["date"] for d in dates_2026)
         elif role == "deadline" and dates_2026:
             event.anmeldeschluss = dates_2026[0]["date"]
