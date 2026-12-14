@@ -472,6 +472,7 @@ def _extract_from_tables(soup, ignored_dates=None):
                 # Tabelle hat eine Schriftlich-Spalte, die Zeile aber keinen
                 # schriftlichen Termin (z.B. reine Wiederholer-Mündliche): keine Vollprüfung.
                 if "schriftlich" in col_map and not event.schriftlich:
+                    ignored_dates.update(event.dates)
                     continue
             else:
                 # Table row = usually one event, even with >3 dates use proximity
