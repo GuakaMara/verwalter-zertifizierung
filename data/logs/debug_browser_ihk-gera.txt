@@ -1,5 +1,5 @@
 === URL: https://www.ihk.de/gera/ausbildung-weiterbildung/pruefungen-pruefer/sachkundepruefungen/pruefung-zum-zertifizierten-weg-verwalter-5610032 ===
-=== PAGE TEXT (2541 chars) ===
+=== PAGE TEXT (3119 chars) ===
 Unsere Webseite verwendet Cookies
 
 Einige Cookies sind für den reibungslosen Betrieb der Webseite erforderlich und können nicht deaktiviert werden. Andere Cookies werden zur optimalen Gestaltung Ihres Webseitenbesuchs verwendet, z.B. für soziale Medien und zur Analyse von Nutzerpräferenzen. Sie können genau anpassen, welche dieser Cookies Sie zulassen möchten. Mit einem Klick auf erlauben/zulassen willigen Sie in diese Verarbeitung und in die Weitergabe Ihrer Daten an Drittanbieter ein (Drittanbieter führen diese Informationen möglicherweise mit weiteren Daten über Sie zusammen).
@@ -10,7 +10,7 @@ Hinweis zu YouTube-Videos:
 
 Ohne Marketing-Cookies können Sie keine eingebundenen YouTube-Videos sehen.
 
-Consent Selection
+Einwilligungsauswahl
 Notwendig
 Präferenzen
 Statistiken
@@ -19,9 +19,11 @@ Details zeigen
 Alle Cookies zulassen
 Nur Auswahl erlauben
 Nur notwendige Cookies
+Zum Hauptinhalt springen
 Kontakt
 Suche
 Menü
+ACHTUNG: Neue Fake-Rechnungen der "AIC AI CONNECT" im Umlauf. Mehr auf der Webseite des DSW.
 
 Sie befinden sich hier
 
@@ -32,6 +34,8 @@ Seit dem 1. Dezember 2023 kann grundsätzlich jeder Wohnungseigentümer in jeder
 Wir möchten Sie bei der Erfüllung dieser neuen Verpflichtung bestmöglich unterstützen und bieten regelmäßig Sachkundeprüfungen zum zertifizierten WEG-Verwalter an.
 Ihr Vorteil bei der IHK Ostthüringen: Schriftliche und mündliche Prüfung findet am gleichen Tag statt!
 Hier können Sie sich online zur Sachkundeprüfung anmelden (die aktuellen Prüfungstermine finden Sie im Anmeldeformular):
+Online-Anmeldung zur Prüfung “Zertifizierter WEG-Verwalter”
+Weitere Informationen
 Kontakt
 Justus Erler
 Aus- und Weiterbildung
@@ -48,7 +52,7 @@ Wie können wir Ihnen helfen?
 
 Unsere Anschrift:
 
-IHK Ostthüringen zu Gera
+IHK Ostthüringen
 Gaswerkstr. 23
 07546 Gera
 
@@ -68,9 +72,14 @@ Instagram
  
 Linkedin
 Erklärung zur Barrierefreiheit
-© IHK Ostthüringen zu Gera
+© Industrie- und Handelskammer (IHK) Ostthüringen
 Anfahrt & Öffnungszeiten | Newsletter Anmeldung/Änderung | Onlinemagazin “Ostthüringer Wirtschaft”
-klug-macht-weiter.de | ihk-schuelercollege.de | DIHK.de | AHK.de | IHK-FOSA.de
+klug-macht-weiter.de | ihk-schuelercollege.de | stiftung.ihk.de | DIHK.de | AHK.de | IHK-FOSA.de
+Vertrag widerrufen
+
+
+Die IHK Ostthüringen vertritt die Interessen von 33.000 gewerblichen Unternehmen aus den Landkreisen Altenburger Land, Greiz, Saale-Holzland, Saale-Orla, Saalfeld-Rudolstadt sowie den Städten Jena und Gera gegenüber Politik und Verwaltung.
+In eigener Sache: Hinterlegen Sie IHK.de als vertrauenswürdige Quelle bei google
 Impressum
  
 Datenschutz
@@ -89,7 +98,7 @@ Hinweis zu YouTube-Videos:
 
 Ohne Marketing-Cookies können Sie keine eingebundenen YouTube-Videos sehen.
 
-Consent Selection
+Einwilligungsauswahl
 Notwendig
 Präferenzen
 Statistiken
@@ -98,29 +107,14 @@ Details zeigen
 Alle Cookies zulassen
 Nur Auswahl erlauben
 Nur notwendige Cookies
+Zum Hauptinhalt springen
 Kontakt
 Suche
 Menü
+ACHTUNG: Neue Fake-Rechnungen der "AIC AI CONNECT" im Umlauf. Mehr auf der Webseite des DSW.
 
-Sie befinden sich hier
-
-Home  Ausbildung und Weiterbildung  Prüfungen  Sachkundeprüfungen  Prüfung zum zertifizierten WEG-Verwalter
-Nr. 56100
+Sie befinden sich hi
 Frame 1: about:blank
   Text: 
-Frame 2: https://consentcdn.cookiebot.eu/sdk/bc-v4.min.html
+Frame 2: https://consentcdn.cookiebot.eu/sdk/bc-v5.min.html
   Text: 
-Frame 3: https://eoa2.bildung1.gfi.ihk.de/kammer/gera/anmeldung/weg
-  Text: Anmeldeformular für die Prüfung zum zertifizierten Wohnungsverwalter
-01
-Variantenauswahl
-02
-...
-Prüfungsumfang *
-Gesamtprüfung (schriftlich + mündlich)
-Wiederholungsprüfung (mündlich)
-Weiter
-
-Bitte beachten Sie:Die Anmeldung zu einem bestimmten Termin ist für die IHK erst verbindlich, wenn der Termin schriftlich von der IHK bestätigt wurde. Gebührenbescheid und Einladung gehen Ihnen mit gesonderter Post zu.
-
-Sie können von Ihrer Anmeldung nur schriftlich zurücktreten. Sollten Sie unentschuldigt fehlen, wird die Gebühr in voller Höhe berechnet. Sollten Sie aus wichtigem Grund an der Teilnahme gehindert sein, so teilen Sie uns dies bitte unverzüglich mit. Bei einem Rücktritt aus wichtigem Grund vor Prüfungsbeginn ermäßigen sich die Gebühren um 50 %. Liegt kein wichtiger Grund vor, so kann die Gebühr einbehalten werden. Diese Bedingungen sind verbindlich und werden mit der Anmeldung anerkannt. Falls eine Prüfung durch die IHK abgesagt werden muss, werden bezahlte Prüfungsgebühren erstatte

@@ -8,16 +8,16 @@
   "status": "ok",
   "stage": "parser_c",
   "dates_2026": [
-    "08.06.2026",
-    "18.05.2026"
+    "05.04.2027",
+    "14.06.2027"
   ],
   "exam_events": [
     {
       "dates": [
-        "18.05.2026"
+        "05.04.2027"
       ],
       "type": "exam_date",
-      "schriftlich": "18.05.2026",
+      "schriftlich": "05.04.2027",
       "muendlich": null,
       "anmeldeschluss": null,
       "status": "unknown",
@@ -27,10 +27,10 @@
     },
     {
       "dates": [
-        "08.06.2026"
+        "14.06.2027"
       ],
       "type": "exam_date",
-      "schriftlich": "08.06.2026",
+      "schriftlich": "14.06.2027",
       "muendlich": null,
       "anmeldeschluss": null,
       "status": "unknown",
@@ -40,9 +40,11 @@
     }
   ],
   "fees": [
-    "250,00 €"
+    "250.00 €",
+    "250 €",
+    "150 €"
   ],
-  "keyword_score": "6/12",
+  "keyword_score": "9/12",
   "strategies_used": [
     "browser+lux_dates"
   ],
@@ -50,7 +52,8 @@
   "from_cache": false,
   "validation_errors": [],
   "validation_warnings": [
-    "ENTFERNTE Termine: 13.04.2026, 23.03.2026"
+    "NEUE Termine: 05.04.2027, 14.06.2027",
+    "ENTFERNTE Termine: 08.06.2026, 18.05.2026"
   ],
-  "timestamp": "2026-03-15T08:31:43.757110"
+  "timestamp": "2026-12-14T10:02:58.660075"
 }

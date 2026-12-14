@@ -6,7 +6,7 @@
   "lon": 9.9937,
   "availability": "online_js",
   "status": "ok",
-  "stage": "parser_c",
+  "stage": "cache",
   "dates_2026": [
     "08.06.2026",
     "06.04.2026",
@@ -70,13 +70,21 @@
   "fees": [
     "300,00 €"
   ],
-  "keyword_score": "7/12",
-  "strategies_used": [
-    "browser+lux_dates"
-  ],
+  "keyword_score": "",
+  "strategies_used": [],
   "url_used": "https://www.ihk.de/hamburg/ausbildung-weiterbildung/sachkunde-fachkunde-pruefungen/zertifizierter-verwalter-5440522",
   "from_cache": false,
   "validation_errors": [],
-  "validation_warnings": [],
-  "timestamp": "2026-03-15T08:33:57.500690"
+  "validation_warnings": [
+    "Datum in der Vergangenheit: 06.04.2026",
+    "Datum in der Vergangenheit: 04.05.2026",
+    "Datum in der Vergangenheit: 11.05.2026",
+    "Datum in der Vergangenheit: 08.06.2026",
+    "Event komplett vergangen, entfernt: 06.04.2026",
+    "Event komplett vergangen, entfernt: 04.05.2026",
+    "Event komplett vergangen, entfernt: 11.05.2026",
+    "Event komplett vergangen, entfernt: 08.06.2026",
+    "ENTFERNTE Termine: 04.05.2026, 06.04.2026, 08.06.2026, 11.05.2026"
+  ],
+  "timestamp": "2026-12-14T10:07:26.107335"
 }

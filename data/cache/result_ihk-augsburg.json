@@ -8,71 +8,87 @@
   "status": "ok",
   "stage": "parser_a",
   "dates_2026": [
-    "02.10.2026",
-    "02.11.2026",
-    "05.06.2026",
-    "06.07.2026",
-    "12.01.2026",
-    "21.08.2026",
-    "21.09.2026",
-    "23.02.2026",
-    "23.03.2026"
+    "02.12.2026",
+    "05.06.2027",
+    "05.07.2027",
+    "08.11.2027",
+    "09.10.2027",
+    "11.01.2027",
+    "12.12.2026",
+    "20.02.2027",
+    "20.09.2027",
+    "21.08.2027",
+    "22.03.2027"
   ],
   "exam_events": [
     {
       "dates": [
-        "23.03.2026",
-        "23.02.2026"
+        "11.01.2027",
+        "12.12.2026"
       ],
       "type": "schriftlich",
-      "schriftlich": "23.03.2026",
+      "schriftlich": "11.01.2027",
       "muendlich": null,
-      "anmeldeschluss": "23.02.2026",
-      "status": "ausgebucht",
+      "anmeldeschluss": "12.12.2026",
+      "status": "unknown",
       "source": "table",
-      "evidence": "2. Prüfung 23.03.2026 16. Kalenderwoche 23.02.2026 ausgebucht",
+      "evidence": "11.01.2027 4. Kalenderwoche 12.12.2026 Anmeldung Anmeldung ist ab 2. Dezember 2026 möglich.",
       "confidence": 1.0
     },
     {
       "dates": [
-        "06.07.2026",
-        "05.06.2026"
+        "22.03.2027",
+        "20.02.2027"
       ],
       "type": "schriftlich",
-      "schriftlich": "06.07.2026",
+      "schriftlich": "22.03.2027",
       "muendlich": null,
-      "anmeldeschluss": "05.06.2026",
+      "anmeldeschluss": "20.02.2027",
       "status": "unknown",
       "source": "table",
-      "evidence": "3. Prüfung 06.07.2026 30. Kalenderwoche 05.06.2026",
+      "evidence": "22.03.2027 14. Kalenderwoche 20.02.2027 Anmeldung folgt",
       "confidence": 1.0
     },
     {
       "dates": [
-        "21.09.2026",
-        "21.08.2026"
+        "05.07.2027",
+        "05.06.2027"
       ],
       "type": "schriftlich",
-      "schriftlich": "21.09.2026",
+      "schriftlich": "05.07.2027",
       "muendlich": null,
-      "anmeldeschluss": "21.08.2026",
+      "anmeldeschluss": "05.06.2027",
       "status": "unknown",
       "source": "table",
-      "evidence": "4. Prüfung 21.09.2026 41. Kalenderwoche 21.08.2026",
+      "evidence": "05.07.2027 29. Kalenderwoche 05.06.2027 Anmeldung folgt",
       "confidence": 1.0
     },
     {
       "dates": [
-        "02.11.2026",
-        "02.10.2026"
+        "20.09.2027",
+        "21.08.2027"
       ],
       "type": "schriftlich",
-      "schriftlich": "02.11.2026",
+      "schriftlich": "20.09.2027",
       "muendlich": null,
-      "anmeldeschluss": "02.10.2026",
+      "anmeldeschluss": "21.08.2027",
       "status": "unknown",
       "source": "table",
-      "evidence": "5. Prüfung 02.11.2026 47. Kalenderwoche 02.10.2026",
+      "evidence": "20.09.2027 40. Kalenderwoche 21.08.2027 Anmeldung folgt",
+      "confidence": 1.0
+    },
+    {
+      "dates": [
+        "08.11.2027",
+        "09.10.2027"
+      ],
+      "type": "schriftlich",
+      "schriftlich": "08.11.2027",
+      "muendlich": null,
+      "anmeldeschluss": "09.10.2027",
+      "status": "unknown",
+      "source": "table",
+      "evidence": "08.11.2027 47. Kalenderwoche 09.10.2027 Anmeldung folgt",
       "confidence": 1.0
     }
   ],
@@ -86,8 +102,8 @@
   "from_cache": false,
   "validation_errors": [],
   "validation_warnings": [
-    "Datum in der Vergangenheit: 12.01.2026",
-    "Event komplett vergangen, entfernt: 12.01.2026"
+    "NEUE Termine: 05.06.2027, 05.07.2027, 08.11.2027, 09.10.2027, 11.01.2027, 12.12.2026, 20.02.2027, 20.09.2027, 21.08.2027, 22.03.2027",
+    "ENTFERNTE Termine: 02.10.2026, 02.11.2026, 05.06.2026, 06.07.2026, 21.08.2026, 21.09.2026, 23.02.2026, 23.03.2026"
   ],
-  "timestamp": "2026-03-15T08:33:21.206759"
+  "timestamp": "2026-12-14T10:05:35.114564"
 }

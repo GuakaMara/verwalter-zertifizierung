@@ -8,51 +8,12 @@
   "status": "ok",
   "stage": "parser_a",
   "dates_2026": [
-    "04.03.2026",
-    "08.05.2026",
+    "01.03.2027",
     "08.12.2026",
+    "09.03.2027",
     "17.09.2026"
   ],
   "exam_events": [
-    {
-      "dates": [
-        "04.03.2026"
-      ],
-      "type": "exam_date",
-      "schriftlich": null,
-      "muendlich": null,
-      "anmeldeschluss": null,
-      "status": "ausgebucht",
-      "source": "table",
-      "evidence": "Mittwoch 4. März 2026 IHK Hanau Am Pedro-Jung-Park 14 63450 Hanau ausgebucht",
-      "confidence": 1.0
-    },
-    {
-      "dates": [
-        "08.05.2026"
-      ],
-      "type": "exam_date",
-      "schriftlich": null,
-      "muendlich": null,
-      "anmeldeschluss": null,
-      "status": "anmeldung_moeglich",
-      "source": "table",
-      "evidence": "Freitag 08. Mai 2026 IHK Hanau Am Pedro-Jung-Park 14 63450 Hanau Anmeldung möglich",
-      "confidence": 1.0
-    },
-    {
-      "dates": [
-        "17.09.2026"
-      ],
-      "type": "exam_date",
-      "schriftlich": null,
-      "muendlich": null,
-      "anmeldeschluss": null,
-      "status": "anmeldung_moeglich",
-      "source": "table",
-      "evidence": "Donnerstag 17. September 2026 IHK Hanau Am Pedro-Jung-Park 14 63450 Hanau Anmeldung möglich",
-      "confidence": 1.0
-    },
     {
       "dates": [
         "08.12.2026"
@@ -61,24 +22,44 @@
       "schriftlich": null,
       "muendlich": null,
       "anmeldeschluss": null,
-      "status": "anmeldung_moeglich",
+      "status": "ausgebucht",
       "source": "table",
-      "evidence": "Dienstag 08. Dezember 2026 IHK Hanau Am Pedro-Jung-Park 14 63450 Hanau Anmeldung möglich",
+      "evidence": "Dienstag 08. Dezember 2026 (mündlich 15.12.26) IHK Hanau Am Pedro-Jung-Park 14 63450 Hanau Ausgebucht!",
+      "confidence": 1.0
+    },
+    {
+      "dates": [
+        "01.03.2027",
+        "09.03.2027"
+      ],
+      "type": "exam_date",
+      "schriftlich": null,
+      "muendlich": null,
+      "anmeldeschluss": null,
+      "status": "unknown",
+      "source": "table",
+      "evidence": "Montag 01. März 2027 (mündlich 09.03.2027) IHK Hanau Am Pedro-Jung-Park 14 63450 Hanau Anmeldung",
       "confidence": 1.0
     }
   ],
   "fees": [
-    "235 €",
-    "185 €"
+    "185 €",
+    "235 €"
   ],
   "keyword_score": "9/12",
   "strategies_used": [
     "table",
-    "section"
+    "section",
+    "text_block"
   ],
   "url_used": "https://www.ihk.de/hanau/standort/immobilien/pruefung-zum-zertifizierter-weg-verwalter-5716906",
   "from_cache": false,
   "validation_errors": [],
-  "validation_warnings": [],
-  "timestamp": "2026-03-15T08:35:45.254346"
+  "validation_warnings": [
+    "Datum in der Vergangenheit: 17.09.2026",
+    "Event komplett vergangen, entfernt: 17.09.2026",
+    "NEUE Termine: 01.03.2027, 09.03.2027",
+    "ENTFERNTE Termine: 04.03.2026, 08.05.2026, 17.09.2026"
+  ],
+  "timestamp": "2026-12-14T10:09:30.282399"
 }

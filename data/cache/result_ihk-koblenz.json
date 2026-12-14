@@ -8,108 +8,114 @@
   "status": "ok",
   "stage": "parser_a",
   "dates_2026": [
-    "02.07.2026",
-    "05.03.2026",
-    "07.05.2026",
-    "08.05.2026",
-    "16.04.2026",
-    "19.11.2026",
-    "20.11.2026",
-    "23.07.2026",
-    "24.07.2026",
-    "24.09.2026",
-    "25.09.2026",
-    "26.03.2026",
-    "27.03.2026",
-    "29.10.2026",
-    "30.10.2026"
+    "02.09.2027",
+    "07.01.2027",
+    "11.03.2027",
+    "12.03.2027",
+    "13.05.2027",
+    "14.05.2027",
+    "15.07.2027",
+    "16.07.2027",
+    "18.02.2027",
+    "18.11.2027",
+    "19.11.2027",
+    "22.04.2027",
+    "23.09.2027",
+    "24.06.2027",
+    "24.09.2027",
+    "28.01.2027",
+    "28.10.2027",
+    "29.01.2027"
   ],
   "exam_events": [
     {
       "dates": [
-        "26.03.2026",
-        "27.03.2026",
-        "05.03.2026"
+        "28.01.2027",
+        "29.01.2027",
+        "07.01.2027"
       ],
       "type": "combined",
-      "schriftlich": "26.03.2026",
-      "muendlich": "27.03.2026",
-      "anmeldeschluss": "05.03.2026",
-      "status": "unknown",
+      "schriftlich": "28.01.2027",
+      "muendlich": "29.01.2027",
+      "anmeldeschluss": "07.01.2027",
+      "status": "ausgebucht",
       "source": "table",
-      "evidence": "26. März 2026 27. März 2026 05. März 2026",
+      "evidence": "28. Januar 2027 29. Januar 2027 07. Januar 2027 ausgebucht",
       "confidence": 1.0
     },
     {
       "dates": [
-        "07.05.2026",
-        "08.05.2026",
-        "16.04.2026"
+        "11.03.2027",
+        "12.03.2027",
+        "18.02.2027"
       ],
       "type": "combined",
-      "schriftlich": "07.05.2026",
-      "muendlich": "08.05.2026",
-      "anmeldeschluss": "16.04.2026",
+      "schriftlich": "11.03.2027",
+      "muendlich": "12.03.2027",
+      "anmeldeschluss": "18.02.2027",
       "status": "unknown",
       "source": "table",
-      "evidence": "07. Mai 2026 08. Mai 2026 16. April 2026",
+      "evidence": "11. März 2027 12. März 2027 18. Februar 2027 Anmeldung ab Januar 2027 möglich",
       "confidence": 1.0
     },
     {
       "dates": [
-        "23.07.2026",
-        "24.07.2026",
-        "02.07.2026"
+        "13.05.2027",
+        "14.05.2027",
+        "22.04.2027"
       ],
       "type": "combined",
-      "schriftlich": "23.07.2026",
-      "muendlich": "24.07.2026",
-      "anmeldeschluss": "02.07.2026",
+      "schriftlich": "13.05.2027",
+      "muendlich": "14.05.2027",
+      "anmeldeschluss": "22.04.2027",
       "status": "unknown",
       "source": "table",
-      "evidence": "23. Juli 2026 24. Juli 2026 02. Juli 2026",
+      "evidence": "13. Mai 2027 14. Mai 2027 22. April 2027 Info folgt",
       "confidence": 1.0
     },
     {
       "dates": [
-        "24.09.2026",
-        "25.09.2026"
+        "15.07.2027",
+        "16.07.2027",
+        "24.06.2027"
       ],
       "type": "combined",
-      "schriftlich": "24.09.2026",
-      "muendlich": "25.09.2026",
-      "anmeldeschluss": null,
+      "schriftlich": "15.07.2027",
+      "muendlich": "16.07.2027",
+      "anmeldeschluss": "24.06.2027",
       "status": "unknown",
       "source": "table",
-      "evidence": "24. September 2026 25. September 2026 noch nicht zur Buchung freigeschaltet",
+      "evidence": "15. Juli 2027 16. Juli 2027 24. Juni 2027 Info folgt",
       "confidence": 1.0
     },
     {
       "dates": [
-        "29.10.2026",
-        "30.10.2026"
+        "23.09.2027",
+        "24.09.2027",
+        "02.09.2027"
       ],
       "type": "combined",
-      "schriftlich": "29.10.2026",
-      "muendlich": "30.10.2026",
-      "anmeldeschluss": null,
+      "schriftlich": "23.09.2027",
+      "muendlich": "24.09.2027",
+      "anmeldeschluss": "02.09.2027",
       "status": "unknown",
       "source": "table",
-      "evidence": "29. Oktober 2026 30. Oktober 2026 noch nicht zur Buchung freigeschaltet",
+      "evidence": "23. September 2027 24. September 2027 02. September 2027 Info folgt",
       "confidence": 1.0
     },
     {
       "dates": [
-        "19.11.2026",
-        "20.11.2026"
+        "18.11.2027",
+        "19.11.2027",
+        "28.10.2027"
       ],
       "type": "combined",
-      "schriftlich": "19.11.2026",
-      "muendlich": "20.11.2026",
-      "anmeldeschluss": null,
+      "schriftlich": "18.11.2027",
+      "muendlich": "19.11.2027",
+      "anmeldeschluss": "28.10.2027",
       "status": "unknown",
       "source": "table",
-      "evidence": "19. November 2026 20. November 2026 noch nicht zur Buchung freigeschaltet",
+      "evidence": "18. November 2027 19. November 2027 28. Oktober 2027 Info folgt",
       "confidence": 1.0
     }
   ],
@@ -126,8 +132,8 @@
   "from_cache": false,
   "validation_errors": [],
   "validation_warnings": [
-    "NEUE Termine: 02.07.2026, 16.04.2026",
-    "ENTFERNTE Termine: 05.02.2026, 26.02.2026, 27.02.2026"
+    "NEUE Termine: 02.09.2027, 07.01.2027, 11.03.2027, 12.03.2027, 13.05.2027, 14.05.2027, 15.07.2027, 16.07.2027, 18.02.2027, 18.11.2027, 19.11.2027, 22.04.2027, 23.09.2027, 24.06.2027, 24.09.2027, 28.01.2027, 28.10.2027, 29.01.2027",
+    "ENTFERNTE Termine: 02.07.2026, 05.03.2026, 07.05.2026, 08.05.2026, 16.04.2026, 19.11.2026, 20.11.2026, 23.07.2026, 24.07.2026, 24.09.2026, 25.09.2026, 26.03.2026, 27.03.2026, 29.10.2026, 30.10.2026"
   ],
-  "timestamp": "2026-03-15T08:37:47.310481"
+  "timestamp": "2026-12-14T10:13:27.448353"
 }

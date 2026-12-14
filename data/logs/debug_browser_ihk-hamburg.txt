@@ -1,12 +1,13 @@
 === URL: https://www.ihk.de/hamburg/ausbildung-weiterbildung/sachkunde-fachkunde-pruefungen/zertifizierter-verwalter-5440522 ===
-=== PAGE TEXT (7610 chars) ===
+=== PAGE TEXT (7463 chars) ===
+Zum Hauptinhalt springen
 FAQ
 Suche
 Menü
 
 Sie befinden sich hier
 
-Home  Aus- und Weiterbildung Sach- und Fachkundeprüfungen  Zertifizierten Verwalter und zur zertifizierten Verwalterin
+Home  Aus- und Weiterbildung  Sach- und Fachkundeprüfungen  Zertifizierten Verwalter und zur zertifizierten Verwalterin
 Nr. 6782406
 Zertifizierten Verwalter und zur zertifizierten Verwalterin
 Am 1. Dezember 2020 wurde das Wohnungseigentumsgesetz (WEG) modernisiert und der Begriff des "zertifizierten Verwalters" eingeführt. Jede Wohnungseigentümerin und jeder Wohnungseigentümer kann demnach ab dem 1. Dezember 2023 bei Bedarf die Bestellung einer zertifizierten Verwalterin oder eines zertifizierten Verwalters beanspruchen. Die WEG-Verwalterin oder der WEG-Verwalter muss auf Verlangen der Wohnungseigentümer:in ein entsprechendes Zertifikat vorlegen.
@@ -37,17 +38,18 @@ Die schriftliche Prüfung wird in digitaler Form an einem Laptop/Tablet in unser
 Die mündlichen Prüfungen finden in der Regel ein bis drei Wochen nach dem schriftlichen Prüfungstermin statt. Die Prüfung wird von drei sachkundigen Prüfer:innen abgenommen und dauert mindestens 15 Minuten und soll sich zumindest auf das Wohnungseigentumsgesetz beziehen. Der Rahmenplan der Prüfungsinhalte gibt Aufschluss über die konkreten Lerninhalte und -ziele der Prüfung.
 Die Prüfungssprache ist deutsch. Die Prüfung wird mit bestanden oder nicht bestanden bewertet. Dafür muss die geprüfte Person sowohl den schriftlichen als auch den mündlichen Prüfungsteil bestehen. Bei Nichtbestehen können die Prüfungen beliebig oft wiederholt werden.
 Prüfungsgebühren
-Die Prüfungsgebühr für die Vollprüfung/Wiederholung Vollprüfung (schriftliche
+Die Prüfungsgebühr für die Vollprüfung/Wiederholung
 
 === IFRAMES ===
 Frame 0: https://www.handelskammer-hamburg.de/aus-und-weiterbildung/sach-und-fachkundepruefungen/zertifizierter-verwalter-6782406
-  Text: FAQ
+  Text: Zum Hauptinhalt springen
+FAQ
 Suche
 Menü
 
 Sie befinden sich hier
 
-Home  Aus- und Weiterbildung Sach- und Fachkundeprüfungen  Zertifizierten Verwalter und zur zertifizierten Verwalterin
+Home  Aus- und Weiterbildung  Sach- und Fachkundeprüfungen  Zertifizierten Verwalter und zur zertifizierten Verwalterin
 Nr. 6782406
 Zertifizierten Verwalter und zur zertifizierten Verwalterin
 Am 1. Dezember 2020 wurde das Wohnungseigentumsgesetz (WEG) modernisiert und der Begriff des "zertifizierten Verwalters" eingeführt. Jede Wohnungseigentümerin und jeder Wohnungseigentümer kann demnach ab dem 1. Dezember 2023 bei Bedarf die Bestellung einer zertifizierten Verwalterin oder eines zertifizierten Verwalters beanspruchen. Die WEG-Verwalterin oder der WEG-Verwalter muss auf Verlangen der Wohnungseigentümer:in ein entsprechendes Zertifikat vorlegen.
@@ -57,4 +59,4 @@ Ablauf der Prüfung
 Prüfungsgebühren
 Prüfungstermine und Anmeldemöglichkeit
 Vorbereitung auf die Prüfung
-Als "zertifizierter Verwalter” (§ 26 a WEG) darf sich bezeichnen, wer nachweist, dass über die für die Tätigkeit als Verwalter:in notwendigen 
+Als "zertifizierter Verwalter” (§ 26 a WEG) darf sich bezeichnen, wer nachweist, dass über die für die Tätigkeit als

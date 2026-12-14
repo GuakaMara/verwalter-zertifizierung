@@ -8,48 +8,34 @@
   "status": "ok",
   "stage": "parser_a",
   "dates_2026": [
-    "01.07.2026",
-    "20.04.2026",
-    "21.09.2026"
+    "10.02.2027",
+    "11.05.2027"
   ],
   "exam_events": [
     {
       "dates": [
-        "20.04.2026"
+        "10.02.2027"
       ],
       "type": "combined",
-      "schriftlich": "20.04.2026",
-      "muendlich": "20.04.2026",
+      "schriftlich": "10.02.2027",
+      "muendlich": "10.02.2027",
       "anmeldeschluss": null,
       "status": "ausgebucht",
       "source": "section",
-      "evidence": "Anmeldung zur Prüfung für Zertifizierte Verwalter Wohneigentümer haben einen zivilrechtlichen Anspruch darauf, dass ein Zertifizierter Verwalter für eine WEG bestellt wird. Mit dem erfolgreichen Ablegen der entsprechenden Prüfung erfüllen Sie diesen Anspruch. Termine Sie können sich über unser Onlin",
+      "evidence": "Anmeldung zur Prüfung für Zertifizierte Verwalter Wohneigentümer haben einen zivilrechtlichen Anspruch darauf, dass ein Zertifizierter Verwalter für eine WEG bestellt wird. Mit dem erfolgreichen Ablegen der entsprechenden Prüfung erfüllen Sie diesen Anspruch. Termine Wir suchen Prüfer! Sie können si",
       "confidence": 1.0
     },
     {
       "dates": [
-        "01.07.2026"
+        "11.05.2027"
       ],
       "type": "combined",
-      "schriftlich": "01.07.2026",
-      "muendlich": "01.07.2026",
+      "schriftlich": "11.05.2027",
+      "muendlich": "11.05.2027",
       "anmeldeschluss": null,
       "status": "unknown",
       "source": "list",
-      "evidence": "1. Juli 2026 (schriftlich & mündlich)",
-      "confidence": 1.0
-    },
-    {
-      "dates": [
-        "21.09.2026"
-      ],
-      "type": "combined",
-      "schriftlich": "21.09.2026",
-      "muendlich": "21.09.2026",
-      "anmeldeschluss": null,
-      "status": "unknown",
-      "source": "list",
-      "evidence": "21. September 2026 (schriftlich & mündlich)",
+      "evidence": "11.05.2027 (schriftlich & mündlich)",
       "confidence": 1.0
     }
   ],
@@ -63,6 +49,9 @@
   "url_used": "https://www.ihk.de/elbeweser/branchen-channel/immobilienwirtschaft/anmeldung-zum-zertifizierten-verwalter-5685282",
   "from_cache": false,
   "validation_errors": [],
-  "validation_warnings": [],
-  "timestamp": "2026-03-15T08:36:45.598501"
+  "validation_warnings": [
+    "NEUE Termine: 10.02.2027, 11.05.2027",
+    "ENTFERNTE Termine: 01.07.2026, 20.04.2026, 21.09.2026"
+  ],
+  "timestamp": "2026-12-14T10:11:05.788759"
 }

@@ -8,63 +8,91 @@
   "status": "ok",
   "stage": "parser_a",
   "dates_2026": [
-    "08.06.2026",
-    "09.11.2026",
-    "12.01.2026",
-    "20.04.2026",
-    "21.09.2026"
+    "01.02.2027",
+    "06.09.2027",
+    "19.04.2027",
+    "21.09.2026",
+    "28.06.2027",
+    "29.11.2027",
+    "30.11.2026"
   ],
   "exam_events": [
     {
       "dates": [
-        "20.04.2026"
+        "30.11.2026"
       ],
       "type": "combined",
-      "schriftlich": "20.04.2026",
-      "muendlich": "20.04.2026",
+      "schriftlich": "30.11.2026",
+      "muendlich": "30.11.2026",
       "anmeldeschluss": null,
       "status": "unknown",
       "source": "table",
-      "evidence": "20.04.2026 20.04.2026",
+      "evidence": "30.11.2026 30.11.2026",
       "confidence": 1.0
     },
     {
       "dates": [
-        "08.06.2026"
+        "01.02.2027"
       ],
       "type": "combined",
-      "schriftlich": "08.06.2026",
-      "muendlich": "08.06.2026",
+      "schriftlich": "01.02.2027",
+      "muendlich": "01.02.2027",
       "anmeldeschluss": null,
       "status": "unknown",
       "source": "table",
-      "evidence": "08.06.2026 08.06.2026",
+      "evidence": "01.02.2027 01.02.2027",
       "confidence": 1.0
     },
     {
       "dates": [
-        "21.09.2026"
+        "19.04.2027"
       ],
       "type": "combined",
-      "schriftlich": "21.09.2026",
-      "muendlich": "21.09.2026",
+      "schriftlich": "19.04.2027",
+      "muendlich": "19.04.2027",
       "anmeldeschluss": null,
       "status": "unknown",
       "source": "table",
-      "evidence": "21.09.2026 21.09.2026",
+      "evidence": "19.04.2027 19.04.2027",
       "confidence": 1.0
     },
     {
       "dates": [
-        "09.11.2026"
+        "28.06.2027"
       ],
       "type": "combined",
-      "schriftlich": "09.11.2026",
-      "muendlich": "09.11.2026",
+      "schriftlich": "28.06.2027",
+      "muendlich": "28.06.2027",
       "anmeldeschluss": null,
       "status": "unknown",
       "source": "table",
-      "evidence": "09.11.2026 09.11.2026",
+      "evidence": "28.06.2027 28.06.2027",
+      "confidence": 1.0
+    },
+    {
+      "dates": [
+        "06.09.2027"
+      ],
+      "type": "combined",
+      "schriftlich": "06.09.2027",
+      "muendlich": "06.09.2027",
+      "anmeldeschluss": null,
+      "status": "unknown",
+      "source": "table",
+      "evidence": "06.09.2027 06.09.2027",
+      "confidence": 1.0
+    },
+    {
+      "dates": [
+        "29.11.2027"
+      ],
+      "type": "combined",
+      "schriftlich": "29.11.2027",
+      "muendlich": "29.11.2027",
+      "anmeldeschluss": null,
+      "status": "unknown",
+      "source": "table",
+      "evidence": "29.11.2027 29.11.2027",
       "confidence": 1.0
     }
   ],
@@ -78,8 +106,10 @@
   "from_cache": false,
   "validation_errors": [],
   "validation_warnings": [
-    "Datum in der Vergangenheit: 12.01.2026",
-    "Event komplett vergangen, entfernt: 12.01.2026"
+    "Datum in der Vergangenheit: 21.09.2026",
+    "Event komplett vergangen, entfernt: 21.09.2026",
+    "NEUE Termine: 01.02.2027, 06.09.2027, 19.04.2027, 28.06.2027, 29.11.2027, 30.11.2026",
+    "ENTFERNTE Termine: 08.06.2026, 09.11.2026, 20.04.2026, 21.09.2026"
   ],
-  "timestamp": "2026-03-15T08:38:04.701959"
+  "timestamp": "2026-12-14T10:14:07.747216"
 }

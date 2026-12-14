@@ -10,109 +10,45 @@
   "dates_2026": [
     "01.12.2026",
     "03.02.2026",
+    "03.11.2026",
     "04.03.2026",
     "04.08.2026",
-    "04.11.2026",
     "06.10.2026",
     "07.01.2026",
-    "08.07.2026",
-    "09.09.2026",
+    "14.05.2026",
     "15.04.2026",
     "16.12.2026",
     "17.04.2026",
     "18.02.2026",
+    "18.11.2026",
     "18.12.2026",
     "19.08.2026",
     "20.02.2026",
+    "20.11.2026",
     "21.08.2026",
     "21.10.2026",
+    "23.09.2026",
     "23.10.2026",
+    "26.08.2026",
+    "27.05.2026",
+    "28.05.2026",
+    "29.05.2026",
+    "29.07.2026",
     "31.03.2026"
   ],
   "exam_events": [
     {
       "dates": [
-        "18.02.2026",
-        "20.02.2026"
+        "18.11.2026",
+        "20.11.2026"
       ],
       "type": "combined",
-      "schriftlich": "18.02.2026",
-      "muendlich": "20.02.2026",
-      "anmeldeschluss": "03.02.2026",
+      "schriftlich": "18.11.2026",
+      "muendlich": "20.11.2026",
+      "anmeldeschluss": "03.11.2026",
       "status": "unknown",
       "source": "table",
-      "evidence": "18.02.2026 20.02.2026 07.01.2026 03.02.2026",
-      "confidence": 1.0
-    },
-    {
-      "dates": [
-        "15.04.2026",
-        "17.04.2026",
-        "31.03.2026"
-      ],
-      "type": "combined",
-      "schriftlich": "15.04.2026",
-      "muendlich": "17.04.2026",
-      "anmeldeschluss": "31.03.2026",
-      "status": "unknown",
-      "source": "table",
-      "evidence": "15.04.2026 17.04.2026 04.03.2026 31.03.2026",
-      "confidence": 1.0
-    },
-    {
-      "dates": [
-        "08.07.2026"
-      ],
-      "type": "exam_date",
-      "schriftlich": null,
-      "muendlich": null,
-      "anmeldeschluss": null,
-      "status": "unknown",
-      "source": "section",
-      "evidence": " 20.02.2026 07.01.2026 03.02.2026 15.04.2026 17.04.2026 04.03.2026 31.03.2026 19.08.2026 21.08.2026 08.07.2026 04.08.2026 21.10.2026 23.10.2026 09.09.2026 06.10.2026 16.12.2026 18.12.2026 04.11.2026 0",
-      "confidence": 1.0
-    },
-    {
-      "dates": [
-        "19.08.2026",
-        "21.08.2026",
-        "04.08.2026"
-      ],
-      "type": "combined",
-      "schriftlich": "19.08.2026",
-      "muendlich": "21.08.2026",
-      "anmeldeschluss": "04.08.2026",
-      "status": "unknown",
-      "source": "table",
-      "evidence": "19.08.2026 21.08.2026 08.07.2026 04.08.2026",
-      "confidence": 1.0
-    },
-    {
-      "dates": [
-        "09.09.2026"
-      ],
-      "type": "exam_date",
-      "schriftlich": null,
-      "muendlich": null,
-      "anmeldeschluss": null,
-      "status": "unknown",
-      "source": "section",
-      "evidence": " 17.04.2026 04.03.2026 31.03.2026 19.08.2026 21.08.2026 08.07.2026 04.08.2026 21.10.2026 23.10.2026 09.09.2026 06.10.2026 16.12.2026 18.12.2026 04.11.2026 01.12.2026 Eine Abmeldung ist ausschließlich ",
-      "confidence": 1.0
-    },
-    {
-      "dates": [
-        "21.10.2026",
-        "23.10.2026",
-        "06.10.2026"
-      ],
-      "type": "combined",
-      "schriftlich": "21.10.2026",
-      "muendlich": "23.10.2026",
-      "anmeldeschluss": "06.10.2026",
-      "status": "unknown",
-      "source": "table",
-      "evidence": "21.10.2026 23.10.2026 09.09.2026 06.10.2026",
+      "evidence": "18.11.2026 20.11.2026 26.08.2026 03.11.2026",
       "confidence": 1.0
     },
     {
@@ -127,13 +63,14 @@
       "anmeldeschluss": "01.12.2026",
       "status": "unknown",
       "source": "table",
-      "evidence": "16.12.2026 18.12.2026 04.11.2026 01.12.2026",
+      "evidence": "16.12.2026 18.12.2026 23.09.2026 01.12.2026",
       "confidence": 1.0
     }
   ],
   "fees": [
-    "290 €",
-    "170 €"
+    "54 €",
+    "170 €",
+    "290 €"
   ],
   "keyword_score": "11/12",
   "strategies_used": [
@@ -145,9 +82,46 @@
   "validation_errors": [],
   "validation_warnings": [
     "Datum in der Vergangenheit: 07.01.2026",
+    "Datum in der Vergangenheit: 18.02.2026",
+    "Datum in der Vergangenheit: 20.02.2026",
     "Datum in der Vergangenheit: 03.02.2026",
+    "Datum in der Vergangenheit: 18.02.2026",
+    "Datum in der Vergangenheit: 20.02.2026",
+    "Datum in der Vergangenheit: 04.03.2026",
+    "Datum in der Vergangenheit: 15.04.2026",
+    "Datum in der Vergangenheit: 17.04.2026",
+    "Datum in der Vergangenheit: 31.03.2026",
+    "Datum in der Vergangenheit: 27.05.2026",
+    "Datum in der Vergangenheit: 28.05.2026",
+    "Datum in der Vergangenheit: 29.05.2026",
+    "Datum in der Vergangenheit: 28.05.2026",
+    "Datum in der Vergangenheit: 29.05.2026",
+    "Datum in der Vergangenheit: 14.05.2026",
+    "Datum in der Vergangenheit: 29.07.2026",
+    "Datum in der Vergangenheit: 04.08.2026",
+    "Datum in der Vergangenheit: 19.08.2026",
+    "Datum in der Vergangenheit: 21.08.2026",
+    "Datum in der Vergangenheit: 04.08.2026",
+    "Datum in der Vergangenheit: 19.08.2026",
+    "Datum in der Vergangenheit: 21.08.2026",
+    "Datum in der Vergangenheit: 26.08.2026",
+    "Datum in der Vergangenheit: 23.09.2026",
+    "Datum in der Vergangenheit: 06.10.2026",
+    "Datum in der Vergangenheit: 21.10.2026",
+    "Datum in der Vergangenheit: 23.10.2026",
+    "Datum in der Vergangenheit: 06.10.2026",
+    "Datum in der Vergangenheit: 21.10.2026",
+    "Datum in der Vergangenheit: 23.10.2026",
+    "Datum in der Vergangenheit: 03.11.2026",
+    "Datum in der Vergangenheit: 03.11.2026",
     "Event komplett vergangen, entfernt: 07.01.2026",
-    "ENTFERNTE Termine: 03.02.2026"
+    "Event komplett vergangen, entfernt: 18.02.2026, 20.02.2026, 03.02.2026",
+    "Event komplett vergangen, entfernt: 15.04.2026, 17.04.2026, 31.03.2026",
+    "Event komplett vergangen, entfernt: 28.05.2026, 29.05.2026, 14.05.2026",
+    "Event komplett vergangen, entfernt: 19.08.2026, 21.08.2026, 04.08.2026",
+    "Event komplett vergangen, entfernt: 21.10.2026, 23.10.2026, 06.10.2026",
+    "NEUE Termine: 18.11.2026, 20.11.2026",
+    "ENTFERNTE Termine: 04.08.2026, 06.10.2026, 08.07.2026, 09.09.2026, 15.04.2026, 17.04.2026, 18.02.2026, 19.08.2026, 20.02.2026, 21.08.2026, 21.10.2026, 23.10.2026, 31.03.2026"
   ],
-  "timestamp": "2026-03-15T08:37:12.610269"
+  "timestamp": "2026-12-14T10:12:07.087083"
 }

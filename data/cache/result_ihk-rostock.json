@@ -70,6 +70,17 @@
   "url_used": "https://veranstaltungen.unikam.de/rostock.ihk.de/?kategorie=6&veranstaltungstyp=1",
   "from_cache": false,
   "validation_errors": [],
-  "validation_warnings": [],
-  "timestamp": "2026-03-15T08:35:55.410244"
+  "validation_warnings": [
+    "Datum in der Vergangenheit: 28.04.2026",
+    "Datum in der Vergangenheit: 29.04.2026",
+    "Datum in der Vergangenheit: 21.07.2026",
+    "Datum in der Vergangenheit: 22.07.2026",
+    "Datum in der Vergangenheit: 20.10.2026",
+    "Datum in der Vergangenheit: 21.10.2026",
+    "Event komplett vergangen, entfernt: 28.04.2026, 29.04.2026",
+    "Event komplett vergangen, entfernt: 21.07.2026, 22.07.2026",
+    "Event komplett vergangen, entfernt: 20.10.2026, 21.10.2026",
+    "ENTFERNTE Termine: 20.10.2026, 21.07.2026, 21.10.2026, 22.07.2026, 28.04.2026, 29.04.2026"
+  ],
+  "timestamp": "2026-12-14T10:10:05.048258"
 }

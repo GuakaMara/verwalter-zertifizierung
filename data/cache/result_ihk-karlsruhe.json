@@ -8,58 +8,60 @@
   "status": "ok",
   "stage": "parser_a",
   "dates_2026": [
-    "01.06.2026",
-    "01.10.2026",
-    "07.04.2026",
-    "12.03.2026",
-    "13.07.2026",
-    "20.04.2026"
+    "07.06.2027",
+    "09.08.2027",
+    "11.08.2027",
+    "15.02.2027",
+    "16.04.2027",
+    "23.02.2027",
+    "23.04.2026",
+    "30.12.2026"
   ],
   "exam_events": [
     {
       "dates": [
-        "20.04.2026"
+        "23.02.2027"
       ],
       "type": "combined",
-      "schriftlich": "20.04.2026",
-      "muendlich": "20.04.2026",
+      "schriftlich": "23.02.2027",
+      "muendlich": "23.02.2027",
       "anmeldeschluss": null,
       "status": "unknown",
       "source": "line",
-      "evidence": "20.04.2026 – schriftliche/mündliche Prüfung -",
+      "evidence": "23.02.2027 – schriftliche/mündliche Prüfung",
       "confidence": 1.0
     },
     {
       "dates": [
-        "01.06.2026"
+        "16.04.2027"
       ],
       "type": "combined",
-      "schriftlich": "01.06.2026",
-      "muendlich": "01.06.2026",
+      "schriftlich": "16.04.2027",
+      "muendlich": "16.04.2027",
       "anmeldeschluss": null,
       "status": "anmeldung_moeglich",
       "source": "line",
-      "evidence": "01.06.2026 – schriftliche/mündliche Prüfung | Anmeldung ab 07.04.2026 möglich",
+      "evidence": "16.04.2027 – schriftliche/mündliche Prüfung | Anmeldung ab 15.02.2027 möglich",
       "confidence": 1.0
     },
     {
       "dates": [
-        "01.10.2026"
+        "11.08.2027"
       ],
       "type": "combined",
-      "schriftlich": "01.10.2026",
-      "muendlich": "01.10.2026",
+      "schriftlich": "11.08.2027",
+      "muendlich": "11.08.2027",
       "anmeldeschluss": null,
       "status": "anmeldung_moeglich",
       "source": "line",
-      "evidence": "01.10.2026 – schriftliche/mündliche Prüfung | Anmeldung ab 13.07.2026 möglich",
+      "evidence": "11.08.2027 – schriftliche/mündliche Prüfung | Anmeldung ab 07.06.2027 möglich",
       "confidence": 1.0
     }
   ],
   "fees": [
+    "50 €",
     "240 €",
-    "145 €",
-    "50 €"
+    "145 €"
   ],
   "keyword_score": "9/12",
   "strategies_used": [
@@ -71,7 +73,8 @@
   "from_cache": false,
   "validation_errors": [],
   "validation_warnings": [
-    "ENTFERNTE Termine: 25.02.2026"
+    "NEUE Termine: 11.08.2027, 16.04.2027, 23.02.2027",
+    "ENTFERNTE Termine: 01.06.2026, 01.10.2026, 20.04.2026"
   ],
-  "timestamp": "2026-03-15T08:32:17.976199"
+  "timestamp": "2026-12-14T10:03:36.437102"
 }

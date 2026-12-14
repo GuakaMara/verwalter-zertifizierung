@@ -1,8 +1,9 @@
 === URL: https://www.leipzig.ihk.de/infos-zu-pruefungen/sach-fachkundepruefungen/zertifizierter-verwalter-nach-26a-weg/ ===
-=== PAGE TEXT (8473 chars) ===
+=== PAGE TEXT (8502 chars) ===
 Hauptregion der Seite anspringen
 BARRIEREFREIHEIT
 EN
+KARRIERE
 KONTAKT
 Infos für
 UNTERNEHMEN
@@ -72,13 +73,14 @@ Das Prüfungsportal für Sach- und Fachkundeprüfungen und Unterrichtungen
 
 Für die Anmeldung zu einer Prüfung ist zunächst eine einmalige Registrierung im Online-Portal erforderlich. Nach erfolgreicher Registrierung stehen Ihnen sämtliche Funktionen zur Prüfungsanmeldung zur Verfügung. In Ihrem Nutzerkonto erhalten Sie eine Übersicht über alle für Sie relevanten Prüfungen – sowohl bei der IHK zu Leipzig als auch bei allen weiteren Industrie- und Handelskammern in Deutschland. Darüber hinaus können Sie im Portal Ihre Prüfungsergebnisse online einsehen und sich bei Bedarf von Prüfungen abmelden. Zu den Terminen. 
  REGISTRIERUNG/ ANMELDUNG
-Eine Anmeldung zur Prüfung ist ausschließlich über e
+Eine Anmeldung zur Prüfung ist ausschließli
 
 === IFRAMES ===
 Frame 0: https://www.leipzig.ihk.de/infos-zu-pruefungen/sach-fachkundepruefungen/zertifizierter-verwalter-nach-26a-weg/
   Text: Hauptregion der Seite anspringen
 BARRIEREFREIHEIT
 EN
+KARRIERE
 KONTAKT
 Infos für
 UNTERNEHMEN
@@ -97,4 +99,4 @@ Infos zu Prüfungen
 Sach- & Fachkundeprüfungen
 Prüfung zum zertifizierten Wohnimmobilienverwalter – Rechtsgrundlagen und Anforderungen
 
-Mit dem Wohnungseigentumsmodernisierungsgesetz (WEMoG) vom 16. Oktober 2020 (BGBl. I S. 2187) wurde in § 19 Absatz 2 Nummer 6 Wohnungseigentumsgesetz (WEG) ein grundsätzlicher Anspruch jeder Wohnungseigentümerin und jedes Wohnungseigentümers auf die Bestellung eines zertifizierten Verwalters im Rahmen ordnungsmäßiger Verwaltung eingeführt. Betroffen davon sind Personen, die mit der Verwaltung von Wohnungseigentum befasst und unmittelbar in der Wohnungseigentumsverwaltung beschäftigt sind. Also auch Personen, die Versammlungen leiten oder außerhalb einer Versammlung Entscheidungen als Verwalterin oder Verwalter treffen (vergleiche § 27 
+Mit dem Wohnungseigentumsmodernisierungsgesetz (WEMoG) vom 16. Oktober 2020 (BGBl. I S. 2187) wurde in § 19 Absatz 2 Nummer 6 Wohnungseigentumsgesetz (WEG) ein grundsätzlicher Anspruch jeder Wohnungseigentümerin und jedes Wohnungseigentümers auf die Bestellung eines zertifizierten Verwalters im Rahmen ordnungsmäßiger Verwaltung eingeführt. Betroffen davon sind Personen, die mit der Verwaltung von Wohnungseigentum befasst und unmittelbar in der Wohnungseigentumsverwaltung beschäftigt sind. Also auch Personen, die Versammlungen leiten oder außerhalb einer Versammlung Entscheidungen als Verwalterin oder Verwalter treffen (verglei

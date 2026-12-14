@@ -8,68 +8,83 @@
   "status": "ok",
   "stage": "parser_a",
   "dates_2026": [
-    "06.06.2026",
-    "06.07.2026",
-    "09.10.2026",
-    "09.11.2026",
-    "12.01.2026",
-    "13.03.2026",
-    "13.04.2026"
+    "05.03.2027",
+    "05.04.2027",
+    "08.10.2027",
+    "08.11.2027",
+    "11.01.2027",
+    "11.12.2026",
+    "28.05.2027",
+    "28.06.2027"
   ],
   "exam_events": [
     {
       "dates": [
-        "13.04.2026",
-        "13.03.2026"
+        "11.01.2027",
+        "11.12.2026"
       ],
       "type": "schriftlich",
-      "schriftlich": "13.04.2026",
+      "schriftlich": "11.01.2027",
       "muendlich": null,
-      "anmeldeschluss": "13.03.2026",
+      "anmeldeschluss": "11.12.2026",
       "status": "unknown",
       "source": "table",
-      "evidence": "13. April 2026 13. März 2026 17./18. KW Münster",
+      "evidence": "11. Januar 2027 11. Dezember 2026 3./4. KW Münster",
       "confidence": 1.0
     },
     {
       "dates": [
-        "06.07.2026",
-        "06.06.2026"
+        "05.04.2027",
+        "05.03.2027"
       ],
       "type": "schriftlich",
-      "schriftlich": "06.07.2026",
+      "schriftlich": "05.04.2027",
       "muendlich": null,
-      "anmeldeschluss": "06.06.2026",
+      "anmeldeschluss": "05.03.2027",
       "status": "unknown",
       "source": "table",
-      "evidence": "6. Juli 2026 6. Juni 2026 29./30. KW Münster",
+      "evidence": "5. April 2027 5. März 2027 16./17. KW Münster",
       "confidence": 1.0
     },
     {
       "dates": [
-        "09.11.2026",
-        "09.10.2026"
+        "28.06.2027",
+        "28.05.2027"
       ],
       "type": "schriftlich",
-      "schriftlich": "09.11.2026",
+      "schriftlich": "28.06.2027",
       "muendlich": null,
-      "anmeldeschluss": "09.10.2026",
+      "anmeldeschluss": "28.05.2027",
       "status": "unknown",
       "source": "table",
-      "evidence": "9. November 2026 9. Oktober 2026 47./48. KW Münster",
+      "evidence": "28. Juni 2027 28. Mai 2027 27./28. KW Münster",
+      "confidence": 1.0
+    },
+    {
+      "dates": [
+        "08.11.2027",
+        "08.10.2027"
+      ],
+      "type": "schriftlich",
+      "schriftlich": "08.11.2027",
+      "muendlich": null,
+      "anmeldeschluss": "08.10.2027",
+      "status": "unknown",
+      "source": "table",
+      "evidence": "08. November 2027 8. Oktober 2027 46./47. KW Münster",
       "confidence": 1.0
     }
   ],
   "fees": [
-    "265 €",
-    "117 €",
-    "160 €",
-    "125 €",
-    "100 €",
-    "166 €",
-    "293 €",
-    "62 €",
     "116 €",
+    "125 €",
+    "166 €",
+    "62 €",
+    "265 €",
+    "293 €",
+    "160 €",
+    "117 €",
+    "100 €",
     "149 €"
   ],
   "keyword_score": "9/12",
@@ -81,8 +96,8 @@
   "from_cache": false,
   "validation_errors": [],
   "validation_warnings": [
-    "Datum in der Vergangenheit: 12.01.2026",
-    "Event komplett vergangen, entfernt: 12.01.2026"
+    "NEUE Termine: 05.03.2027, 05.04.2027, 08.10.2027, 08.11.2027, 11.01.2027, 11.12.2026, 28.05.2027, 28.06.2027",
+    "ENTFERNTE Termine: 06.06.2026, 06.07.2026, 09.10.2026, 09.11.2026, 13.03.2026, 13.04.2026"
   ],
-  "timestamp": "2026-03-15T08:37:02.695419"
+  "timestamp": "2026-12-14T10:11:46.221125"
 }

@@ -8,101 +8,103 @@
   "status": "ok",
   "stage": "parser_a",
   "dates_2026": [
-    "01.05.2026",
-    "01.07.2026",
-    "01.09.2026",
-    "04.02.2026",
-    "04.03.2026",
-    "04.11.2026",
-    "06.11.2026",
-    "07.04.2026",
-    "07.05.2026",
-    "08.10.2026",
-    "09.07.2026",
-    "09.09.2026",
-    "11.03.2026",
-    "11.06.2026",
-    "12.05.2026",
-    "13.08.2026",
-    "15.07.2026",
-    "15.09.2026",
-    "22.01.2026",
-    "23.01.2026",
-    "28.01.2026"
+    "03.02.2027",
+    "03.03.2027",
+    "09.08.2027",
+    "09.09.2027",
+    "13.04.2027",
+    "13.05.2027",
+    "14.01.2027",
+    "15.12.2026",
+    "17.05.2027",
+    "17.06.2027",
+    "18.10.2027",
+    "18.11.2027",
+    "23.01.2026"
   ],
   "exam_events": [
     {
       "dates": [
-        "04.03.2026",
-        "11.03.2026"
+        "14.01.2027",
+        "15.12.2026"
       ],
-      "type": "combined",
-      "schriftlich": "04.03.2026",
-      "muendlich": "11.03.2026",
-      "anmeldeschluss": "04.02.2026",
-      "status": "ausgebucht",
-      "source": "table",
-      "evidence": "04.03.2026 10./11.03.2026 ausgebucht 04.02.2026",
-      "confidence": 1.0
-    },
-    {
-      "dates": [
-        "07.05.2026",
-        "12.05.2026",
-        "07.04.2026"
-      ],
-      "type": "combined",
-      "schriftlich": "07.05.2026",
-      "muendlich": "12.05.2026",
-      "anmeldeschluss": "07.04.2026",
-      "status": "ausgebucht",
-      "source": "table",
-      "evidence": "07.05.2026 12.05.2026 ausgebucht 07.04.2026",
-      "confidence": 1.0
-    },
-    {
-      "dates": [
-        "09.07.2026",
-        "15.07.2026",
-        "11.06.2026"
-      ],
-      "type": "combined",
-      "schriftlich": "09.07.2026",
-      "muendlich": "15.07.2026",
-      "anmeldeschluss": "11.06.2026",
+      "type": "schriftlich",
+      "schriftlich": "14.01.2027",
+      "muendlich": null,
+      "anmeldeschluss": "15.12.2026",
       "status": "unknown",
       "source": "table",
-      "evidence": "09.07.2026 15.07.2026 01.05.2026 11.06.2026",
+      "evidence": "14.01.2027 folgt 15.12.2026",
       "confidence": 1.0
     },
     {
       "dates": [
-        "09.09.2026",
-        "15.09.2026",
-        "13.08.2026"
+        "03.03.2027",
+        "03.02.2027"
       ],
-      "type": "combined",
-      "schriftlich": "09.09.2026",
-      "muendlich": "15.09.2026",
-      "anmeldeschluss": "13.08.2026",
+      "type": "schriftlich",
+      "schriftlich": "03.03.2027",
+      "muendlich": null,
+      "anmeldeschluss": "03.02.2027",
       "status": "unknown",
       "source": "table",
-      "evidence": "09.09.2026 15.09.2026 01.07.2026 13.08.2026",
+      "evidence": "03.03.2027 folgt 03.02.2027",
       "confidence": 1.0
     },
     {
       "dates": [
-        "04.11.2026",
-        "06.11.2026",
-        "08.10.2026"
+        "13.05.2027",
+        "13.04.2027"
       ],
-      "type": "combined",
-      "schriftlich": "04.11.2026",
-      "muendlich": "06.11.2026",
-      "anmeldeschluss": "08.10.2026",
+      "type": "schriftlich",
+      "schriftlich": "13.05.2027",
+      "muendlich": null,
+      "anmeldeschluss": "13.04.2027",
       "status": "unknown",
       "source": "table",
-      "evidence": "04.11.2026 05./06.11.2026 01.09.2026 08.10.2026",
+      "evidence": "13.05.2027 folgt 13.04.2027",
+      "confidence": 1.0
+    },
+    {
+      "dates": [
+        "17.06.2027",
+        "17.05.2027"
+      ],
+      "type": "schriftlich",
+      "schriftlich": "17.06.2027",
+      "muendlich": null,
+      "anmeldeschluss": "17.05.2027",
+      "status": "unknown",
+      "source": "table",
+      "evidence": "17.06.2027 folgt 17.05.2027",
+      "confidence": 1.0
+    },
+    {
+      "dates": [
+        "09.09.2027",
+        "09.08.2027"
+      ],
+      "type": "schriftlich",
+      "schriftlich": "09.09.2027",
+      "muendlich": null,
+      "anmeldeschluss": "09.08.2027",
+      "status": "unknown",
+      "source": "table",
+      "evidence": "09.09.2027 folgt 09.08.2027",
+      "confidence": 1.0
+    },
+    {
+      "dates": [
+        "18.11.2027",
+        "18.10.2027"
+      ],
+      "type": "schriftlich",
+      "schriftlich": "18.11.2027",
+      "muendlich": null,
+      "anmeldeschluss": "18.10.2027",
+      "status": "unknown",
+      "source": "table",
+      "evidence": "18.11.2027 folgt 18.10.2027",
       "confidence": 1.0
     }
   ],
@@ -116,19 +118,10 @@
   "from_cache": false,
   "validation_errors": [],
   "validation_warnings": [
-    "Datum in der Vergangenheit: 22.01.2026",
-    "Datum in der Vergangenheit: 28.01.2026",
-    "Datum in der Vergangenheit: 22.01.2026",
-    "Datum in der Vergangenheit: 28.01.2026",
-    "Datum in der Vergangenheit: 04.02.2026",
-    "Datum in der Vergangenheit: 22.01.2026",
     "Datum in der Vergangenheit: 23.01.2026",
-    "Datum in der Vergangenheit: 28.01.2026",
-    "Datum in der Vergangenheit: 23.01.2026",
-    "Datum in der Vergangenheit: 04.02.2026",
-    "Event komplett vergangen, entfernt: 22.01.2026, 28.01.2026",
     "Event komplett vergangen, entfernt: 23.01.2026",
-    "ENTFERNTE Termine: 04.02.2026"
+    "NEUE Termine: 03.02.2027, 03.03.2027, 09.08.2027, 09.09.2027, 13.04.2027, 13.05.2027, 14.01.2027, 15.12.2026, 17.05.2027, 17.06.2027, 18.10.2027, 18.11.2027",
+    "ENTFERNTE Termine: 04.03.2026, 04.11.2026, 06.11.2026, 07.04.2026, 07.05.2026, 08.10.2026, 09.07.2026, 09.09.2026, 11.03.2026, 11.06.2026, 12.05.2026, 13.08.2026, 15.07.2026, 15.09.2026"
   ],
-  "timestamp": "2026-03-15T08:37:21.124939"
+  "timestamp": "2026-12-14T10:12:27.150034"
 }

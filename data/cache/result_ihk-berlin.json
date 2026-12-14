@@ -8,76 +8,32 @@
   "status": "ok",
   "stage": "parser_a",
   "dates_2026": [
-    "01.07.2026",
-    "03.03.2026",
     "03.12.2026",
-    "07.01.2026",
-    "07.05.2026",
-    "11.06.2026",
-    "12.02.2026",
+    "06.05.2027",
+    "09.12.2027",
+    "10.03.2027",
+    "10.06.2027",
+    "10.09.2027",
+    "10.11.2027",
+    "11.02.2027",
+    "14.01.2027",
+    "15.07.2027",
     "16.09.2026",
-    "18.03.2026",
+    "18.03.2027",
     "18.11.2026",
-    "22.07.2026",
+    "23.06.2027",
+    "23.09.2027",
+    "24.02.2027",
     "24.09.2026",
-    "26.03.2026",
-    "26.08.2026",
-    "28.01.2026",
-    "28.05.2026",
+    "27.08.2027",
     "28.10.2026",
-    "30.07.2026"
+    "31.08.2026"
   ],
   "exam_events": [
     {
       "dates": [
-        "18.03.2026",
-        "26.03.2026",
-        "03.03.2026"
-      ],
-      "type": "exam_date",
-      "schriftlich": null,
-      "muendlich": null,
-      "anmeldeschluss": "03.03.2026",
-      "status": "unknown",
-      "source": "table",
-      "evidence": "Schriftlich 18.03.2026 Mündlich 25.03./26.03.2026 03.03.2026",
-      "confidence": 1.0
-    },
-    {
-      "dates": [
-        "28.05.2026",
-        "11.06.2026",
-        "01.07.2026"
-      ],
-      "type": "combined",
-      "schriftlich": "28.05.2026",
-      "muendlich": "11.06.2026",
-      "anmeldeschluss": null,
-      "status": "unknown",
-      "source": "section",
-      "evidence": ".02./12.02.2026 07.01.2026 Schriftlich 18.03.2026 Mündlich 25.03./26.03.2026 03.03.2026 Schriftlich 28.05.2026 Mündlich 10.06./11.06.2026 07.05.2026 Schriftlich 22.07.2026 Mündlich 29.07./30.07.2026 01.07.2026 Schriftlich 16.09.2026 Mündlich 23.09./24.09.2026 26.08.2026 Schriftlich 18.11.2026 Mündl",
-      "confidence": 1.0
-    },
-    {
-      "dates": [
-        "16.09.2026",
-        "24.09.2026",
-        "26.08.2026"
-      ],
-      "type": "exam_date",
-      "schriftlich": null,
-      "muendlich": null,
-      "anmeldeschluss": "26.08.2026",
-      "status": "unknown",
-      "source": "table",
-      "evidence": "Schriftlich 16.09.2026 Mündlich 23.09./24.09.2026 26.08.2026",
-      "confidence": 1.0
-    },
-    {
-      "dates": [
         "18.11.2026",
-        "03.12.2026",
-        "28.10.2026"
+        "03.12.2026"
       ],
       "type": "exam_date",
       "schriftlich": null,
@@ -87,14 +43,87 @@
       "source": "table",
       "evidence": "Schriftlich 18.11.2026 Mündlich 02.12./03.12.2026 28.10.2026",
       "confidence": 1.0
+    },
+    {
+      "dates": [
+        "11.02.2027",
+        "14.01.2027"
+      ],
+      "type": "exam_date",
+      "schriftlich": null,
+      "muendlich": null,
+      "anmeldeschluss": "14.01.2027",
+      "status": "unknown",
+      "source": "table",
+      "evidence": "Schriftlich 28 .01.2027 Mündlich 10 .02./11.02.2027 14.01.2027",
+      "confidence": 1.0
+    },
+    {
+      "dates": [
+        "10.03.2027",
+        "18.03.2027",
+        "24.02.2027"
+      ],
+      "type": "exam_date",
+      "schriftlich": null,
+      "muendlich": null,
+      "anmeldeschluss": "24.02.2027",
+      "status": "unknown",
+      "source": "table",
+      "evidence": "Schriftlich 10.03.2027 Mündlich 17 .03./18.03.2027 24.02.2027",
+      "confidence": 1.0
+    },
+    {
+      "dates": [
+        "10.06.2027",
+        "23.06.2027",
+        "15.07.2027"
+      ],
+      "type": "combined",
+      "schriftlich": "10.06.2027",
+      "muendlich": "23.06.2027",
+      "anmeldeschluss": null,
+      "status": "unknown",
+      "source": "section",
+      "evidence": "riftlich 10.03.2027 Mündlich 17 .03./18.03.2027 24.02.2027 Schriftlich 27. 05.2027 Mündlich 09 .06./10.06.2027 06.05.2027 Schriftlich 07 .07.2027 Mündlich 14 .07./15.07.2027 23.06.2027 Schriftlich 10.09.2027 Mündlich 22.09./23.09.2027 27.08.2027 Schriftlich 24 .11.2027 Münd",
+      "confidence": 1.0
+    },
+    {
+      "dates": [
+        "10.09.2027",
+        "23.09.2027",
+        "27.08.2027"
+      ],
+      "type": "exam_date",
+      "schriftlich": null,
+      "muendlich": null,
+      "anmeldeschluss": "27.08.2027",
+      "status": "unknown",
+      "source": "table",
+      "evidence": "Schriftlich 10.09.2027 Mündlich 22.09./23.09.2027 27.08.2027",
+      "confidence": 1.0
+    },
+    {
+      "dates": [
+        "09.12.2027",
+        "10.11.2027"
+      ],
+      "type": "exam_date",
+      "schriftlich": null,
+      "muendlich": null,
+      "anmeldeschluss": "10.11.2027",
+      "status": "unknown",
+      "source": "table",
+      "evidence": "Schriftlich 24 .11.2027 Mündlich 08 .12./09.12.2027 10.11.2027",
+      "confidence": 1.0
     }
   ],
   "fees": [
-    "50,00 €",
+    "280,00 €",
     "250,00 €",
     "330,00 €",
-    "280,00 €",
     "360,00 €",
+    "50,00 €",
     "65,00 €"
   ],
   "keyword_score": "10/12",
@@ -107,11 +136,13 @@
   "from_cache": false,
   "validation_errors": [],
   "validation_warnings": [
-    "Datum in der Vergangenheit: 28.01.2026",
-    "Datum in der Vergangenheit: 12.02.2026",
-    "Datum in der Vergangenheit: 07.01.2026",
-    "Event komplett vergangen, entfernt: 28.01.2026, 12.02.2026, 07.01.2026",
-    "ENTFERNTE Termine: 12.02.2026"
+    "Datum in der Vergangenheit: 16.09.2026",
+    "Datum in der Vergangenheit: 24.09.2026",
+    "Datum in der Vergangenheit: 31.08.2026",
+    "Datum in der Vergangenheit: 28.10.2026",
+    "Event komplett vergangen, entfernt: 16.09.2026, 24.09.2026, 31.08.2026",
+    "NEUE Termine: 09.12.2027, 10.03.2027, 10.06.2027, 10.09.2027, 10.11.2027, 11.02.2027, 14.01.2027, 15.07.2027, 18.03.2027, 23.06.2027, 23.09.2027, 24.02.2027, 27.08.2027",
+    "ENTFERNTE Termine: 01.07.2026, 03.03.2026, 11.06.2026, 16.09.2026, 18.03.2026, 24.09.2026, 26.03.2026, 26.08.2026, 28.05.2026, 28.10.2026"
   ],
-  "timestamp": "2026-03-15T08:33:47.876598"
+  "timestamp": "2026-12-14T10:06:39.774564"
 }

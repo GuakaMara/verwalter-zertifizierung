@@ -6,39 +6,55 @@
   "lon": 9.2043,
   "availability": "online",
   "status": "ok",
-  "stage": "parser_a",
+  "stage": "parser_b",
   "dates_2026": [
-    "16.03.2026",
-    "26.03.2026"
+    "19.11.2026",
+    "20.11.2026",
+    "26.08.2026",
+    "27.07.2026",
+    "29.07.2026"
   ],
   "exam_events": [
     {
       "dates": [
-        "16.03.2026",
-        "26.03.2026"
+        "19.11.2026"
       ],
-      "type": "combined",
-      "schriftlich": "16.03.2026",
-      "muendlich": "26.03.2026",
+      "type": "schriftlich",
+      "schriftlich": "19.11.2026",
+      "muendlich": null,
       "anmeldeschluss": null,
       "status": "unknown",
-      "source": "section",
-      "evidence": "Prüfungstermine und Anmeldung Prüfungstermine 2026 Schriftliche Prüfung: 16. März 2026 Mündliche Prüfung: 24., 25. oder 26. März 2026 Zur Anmeldung Die IHK Reutlingen behält sich vor, Termine mangels ausreichender Teilnehmerzahl abzusagen. In diesem Fall werden bereits bezahlte Gebühren erstattet. A",
+      "source": "pdf_text",
+      "evidence": "Seite 7\n4.4.16.5 Gebühr für die spezifische Sachkundeprüfung nach § 13c Abs. 1 150,00 – 400,00\nGewO in Verbindung mit § 5 FinVermV\n4.5 Immobiliardarlehensvermittler / Honorar-\nImmobiliardarlehensberater nach § 34i GewO\n4.5.1 Erlaubniserteilung 250,00 – 500,00\n4.5.2 Registrierung im Vermittlerregiste",
+      "confidence": 1.0
+    },
+    {
+      "dates": [
+        "20.11.2026"
+      ],
+      "type": "combined",
+      "schriftlich": null,
+      "muendlich": null,
+      "anmeldeschluss": null,
+      "status": "unknown",
+      "source": "pdf_text",
+      "evidence": "Seite 8\n4.6.5 Überprüfung der Erlaubnisvoraussetzungen infolge 50,00 – 100,00\npersonenbezogener Veränderungen nach Erlaubniserteilung\n(Wechsel der gesetzlichen Vertreter)\n4.6.6 Anfordern eines neuen Nachweises über das Bestehen einer 45,00\nVermögensschadenhaftpflichtversicherung (VSH-Wechsel)\n4.6.7 ",
       "confidence": 1.0
     }
   ],
   "fees": [
-    "310 €",
-    "150 €"
+    "90 €"
   ],
-  "keyword_score": "11/12",
+  "keyword_score": "5/12",
   "strategies_used": [
-    "section",
-    "text_block"
+    "pdf_text"
   ],
-  "url_used": "https://www.reutlingen.ihk.de/gruendung/gruenden-nach-branchen/erlaubnis-gemaess-34-c-gewo/zertifizierter-weg-verwalter/",
+  "url_used": "https://www.reutlingen.ihk.de/fileadmin/user_upload/www.reutlingen.ihk.de/Zentrale_Dienste/Rechtliche_Grundlagen/gebuehrentarif.pdf",
   "from_cache": false,
   "validation_errors": [],
-  "validation_warnings": [],
-  "timestamp": "2026-03-15T08:31:35.122423"
+  "validation_warnings": [
+    "NEUE Termine: 19.11.2026, 20.11.2026",
+    "ENTFERNTE Termine: 16.03.2026, 26.03.2026"
+  ],
+  "timestamp": "2026-12-14T10:02:36.076664"
 }

@@ -8,24 +8,20 @@
   "status": "ok",
   "stage": "parser_c",
   "dates_2026": [
-    "07.10.2026",
-    "11.11.2026",
-    "02.12.2026",
-    "06.05.2026",
-    "09.06.2026",
-    "15.04.2026",
-    "28.10.2026",
-    "30.06.2026",
-    "28.07.2026",
-    "18.08.2026"
+    "16.02.2027",
+    "15.06.2027",
+    "20.04.2027",
+    "13.12.2027",
+    "17.08.2027",
+    "19.10.2027"
   ],
   "exam_events": [
     {
       "dates": [
-        "15.04.2026"
+        "16.02.2027"
       ],
       "type": "exam_date",
-      "schriftlich": "15.04.2026",
+      "schriftlich": "16.02.2027",
       "muendlich": null,
       "anmeldeschluss": null,
       "status": "unknown",
@@ -35,10 +31,10 @@
     },
     {
       "dates": [
-        "06.05.2026"
+        "20.04.2027"
       ],
       "type": "exam_date",
-      "schriftlich": "06.05.2026",
+      "schriftlich": "20.04.2027",
       "muendlich": null,
       "anmeldeschluss": null,
       "status": "unknown",
@@ -48,10 +44,10 @@
     },
     {
       "dates": [
-        "09.06.2026"
+        "15.06.2027"
       ],
       "type": "exam_date",
-      "schriftlich": "09.06.2026",
+      "schriftlich": "15.06.2027",
       "muendlich": null,
       "anmeldeschluss": null,
       "status": "unknown",
@@ -61,10 +57,10 @@
     },
     {
       "dates": [
-        "30.06.2026"
+        "17.08.2027"
       ],
       "type": "exam_date",
-      "schriftlich": "30.06.2026",
+      "schriftlich": "17.08.2027",
       "muendlich": null,
       "anmeldeschluss": null,
       "status": "unknown",
@@ -74,10 +70,10 @@
     },
     {
       "dates": [
-        "28.07.2026"
+        "19.10.2027"
       ],
       "type": "exam_date",
-      "schriftlich": "28.07.2026",
+      "schriftlich": "19.10.2027",
       "muendlich": null,
       "anmeldeschluss": null,
       "status": "unknown",
@@ -87,62 +83,10 @@
     },
     {
       "dates": [
-        "18.08.2026"
+        "13.12.2027"
       ],
       "type": "exam_date",
-      "schriftlich": "18.08.2026",
-      "muendlich": null,
-      "anmeldeschluss": null,
-      "status": "unknown",
-      "source": "browser_lux_portal",
-      "evidence": "",
-      "confidence": 1.0
-    },
-    {
-      "dates": [
-        "07.10.2026"
-      ],
-      "type": "exam_date",
-      "schriftlich": "07.10.2026",
-      "muendlich": null,
-      "anmeldeschluss": null,
-      "status": "unknown",
-      "source": "browser_lux_portal",
-      "evidence": "",
-      "confidence": 1.0
-    },
-    {
-      "dates": [
-        "28.10.2026"
-      ],
-      "type": "exam_date",
-      "schriftlich": "28.10.2026",
-      "muendlich": null,
-      "anmeldeschluss": null,
-      "status": "unknown",
-      "source": "browser_lux_portal",
-      "evidence": "",
-      "confidence": 1.0
-    },
-    {
-      "dates": [
-        "11.11.2026"
-      ],
-      "type": "exam_date",
-      "schriftlich": "11.11.2026",
-      "muendlich": null,
-      "anmeldeschluss": null,
-      "status": "unknown",
-      "source": "browser_lux_portal",
-      "evidence": "",
-      "confidence": 1.0
-    },
-    {
-      "dates": [
-        "02.12.2026"
-      ],
-      "type": "exam_date",
-      "schriftlich": "02.12.2026",
+      "schriftlich": "13.12.2027",
       "muendlich": null,
       "anmeldeschluss": null,
       "status": "unknown",
@@ -152,9 +96,9 @@
     }
   ],
   "fees": [
-    "237,00 €"
+    "237.00 €"
   ],
-  "keyword_score": "9/12",
+  "keyword_score": "5/12",
   "strategies_used": [
     "browser+lux_dates"
   ],
@@ -162,7 +106,8 @@
   "from_cache": false,
   "validation_errors": [],
   "validation_warnings": [
-    "ENTFERNTE Termine: 10.03.2026, 31.03.2026"
+    "NEUE Termine: 13.12.2027, 15.06.2027, 16.02.2027, 17.08.2027, 19.10.2027, 20.04.2027",
+    "ENTFERNTE Termine: 02.12.2026, 06.05.2026, 07.10.2026, 09.06.2026, 11.11.2026, 15.04.2026, 18.08.2026, 28.07.2026, 28.10.2026, 30.06.2026"
   ],
-  "timestamp": "2026-03-15T08:38:44.748296"
+  "timestamp": "2026-12-14T10:15:11.156624"
 }

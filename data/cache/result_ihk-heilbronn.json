@@ -8,91 +8,17 @@
   "status": "ok",
   "stage": "parser_a",
   "dates_2026": [
-    "05.03.2026",
-    "06.03.2026",
+    "01.10.2026",
+    "04.02.2027",
+    "05.02.2027",
     "22.10.2026",
-    "23.04.2026",
-    "23.07.2026",
     "23.10.2026",
-    "24.02.2026",
-    "24.04.2026",
-    "24.07.2026",
-    "25.06.2026",
-    "26.06.2026",
     "26.11.2026",
-    "27.11.2026"
+    "27.11.2026",
+    "29.04.2027",
+    "30.04.2027"
   ],
   "exam_events": [
-    {
-      "dates": [
-        "05.03.2026",
-        "06.03.2026"
-      ],
-      "type": "combined",
-      "schriftlich": "05.03.2026",
-      "muendlich": "06.03.2026",
-      "anmeldeschluss": null,
-      "status": "unknown",
-      "source": "table",
-      "evidence": "05.03.2026 06.03.2026",
-      "confidence": 1.0
-    },
-    {
-      "dates": [
-        "23.04.2026",
-        "24.04.2026"
-      ],
-      "type": "combined",
-      "schriftlich": "23.04.2026",
-      "muendlich": "24.04.2026",
-      "anmeldeschluss": null,
-      "status": "unknown",
-      "source": "table",
-      "evidence": "23.04.2026 24.04.2026",
-      "confidence": 1.0
-    },
-    {
-      "dates": [
-        "25.06.2026",
-        "26.06.2026"
-      ],
-      "type": "combined",
-      "schriftlich": "25.06.2026",
-      "muendlich": "26.06.2026",
-      "anmeldeschluss": null,
-      "status": "unknown",
-      "source": "table",
-      "evidence": "25.06.2026 26.06.2026",
-      "confidence": 1.0
-    },
-    {
-      "dates": [
-        "23.07.2026",
-        "24.07.2026"
-      ],
-      "type": "combined",
-      "schriftlich": "23.07.2026",
-      "muendlich": "24.07.2026",
-      "anmeldeschluss": null,
-      "status": "unknown",
-      "source": "table",
-      "evidence": "23.07.2026 24.07.2026",
-      "confidence": 1.0
-    },
-    {
-      "dates": [
-        "22.10.2026",
-        "23.10.2026"
-      ],
-      "type": "combined",
-      "schriftlich": "22.10.2026",
-      "muendlich": "23.10.2026",
-      "anmeldeschluss": null,
-      "status": "unknown",
-      "source": "table",
-      "evidence": "22.10.2026 23.10.2026",
-      "confidence": 1.0
-    },
     {
       "dates": [
         "26.11.2026",
@@ -106,12 +32,40 @@
       "source": "table",
       "evidence": "26.11.2026 27.11.2026",
       "confidence": 1.0
+    },
+    {
+      "dates": [
+        "04.02.2027",
+        "05.02.2027"
+      ],
+      "type": "combined",
+      "schriftlich": "04.02.2027",
+      "muendlich": "05.02.2027",
+      "anmeldeschluss": null,
+      "status": "unknown",
+      "source": "table",
+      "evidence": "04.02.2027 05.02.2027",
+      "confidence": 1.0
+    },
+    {
+      "dates": [
+        "29.04.2027",
+        "30.04.2027"
+      ],
+      "type": "combined",
+      "schriftlich": "29.04.2027",
+      "muendlich": "30.04.2027",
+      "anmeldeschluss": null,
+      "status": "unknown",
+      "source": "table",
+      "evidence": "29.04.2027 30.04.2027",
+      "confidence": 1.0
     }
   ],
   "fees": [
-    "54,00 €",
-    "245,00 €",
-    "147,00 €"
+    "200,00 €",
+    "120,00 €",
+    "69,00 €"
   ],
   "keyword_score": "9/12",
   "strategies_used": [
@@ -121,6 +75,12 @@
   "url_used": "https://www.ihk.de/heilbronn-franken/produktmarken/branchen/gewerbeportal/immobilien/wohnimmobilienverwalter/einfuehrung-zertifizierter-verwalter-6049444",
   "from_cache": false,
   "validation_errors": [],
-  "validation_warnings": [],
-  "timestamp": "2026-03-15T08:32:35.079242"
+  "validation_warnings": [
+    "Datum in der Vergangenheit: 22.10.2026",
+    "Datum in der Vergangenheit: 23.10.2026",
+    "Event komplett vergangen, entfernt: 22.10.2026, 23.10.2026",
+    "NEUE Termine: 04.02.2027, 05.02.2027, 29.04.2027, 30.04.2027",
+    "ENTFERNTE Termine: 05.03.2026, 06.03.2026, 22.10.2026, 23.04.2026, 23.07.2026, 23.10.2026, 24.04.2026, 24.07.2026, 25.06.2026, 26.06.2026"
+  ],
+  "timestamp": "2026-12-14T10:04:16.567517"
 }

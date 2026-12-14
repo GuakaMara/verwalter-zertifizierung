@@ -8,45 +8,79 @@
   "status": "ok",
   "stage": "parser_a",
   "dates_2026": [
-    "09.06.2026",
-    "12.03.2026",
-    "16.06.2026",
-    "19.03.2026",
-    "21.01.2026"
+    "02.03.2027",
+    "03.12.2026",
+    "04.05.2027",
+    "06.04.2027",
+    "09.03.2027",
+    "11.05.2027",
+    "14.04.2027",
+    "16.02.2027",
+    "17.03.2027",
+    "19.03.2027"
   ],
   "exam_events": [
     {
       "dates": [
-        "12.03.2026",
-        "19.03.2026"
+        "16.02.2027",
+        "19.03.2027"
       ],
-      "type": "combined",
-      "schriftlich": "12.03.2026",
-      "muendlich": "19.03.2026",
+      "type": "exam_date",
+      "schriftlich": null,
+      "muendlich": null,
       "anmeldeschluss": null,
-      "status": "unknown",
+      "status": "anmeldung_moeglich",
       "source": "table",
-      "evidence": "Do, 12.03.2026 Hanauer Str. 5, Friedberg Do, 19.03.2026 Hanauer Str. 5, Friedberg",
+      "evidence": "16.02.2027 - 19.03.2027 Anmeldung möglich https://veranstaltungen.giessen-friedberg.ihk24.de/b?p=onlineprfungsvorbereitungzertifizierterverwalternach26wega",
       "confidence": 1.0
     },
     {
       "dates": [
-        "09.06.2026",
-        "16.06.2026"
+        "02.03.2027",
+        "09.03.2027"
       ],
       "type": "combined",
-      "schriftlich": "09.06.2026",
-      "muendlich": "16.06.2026",
+      "schriftlich": "02.03.2027",
+      "muendlich": "09.03.2027",
       "anmeldeschluss": null,
       "status": "unknown",
       "source": "table",
-      "evidence": "Di, 09.06.2026 Hanauer Str. 5, Friedberg Di, 16.06.2026 Hanauer Str. 5, Friedberg",
+      "evidence": "Di, 02.03.2027 Flutgraben 4, Gießen Di, 09.03.2027 Flutgraben 4, Gießen wenige Plätze verfügbar",
+      "confidence": 1.0
+    },
+    {
+      "dates": [
+        "17.03.2027",
+        "14.04.2027"
+      ],
+      "type": "combined",
+      "schriftlich": "17.03.2027",
+      "muendlich": "14.04.2027",
+      "anmeldeschluss": null,
+      "status": "anmeldung_moeglich",
+      "source": "table",
+      "evidence": "17.03.2027 - 14.04.2027 Anmeldung möglich https://veranstaltungen.giessen-friedberg.ihk24.de/b?p=onlineprfungsvorbereitungzertifizierterverwalternach26weganmq",
+      "confidence": 1.0
+    },
+    {
+      "dates": [
+        "06.04.2027",
+        "04.05.2027"
+      ],
+      "type": "combined",
+      "schriftlich": "06.04.2027",
+      "muendlich": "04.05.2027",
+      "anmeldeschluss": null,
+      "status": "anmeldung_moeglich",
+      "source": "table",
+      "evidence": "06.04.2027 - 04.05.2027 Anmeldung möglich https://veranstaltungen.giessen-friedberg.ihk24.de/b?p=onlineprfungsvorbereitungzertifizierterverwalternach26wega4nx",
       "confidence": 1.0
     }
   ],
   "fees": [
     "200,00 €",
-    "285,00 €"
+    "285,00 €",
+    "850 €"
   ],
   "keyword_score": "9/12",
   "strategies_used": [
@@ -56,6 +90,9 @@
   "url_used": "https://www.ihk.de/giessen-friedberg/geschaeftsbereiche/recht-und-steuern/recht/versicherungsvermittlerrichtlinie/ihk-zertifizierung-fuer-wohnimmobilienverwalter-5266286",
   "from_cache": false,
   "validation_errors": [],
-  "validation_warnings": [],
-  "timestamp": "2026-03-15T08:35:36.801587"
+  "validation_warnings": [
+    "NEUE Termine: 02.03.2027, 04.05.2027, 06.04.2027, 09.03.2027, 14.04.2027, 16.02.2027, 17.03.2027, 19.03.2027",
+    "ENTFERNTE Termine: 09.06.2026, 12.03.2026, 16.06.2026, 19.03.2026"
+  ],
+  "timestamp": "2026-12-14T10:09:10.247323"
 }

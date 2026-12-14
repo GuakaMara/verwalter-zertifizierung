@@ -8,78 +8,81 @@
   "status": "ok",
   "stage": "parser_a",
   "dates_2026": [
-    "01.10.2026",
-    "01.12.2026",
-    "03.09.2026",
-    "07.05.2026",
-    "12.03.2026",
-    "13.05.2026",
-    "16.04.2026",
-    "19.02.2026",
-    "19.03.2026",
-    "19.11.2026",
-    "24.09.2026",
-    "29.10.2026"
+    "02.02.2027",
+    "03.01.2027",
+    "04.01.2027",
+    "04.03.2027",
+    "05.05.2027",
+    "06.04.2027",
+    "10.11.2027",
+    "19.11.2027",
+    "20.10.2027",
+    "21.09.2027",
+    "23.02.2027",
+    "24.12.2026",
+    "27.04.2027",
+    "30.09.2027",
+    "31.08.2027"
   ],
   "exam_events": [
     {
       "dates": [
-        "12.03.2026",
-        "19.02.2026",
-        "19.03.2026"
+        "23.02.2027",
+        "02.02.2027",
+        "04.03.2027"
       ],
       "type": "combined",
-      "schriftlich": "12.03.2026",
-      "muendlich": "19.03.2026",
+      "schriftlich": "23.02.2027",
+      "muendlich": "04.03.2027",
       "anmeldeschluss": null,
       "status": "unknown",
       "source": "table",
-      "evidence": "12. März 2026 , (Anmeldeschluss: 19. Februar 2026) mündliche Prüfung: 17./19.03.2026",
+      "evidence": "23. Februar 2027 , (Anmeldeschluss: 2. Februar 2027) mündliche Prüfung: 2.03./4.03.2027",
       "confidence": 1.0
     },
     {
       "dates": [
-        "07.05.2026",
-        "16.04.2026",
-        "13.05.2026"
+        "27.04.2027",
+        "06.04.2027",
+        "05.05.2027"
       ],
       "type": "combined",
-      "schriftlich": "07.05.2026",
-      "muendlich": "13.05.2026",
+      "schriftlich": "27.04.2027",
+      "muendlich": "05.05.2027",
       "anmeldeschluss": null,
       "status": "unknown",
       "source": "table",
-      "evidence": "07. Mai 2026 , (Anmeldeschluss: 16. April 2026) mündliche Prüfung: 12./13.05.2026",
+      "evidence": "27. April 2027 , (Anmeldeschluss: 6. April 2027) mündliche Prüfung: 4.05./5.05.2027",
       "confidence": 1.0
     },
     {
       "dates": [
-        "24.09.2026",
-        "03.09.2026",
-        "01.10.2026"
+        "21.09.2027",
+        "31.08.2027",
+        "30.09.2027"
       ],
       "type": "combined",
-      "schriftlich": "24.09.2026",
-      "muendlich": "01.10.2026",
+      "schriftlich": "21.09.2027",
+      "muendlich": "30.09.2027",
       "anmeldeschluss": null,
       "status": "unknown",
       "source": "table",
-      "evidence": "24. September 2026 , (Anmeldeschluss: 03. September 2026) mündliche Prüfung: 29.09./01.10.2026",
+      "evidence": "21. September 2027 , (Anmeldeschluss: 31. August 2027) mündliche Prüfung: 28.09./30.09.2027",
       "confidence": 1.0
     },
     {
       "dates": [
-        "19.11.2026",
-        "29.10.2026",
-        "01.12.2026"
+        "10.11.2027",
+        "20.10.2027",
+        "19.11.2027"
       ],
       "type": "combined",
-      "schriftlich": "19.11.2026",
-      "muendlich": "01.12.2026",
+      "schriftlich": "10.11.2027",
+      "muendlich": "19.11.2027",
       "anmeldeschluss": null,
       "status": "unknown",
       "source": "table",
-      "evidence": "19. November 2026 , (Anmeldeschluss: 29. Oktober 2026) mündliche Prüfung: 27.11./01.12.2026",
+      "evidence": "10. November 2027 , (Anmeldeschluss: 20. Oktober 2027) mündliche Prüfung: 16.11./19.11.2027",
       "confidence": 1.0
     }
   ],
@@ -96,6 +99,9 @@
   "url_used": "https://www.ihk.de/konstanz/berufliche-bildung/unterrichtungen-sachkunde/zertifizierter-hausverwalter/pruefungstermine-5689984",
   "from_cache": false,
   "validation_errors": [],
-  "validation_warnings": [],
-  "timestamp": "2026-03-15T08:32:26.536295"
+  "validation_warnings": [
+    "NEUE Termine: 02.02.2027, 04.03.2027, 05.05.2027, 06.04.2027, 10.11.2027, 19.11.2027, 20.10.2027, 21.09.2027, 23.02.2027, 27.04.2027, 30.09.2027, 31.08.2027",
+    "ENTFERNTE Termine: 01.10.2026, 01.12.2026, 03.09.2026, 07.05.2026, 12.03.2026, 13.05.2026, 16.04.2026, 19.02.2026, 19.03.2026, 19.11.2026, 24.09.2026, 29.10.2026"
+  ],
+  "timestamp": "2026-12-14T10:03:56.483954"
 }

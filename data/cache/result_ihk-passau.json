@@ -11,83 +11,145 @@
     "02.12.2026",
     "03.12.2026",
     "05.05.2026",
+    "05.10.2027",
+    "06.04.2027",
     "06.05.2026",
+    "06.07.2027",
+    "06.10.2027",
+    "07.04.2027",
+    "07.07.2027",
+    "07.12.2027",
+    "08.06.2027",
+    "08.12.2027",
+    "09.06.2027",
     "10.03.2026",
     "11.03.2026",
+    "11.11.2026",
+    "12.01.2027",
+    "13.01.2027",
     "13.10.2026",
     "14.10.2026",
-    "18.11.2026",
+    "17.02.2027",
     "20.01.2026",
     "20.02.2026",
     "21.01.2026",
     "21.04.2026",
-    "29.09.2026"
+    "22.09.2027",
+    "23.06.2027",
+    "24.11.2027",
+    "26.05.2027",
+    "29.09.2026",
+    "29.12.2026"
   ],
   "exam_events": [
     {
       "dates": [
-        "10.03.2026",
-        "11.03.2026",
-        "20.02.2026"
-      ],
-      "type": "combined",
-      "schriftlich": "10.03.2026",
-      "muendlich": "11.03.2026",
-      "anmeldeschluss": "20.02.2026",
-      "status": "unknown",
-      "source": "table",
-      "evidence": "10.03.2026 11.03.2026 20.02.2026 nicht verfügbar/Anmeldeschluss erreich",
-      "confidence": 1.0
-    },
-    {
-      "dates": [
-        "05.05.2026",
-        "06.05.2026",
-        "21.04.2026"
-      ],
-      "type": "combined",
-      "schriftlich": "05.05.2026",
-      "muendlich": "06.05.2026",
-      "anmeldeschluss": "21.04.2026",
-      "status": "unknown",
-      "source": "table",
-      "evidence": "05.05.2026 06.05.2026 21.04.2026 verfügbar",
-      "confidence": 1.0
-    },
-    {
-      "dates": [
-        "13.10.2026",
-        "14.10.2026",
-        "29.09.2026"
-      ],
-      "type": "combined",
-      "schriftlich": "13.10.2026",
-      "muendlich": "14.10.2026",
-      "anmeldeschluss": "29.09.2026",
-      "status": "unknown",
-      "source": "table",
-      "evidence": "13.10.2026 14.10.2026 29.09.2026 verfügbar",
-      "confidence": 1.0
-    },
-    {
-      "dates": [
         "02.12.2026",
-        "03.12.2026",
-        "18.11.2026"
+        "03.12.2026"
       ],
       "type": "combined",
       "schriftlich": "02.12.2026",
       "muendlich": "03.12.2026",
-      "anmeldeschluss": "18.11.2026",
+      "anmeldeschluss": "11.11.2026",
       "status": "unknown",
       "source": "table",
-      "evidence": "02.12.2026 03.12.2026 18.11.2026 verfügbar",
+      "evidence": "02.12.2026 03.12.2026 11.11.2026 nicht verfügbar",
+      "confidence": 1.0
+    },
+    {
+      "dates": [
+        "12.01.2027",
+        "13.01.2027",
+        "29.12.2026"
+      ],
+      "type": "combined",
+      "schriftlich": "12.01.2027",
+      "muendlich": "13.01.2027",
+      "anmeldeschluss": "29.12.2026",
+      "status": "unknown",
+      "source": "table",
+      "evidence": "12.01.2027 13.01.2027 29.12.2026 verfügbar",
+      "confidence": 1.0
+    },
+    {
+      "dates": [
+        "06.04.2027",
+        "07.04.2027",
+        "17.02.2027"
+      ],
+      "type": "combined",
+      "schriftlich": "06.04.2027",
+      "muendlich": "07.04.2027",
+      "anmeldeschluss": "17.02.2027",
+      "status": "unknown",
+      "source": "table",
+      "evidence": "06.04.2027 07.04.2027 17.02.2027 verfügbar",
+      "confidence": 1.0
+    },
+    {
+      "dates": [
+        "08.06.2027",
+        "09.06.2027",
+        "26.05.2027"
+      ],
+      "type": "combined",
+      "schriftlich": "08.06.2027",
+      "muendlich": "09.06.2027",
+      "anmeldeschluss": "26.05.2027",
+      "status": "unknown",
+      "source": "table",
+      "evidence": "08.06.2027 09.06.2027 26.05.2027 verfügbar",
+      "confidence": 1.0
+    },
+    {
+      "dates": [
+        "06.07.2027",
+        "07.07.2027",
+        "23.06.2027"
+      ],
+      "type": "combined",
+      "schriftlich": "06.07.2027",
+      "muendlich": "07.07.2027",
+      "anmeldeschluss": "23.06.2027",
+      "status": "unknown",
+      "source": "table",
+      "evidence": "06.07.2027 07.07.2027 23.06.2027 verfügbar",
+      "confidence": 1.0
+    },
+    {
+      "dates": [
+        "05.10.2027",
+        "06.10.2027",
+        "22.09.2027"
+      ],
+      "type": "combined",
+      "schriftlich": "05.10.2027",
+      "muendlich": "06.10.2027",
+      "anmeldeschluss": "22.09.2027",
+      "status": "unknown",
+      "source": "table",
+      "evidence": "05.10.2027 06.10.2027 22.09.2027 verfügbar",
+      "confidence": 1.0
+    },
+    {
+      "dates": [
+        "07.12.2027",
+        "08.12.2027",
+        "24.11.2027"
+      ],
+      "type": "combined",
+      "schriftlich": "07.12.2027",
+      "muendlich": "08.12.2027",
+      "anmeldeschluss": "24.11.2027",
+      "status": "unknown",
+      "source": "table",
+      "evidence": "07.12.2027 08.12.2027 24.11.2027 verfügbar",
       "confidence": 1.0
     }
   ],
   "fees": [
-    "2024 €",
-    "320,00 €"
+    "320,00 €",
+    "2024 €"
   ],
   "keyword_score": "10/12",
   "strategies_used": [
@@ -100,9 +162,23 @@
   "validation_warnings": [
     "Datum in der Vergangenheit: 20.01.2026",
     "Datum in der Vergangenheit: 21.01.2026",
+    "Datum in der Vergangenheit: 10.03.2026",
+    "Datum in der Vergangenheit: 11.03.2026",
+    "Datum in der Vergangenheit: 20.02.2026",
+    "Datum in der Vergangenheit: 05.05.2026",
+    "Datum in der Vergangenheit: 06.05.2026",
+    "Datum in der Vergangenheit: 21.04.2026",
+    "Datum in der Vergangenheit: 13.10.2026",
+    "Datum in der Vergangenheit: 14.10.2026",
+    "Datum in der Vergangenheit: 29.09.2026",
+    "Datum in der Vergangenheit: 11.11.2026",
     "Gebühr außerhalb Plausibilitätsbereich: 2024 €",
     "Event komplett vergangen, entfernt: 20.01.2026, 21.01.2026",
-    "NEUE Termine: 03.12.2026, 06.05.2026, 11.03.2026, 14.10.2026"
+    "Event komplett vergangen, entfernt: 10.03.2026, 11.03.2026, 20.02.2026",
+    "Event komplett vergangen, entfernt: 05.05.2026, 06.05.2026, 21.04.2026",
+    "Event komplett vergangen, entfernt: 13.10.2026, 14.10.2026, 29.09.2026",
+    "NEUE Termine: 05.10.2027, 06.04.2027, 06.07.2027, 06.10.2027, 07.04.2027, 07.07.2027, 07.12.2027, 08.06.2027, 08.12.2027, 09.06.2027, 12.01.2027, 13.01.2027, 17.02.2027, 22.09.2027, 23.06.2027, 24.11.2027, 26.05.2027, 29.12.2026",
+    "ENTFERNTE Termine: 05.05.2026, 06.05.2026, 10.03.2026, 11.03.2026, 13.10.2026, 14.10.2026, 18.11.2026, 20.02.2026, 21.04.2026, 29.09.2026"
   ],
-  "timestamp": "2026-03-15T08:33:29.883442"
+  "timestamp": "2026-12-14T10:05:55.025867"
 }

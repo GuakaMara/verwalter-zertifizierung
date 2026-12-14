@@ -6,81 +6,22 @@
   "lon": 9.732,
   "availability": "online_js",
   "status": "ok",
-  "stage": "parser_c",
+  "stage": "parser_a",
   "dates_2026": [
-    "02.09.2026",
-    "16.10.2026",
-    "05.11.2026",
-    "22.09.2026"
+    "06.10.2026"
   ],
-  "exam_events": [
-    {
-      "dates": [
-        "02.09.2026"
-      ],
-      "type": "exam_date",
-      "schriftlich": "02.09.2026",
-      "muendlich": null,
-      "anmeldeschluss": null,
-      "status": "unknown",
-      "source": "browser_lux_portal",
-      "evidence": "",
-      "confidence": 1.0
-    },
-    {
-      "dates": [
-        "22.09.2026"
-      ],
-      "type": "exam_date",
-      "schriftlich": "22.09.2026",
-      "muendlich": null,
-      "anmeldeschluss": null,
-      "status": "unknown",
-      "source": "browser_lux_portal",
-      "evidence": "",
-      "confidence": 1.0
-    },
-    {
-      "dates": [
-        "16.10.2026"
-      ],
-      "type": "exam_date",
-      "schriftlich": "16.10.2026",
-      "muendlich": null,
-      "anmeldeschluss": null,
-      "status": "unknown",
-      "source": "browser_lux_portal",
-      "evidence": "",
-      "confidence": 1.0
-    },
-    {
-      "dates": [
-        "05.11.2026"
-      ],
-      "type": "exam_date",
-      "schriftlich": "05.11.2026",
-      "muendlich": null,
-      "anmeldeschluss": null,
-      "status": "unknown",
-      "source": "browser_lux_portal",
-      "evidence": "",
-      "confidence": 1.0
-    }
-  ],
+  "exam_events": [],
   "fees": [
-    "343,00 €",
-    "185 €"
+    "173 €",
+    "317 €"
   ],
-  "keyword_score": "8/12",
-  "strategies_used": [
-    "browser+lux_dates"
-  ],
+  "keyword_score": "9/12",
+  "strategies_used": [],
   "url_used": "https://www.ihk.de/hannover/hauptnavigation/ausbildung-und-weiterbildung/pruefungen-und-unterrichtungen/sach-und-fachkundepruefungen-unterrichtungen/sachkundepruefung-zertifizierter-wohnungsverwalter-5585270",
   "from_cache": false,
   "validation_errors": [],
   "validation_warnings": [
-    "NEUE Termine: 02.09.2026, 22.09.2026",
-    "ENTFERNTE Termine: 16.06.2026, 27.05.2026"
+    "ENTFERNTE Termine: 02.09.2026, 05.11.2026, 16.10.2026, 22.09.2026"
   ],
-  "timestamp": "2026-03-15T08:36:04.332726"
+  "timestamp": "2026-12-14T10:10:25.574774"
 }
