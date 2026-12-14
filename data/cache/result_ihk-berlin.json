@@ -33,11 +33,12 @@
     {
       "dates": [
         "18.11.2026",
-        "03.12.2026"
+        "03.12.2026",
+        "02.12.2026"
       ],
-      "type": "schriftlich",
+      "type": "combined",
       "schriftlich": "18.11.2026",
-      "muendlich": null,
+      "muendlich": "02.12.2026",
       "anmeldeschluss": "28.10.2026",
       "status": "unknown",
       "source": "table",
@@ -46,70 +47,78 @@
     },
     {
       "dates": [
+        "28.01.2027",
         "11.02.2027",
+        "10.02.2027",
         "14.01.2027"
       ],
-      "type": "schriftlich",
-      "schriftlich": "11.02.2027",
-      "muendlich": null,
+      "type": "combined",
+      "schriftlich": "28.01.2027",
+      "muendlich": "10.02.2027",
       "anmeldeschluss": "14.01.2027",
       "status": "unknown",
       "source": "table",
-      "evidence": "Schriftlich 28 .01.2027 Mündlich 10 .02./11.02.2027 14.01.2027",
+      "evidence": "Schriftlich 28.01.2027 Mündlich 10.02./11.02.2027 14.01.2027",
       "confidence": 1.0
     },
     {
       "dates": [
         "10.03.2027",
         "18.03.2027",
+        "17.03.2027",
         "24.02.2027"
       ],
-      "type": "schriftlich",
+      "type": "combined",
       "schriftlich": "10.03.2027",
-      "muendlich": null,
+      "muendlich": "17.03.2027",
       "anmeldeschluss": "24.02.2027",
       "status": "unknown",
       "source": "table",
-      "evidence": "Schriftlich 10.03.2027 Mündlich 17 .03./18.03.2027 24.02.2027",
+      "evidence": "Schriftlich 10.03.2027 Mündlich 17.03./18.03.2027 24.02.2027",
       "confidence": 1.0
     },
     {
       "dates": [
+        "27.05.2027",
         "10.06.2027",
+        "09.06.2027",
         "06.05.2027"
       ],
-      "type": "schriftlich",
-      "schriftlich": "10.06.2027",
-      "muendlich": null,
+      "type": "combined",
+      "schriftlich": "27.05.2027",
+      "muendlich": "09.06.2027",
       "anmeldeschluss": "06.05.2027",
       "status": "unknown",
       "source": "table",
-      "evidence": "Schriftlich 27. 05.2027 Mündlich 09 .06./10.06.2027 06.05.2027",
+      "evidence": "Schriftlich 27.05.2027 Mündlich 09.06./10.06.2027 06.05.2027",
       "confidence": 1.0
     },
     {
       "dates": [
+        "07.07.2027",
         "15.07.2027",
+        "14.07.2027",
         "23.06.2027"
       ],
-      "type": "schriftlich",
-      "schriftlich": "15.07.2027",
-      "muendlich": null,
+      "type": "combined",
+      "schriftlich": "07.07.2027",
+      "muendlich": "14.07.2027",
       "anmeldeschluss": "23.06.2027",
       "status": "unknown",
       "source": "table",
-      "evidence": "Schriftlich 07 .07.2027 Mündlich 14 .07./15.07.2027 23.06.2027",
+      "evidence": "Schriftlich 07.07.2027 Mündlich 14.07./15.07.2027 23.06.2027",
       "confidence": 1.0
     },
     {
       "dates": [
         "10.09.2027",
         "23.09.2027",
+        "22.09.2027",
         "27.08.2027"
       ],
-      "type": "schriftlich",
+      "type": "combined",
       "schriftlich": "10.09.2027",
-      "muendlich": null,
+      "muendlich": "22.09.2027",
       "anmeldeschluss": "27.08.2027",
       "status": "unknown",
       "source": "table",
@@ -118,26 +127,28 @@
     },
     {
       "dates": [
+        "24.11.2027",
         "09.12.2027",
+        "08.12.2027",
         "10.11.2027"
       ],
-      "type": "schriftlich",
-      "schriftlich": "09.12.2027",
-      "muendlich": null,
+      "type": "combined",
+      "schriftlich": "24.11.2027",
+      "muendlich": "08.12.2027",
       "anmeldeschluss": "10.11.2027",
       "status": "unknown",
       "source": "table",
-      "evidence": "Schriftlich 24 .11.2027 Mündlich 08 .12./09.12.2027 10.11.2027",
+      "evidence": "Schriftlich 24.11.2027 Mündlich 08.12./09.12.2027 10.11.2027",
       "confidence": 1.0
     }
   ],
   "fees": [
-    "65,00 €",
-    "250,00 €",
-    "330,00 €",
-    "360,00 €",
     "50,00 €",
-    "280,00 €"
+    "360,00 €",
+    "65,00 €",
+    "280,00 €",
+    "250,00 €",
+    "330,00 €"
   ],
   "keyword_score": "10/12",
   "strategies_used": [
@@ -151,10 +162,11 @@
   "validation_warnings": [
     "Datum in der Vergangenheit: 16.09.2026",
     "Datum in der Vergangenheit: 24.09.2026",
+    "Datum in der Vergangenheit: 23.09.2026",
     "Datum in der Vergangenheit: 31.08.2026",
     "Datum in der Vergangenheit: 28.10.2026",
-    "Event komplett vergangen, entfernt: 16.09.2026, 24.09.2026, 31.08.2026",
-    "NEUE Termine: 06.05.2027"
+    "Event komplett vergangen, entfernt: 16.09.2026, 24.09.2026, 23.09.2026, 31.08.2026",
+    "NEUE Termine: 02.12.2026, 07.07.2027, 08.12.2027, 09.06.2027, 10.02.2027, 14.07.2027, 17.03.2027, 22.09.2027, 24.11.2027, 27.05.2027, 28.01.2027"
   ],
-  "timestamp": "2026-12-14T13:21:10.979714"
+  "timestamp": "2026-12-14T13:40:12.393802"
 }

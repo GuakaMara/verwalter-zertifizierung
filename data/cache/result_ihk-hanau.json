@@ -16,11 +16,12 @@
   "exam_events": [
     {
       "dates": [
-        "08.12.2026"
+        "08.12.2026",
+        "15.12.2026"
       ],
-      "type": "schriftlich",
+      "type": "combined",
       "schriftlich": "08.12.2026",
-      "muendlich": null,
+      "muendlich": "15.12.2026",
       "anmeldeschluss": null,
       "status": "ausgebucht",
       "source": "table",
@@ -32,9 +33,9 @@
         "01.03.2027",
         "09.03.2027"
       ],
-      "type": "schriftlich",
+      "type": "combined",
       "schriftlich": "01.03.2027",
-      "muendlich": null,
+      "muendlich": "09.03.2027",
       "anmeldeschluss": null,
       "status": "unknown",
       "source": "table",
@@ -43,8 +44,8 @@
     }
   ],
   "fees": [
-    "235 €",
-    "185 €"
+    "185 €",
+    "235 €"
   ],
   "keyword_score": "9/12",
   "strategies_used": [
@@ -57,7 +58,9 @@
   "validation_errors": [],
   "validation_warnings": [
     "Datum in der Vergangenheit: 17.09.2026",
-    "Event komplett vergangen, entfernt: 17.09.2026"
+    "Datum in der Vergangenheit: 29.09.2026",
+    "Event komplett vergangen, entfernt: 17.09.2026, 29.09.2026",
+    "NEUE Termine: 15.12.2026"
   ],
-  "timestamp": "2026-12-14T13:25:01.202897"
+  "timestamp": "2026-12-14T13:44:10.026018"
 }

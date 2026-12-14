@@ -91,8 +91,7 @@
   "from_cache": false,
   "validation_errors": [],
   "validation_warnings": [
-    "Datum in der Vergangenheit: 25.03.2026",
-    "NEUE Termine: 10.03.2027, 16.03.2027, 20.04.2027, 21.12.2026"
+    "Datum in der Vergangenheit: 25.03.2026"
   ],
-  "timestamp": "2026-12-14T13:19:33.969883"
+  "timestamp": "2026-12-14T13:38:26.127188"
 }

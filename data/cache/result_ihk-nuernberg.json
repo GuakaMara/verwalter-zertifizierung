@@ -6,7 +6,7 @@
   "lon": 11.0767,
   "availability": "pdf",
   "status": "ok",
-  "stage": "parser_a",
+  "stage": "cache",
   "dates_2026": [
     "11.12.2026"
   ],
@@ -26,13 +26,11 @@
     }
   ],
   "fees": [],
-  "keyword_score": "5/12",
-  "strategies_used": [
-    "list"
-  ],
+  "keyword_score": "",
+  "strategies_used": [],
   "url_used": "https://www.ihk-nuernberg.de/weiterbildung/sach-und-fachkundepruefungen/pruefung-zertifizierter-verwalter",
   "from_cache": false,
   "validation_errors": [],
   "validation_warnings": [],
-  "timestamp": "2026-12-14T13:19:59.868726"
+  "timestamp": "2026-12-14T13:39:02.442718"
 }
