@@ -1,8 +1,8 @@
 {
-  "timestamp": "2026-12-14T22:57:46.910270",
+  "timestamp": "2026-12-14T23:15:16.577748",
   "mode": "aktiv",
   "totals": {
-    "termine_alt": 143,
+    "termine_alt": 142,
     "termine_neu": 142,
     "kammern_alt": 36,
     "kammern_neu": 36
@@ -14,7 +14,6 @@
     "IHK zu Leipzig: unklarer Eintrag 31.12.2026 neben sauberen Terminen → entfernt"
   ],
   "hinweise": [],
-  "aenderungen": [
-    "IHK zu Leipzig: +0 / −1 Termine"
-  ]
+  "aenderungen": [],
+  "gegenprobe": "11 Kammern"
 }

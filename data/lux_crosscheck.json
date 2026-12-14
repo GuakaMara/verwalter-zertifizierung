@@ -1,0 +1,157 @@
+{
+  "timestamp": "2026-12-14T23:14:56.785970",
+  "ok": true,
+  "chambers": {
+    "ihk-karlsruhe": [],
+    "ihk-muenchen": [
+      {
+        "schriftlich": "10.03.2027",
+        "muendlich": "16.03.2027",
+        "anmeldeschluss": "08.02.2027",
+        "status": "anmeldung_moeglich",
+        "evidence": "WEG schriftlich 10.03.2027 | Mündliche Prüfung am 16.03.2027"
+      }
+    ],
+    "ihk-berlin": [
+      {
+        "schriftlich": "28.01.2027",
+        "muendlich": null,
+        "anmeldeschluss": "14.01.2027",
+        "status": "anmeldung_moeglich",
+        "evidence": "WEG S 2027.28.01. | "
+      }
+    ],
+    "ihk-frankfurt": [
+      {
+        "schriftlich": "10.02.2027",
+        "muendlich": "23.02.2027",
+        "anmeldeschluss": "10.01.2027",
+        "status": "anmeldung_moeglich",
+        "evidence": "WEG 10.02.2027 schriftlich | Die mündliche Prüfung findet am 23.02.2027 statt."
+      },
+      {
+        "schriftlich": "03.03.2027",
+        "muendlich": "17.03.2027",
+        "anmeldeschluss": "03.02.2027",
+        "status": "anmeldung_moeglich",
+        "evidence": "WEG 03.03.2027 schriftlich | Die mündliche Prüfung findet am 17.03.2027 statt."
+      },
+      {
+        "schriftlich": "05.05.2027",
+        "muendlich": "19.05.2027",
+        "anmeldeschluss": "04.04.2027",
+        "status": "anmeldung_moeglich",
+        "evidence": "WEG 05.05.2027 schriftlich | Die mündliche Prüfung findet am 19.05.2027 statt."
+      },
+      {
+        "schriftlich": "16.06.2027",
+        "muendlich": "29.06.2027",
+        "anmeldeschluss": "16.05.2027",
+        "status": "anmeldung_moeglich",
+        "evidence": "WEG 16.06.2027 schriftlich | Die mündliche Prüfung findet am 29.06.2027 statt."
+      },
+      {
+        "schriftlich": "08.09.2027",
+        "muendlich": "22.09.2027",
+        "anmeldeschluss": "08.08.2027",
+        "status": "anmeldung_moeglich",
+        "evidence": "WEG 08.09.2027 schriftlich | Die mündliche Prüfung findet am 22.09.2027 statt."
+      }
+    ],
+    "ihk-giessen": [
+      {
+        "schriftlich": "02.03.2027",
+        "muendlich": null,
+        "anmeldeschluss": "20.02.2027",
+        "status": "anmeldung_moeglich",
+        "evidence": "02.03.27 Schriftliche WEG Prüfung | "
+      },
+      {
+        "schriftlich": "04.05.2027",
+        "muendlich": null,
+        "anmeldeschluss": "24.04.2027",
+        "status": "anmeldung_moeglich",
+        "evidence": "04.05.27 Schriftliche WEG Prüfung | "
+      }
+    ],
+    "ihk-braunschweig": [
+      {
+        "schriftlich": "31.03.2027",
+        "muendlich": "07.04.2027",
+        "anmeldeschluss": "15.03.2027",
+        "status": "anmeldung_moeglich",
+        "evidence": "WEG-Verwalter schriftliche Prüfung 31.03.2027 | mündlich am 07.04.2027"
+      },
+      {
+        "schriftlich": "02.06.2027",
+        "muendlich": "09.06.2027",
+        "anmeldeschluss": "17.05.2027",
+        "status": "anmeldung_moeglich",
+        "evidence": "WEG-Verwalter schriftliche Prüfung 02.06.2027 | mündlich am 09.06.2027"
+      },
+      {
+        "schriftlich": "18.08.2027",
+        "muendlich": "25.08.2027",
+        "anmeldeschluss": "02.08.2027",
+        "status": "anmeldung_moeglich",
+        "evidence": "WEG-Verwalter schriftliche Prüfung 18.08.2027 | mündlich am 25.08.2027"
+      },
+      {
+        "schriftlich": "06.10.2027",
+        "muendlich": "13.10.2027",
+        "anmeldeschluss": "20.09.2027",
+        "status": "anmeldung_moeglich",
+        "evidence": "WEG-Verwalter schriftliche Prüfung 06.10.2027 | mündlich am 13.10.2027"
+      },
+      {
+        "schriftlich": "07.12.2027",
+        "muendlich": "14.12.2027",
+        "anmeldeschluss": "21.11.2027",
+        "status": "anmeldung_moeglich",
+        "evidence": "WEG-Verwalter schriftliche Prüfung 07.12.2027 | mündlich am 14.12.2027"
+      }
+    ],
+    "ihk-stade": [],
+    "ihk-duesseldorf": [
+      {
+        "schriftlich": "22.02.2027",
+        "muendlich": "25.02.2027",
+        "anmeldeschluss": "08.02.2027",
+        "status": "anmeldung_moeglich",
+        "evidence": "WEG SP 22.02.2027 | (mündlicher Termin 25. Februar 2027)"
+      }
+    ],
+    "ihk-bielefeld": [],
+    "ihk-koblenz": [],
+    "ihk-dresden": [
+      {
+        "schriftlich": "19.04.2027",
+        "muendlich": null,
+        "anmeldeschluss": "04.04.2027",
+        "status": "anmeldung_moeglich",
+        "evidence": "WEG_19.04.2027 | "
+      },
+      {
+        "schriftlich": "28.06.2027",
+        "muendlich": null,
+        "anmeldeschluss": "13.06.2027",
+        "status": "anmeldung_moeglich",
+        "evidence": "WEG_28.06.2027 | "
+      },
+      {
+        "schriftlich": "06.09.2027",
+        "muendlich": null,
+        "anmeldeschluss": "22.08.2027",
+        "status": "anmeldung_moeglich",
+        "evidence": "WEG_06.09.2027 | "
+      },
+      {
+        "schriftlich": "29.11.2027",
+        "muendlich": null,
+        "anmeldeschluss": "14.11.2027",
+        "status": "anmeldung_moeglich",
+        "evidence": "WEG_29.11.2027 | "
+      }
+    ]
+  }
+}
