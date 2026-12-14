@@ -95,8 +95,7 @@
   "validation_errors": [],
   "validation_warnings": [
     "Datum in der Vergangenheit: 01.01.2026",
-    "Event komplett vergangen, entfernt: 01.01.2026",
-    "NEUE Termine: 15.02.2027, 16.06.2027, 28.04.2027, 29.09.2027"
+    "Event komplett vergangen, entfernt: 01.01.2026"
   ],
-  "timestamp": "2026-12-14T14:31:12.499722"
+  "timestamp": "2026-12-14T15:00:26.871064"
 }

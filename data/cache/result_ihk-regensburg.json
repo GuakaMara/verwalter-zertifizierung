@@ -1,0 +1,111 @@
+{
+  "id": "ihk-regensburg",
+  "name": "IHK Regensburg für Oberpfalz/Kelheim",
+  "city": "Regensburg",
+  "lat": 49.0134,
+  "lon": 12.1016,
+  "availability": "online_js",
+  "status": "ok",
+  "stage": "parser_c",
+  "dates_2026": [
+    "24.01.2027",
+    "24.04.2027",
+    "05.05.2027",
+    "23.09.2027",
+    "12.09.2027",
+    "17.07.2027",
+    "04.11.2027",
+    "28.07.2027",
+    "24.10.2027",
+    "04.02.2027"
+  ],
+  "exam_events": [
+    {
+      "dates": [
+        "04.02.2027",
+        "04.02.2027",
+        "24.01.2027"
+      ],
+      "type": "combined",
+      "schriftlich": "04.02.2027",
+      "muendlich": "04.02.2027",
+      "anmeldeschluss": "24.01.2027",
+      "status": "anmeldung_moeglich",
+      "source": "browser_lux_api",
+      "evidence": "WEG_Wohnungseigentumsgesetz schriftlich 04.02.2027 | Mündliche Prüfung voraussichtlich am gleichen Tag",
+      "confidence": 1.0
+    },
+    {
+      "dates": [
+        "05.05.2027",
+        "05.05.2027",
+        "24.04.2027"
+      ],
+      "type": "combined",
+      "schriftlich": "05.05.2027",
+      "muendlich": "05.05.2027",
+      "anmeldeschluss": "24.04.2027",
+      "status": "anmeldung_moeglich",
+      "source": "browser_lux_api",
+      "evidence": "WEG_Wohnungseigentumsgesetz schriftlich 05.05.2027 | Mündliche Prüfung voraussichtlich am gleichen Tag",
+      "confidence": 1.0
+    },
+    {
+      "dates": [
+        "28.07.2027",
+        "28.07.2027",
+        "17.07.2027"
+      ],
+      "type": "combined",
+      "schriftlich": "28.07.2027",
+      "muendlich": "28.07.2027",
+      "anmeldeschluss": "17.07.2027",
+      "status": "anmeldung_moeglich",
+      "source": "browser_lux_api",
+      "evidence": "WEG_Wohnungseigentumsgesetz schriftlich 28.07.2027 | Mündliche Prüfung voraussichtlich am gleichen Tag",
+      "confidence": 1.0
+    },
+    {
+      "dates": [
+        "23.09.2027",
+        "23.09.2027",
+        "12.09.2027"
+      ],
+      "type": "combined",
+      "schriftlich": "23.09.2027",
+      "muendlich": "23.09.2027",
+      "anmeldeschluss": "12.09.2027",
+      "status": "anmeldung_moeglich",
+      "source": "browser_lux_api",
+      "evidence": "WEG_Wohnungseigentumsgesetz schriftlich 23.09.2027 | Mündliche Prüfung voraussichtlich am gleichen Tag",
+      "confidence": 1.0
+    },
+    {
+      "dates": [
+        "04.11.2027",
+        "04.11.2027",
+        "24.10.2027"
+      ],
+      "type": "combined",
+      "schriftlich": "04.11.2027",
+      "muendlich": "04.11.2027",
+      "anmeldeschluss": "24.10.2027",
+      "status": "anmeldung_moeglich",
+      "source": "browser_lux_api",
+      "evidence": "WEG_Wohnungseigentumsgesetz schriftlich 04.11.2027 | Mündliche Prüfung voraussichtlich am gleichen Tag",
+      "confidence": 1.0
+    }
+  ],
+  "fees": [
+    "320.00 €"
+  ],
+  "keyword_score": "10/12",
+  "strategies_used": [
+    "browser+lux_dates"
+  ],
+  "url_used": "https://www.ihk.de/regensburg/branchen/immobilienverwalter-und-makler/hinweisseite-zertifizierter-verwalter-6535242",
+  "from_cache": false,
+  "validation_errors": [],
+  "validation_warnings": [],
+  "timestamp": "2026-12-14T14:50:22.069356"
+}

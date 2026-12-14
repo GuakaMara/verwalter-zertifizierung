@@ -8,12 +8,12 @@
   "status": "ok",
   "stage": "parser_c",
   "dates_2026": [
-    "28.04.2027",
-    "31.03.2027",
+    "19.05.2027",
     "14.04.2027",
     "12.05.2027",
     "21.04.2027",
-    "19.05.2027"
+    "28.04.2027",
+    "31.03.2027"
   ],
   "exam_events": [
     {
@@ -50,7 +50,7 @@
   "fees": [
     "332.00 €"
   ],
-  "keyword_score": "7/12",
+  "keyword_score": "9/12",
   "strategies_used": [
     "browser+lux_dates"
   ],
@@ -58,5 +58,5 @@
   "from_cache": false,
   "validation_errors": [],
   "validation_warnings": [],
-  "timestamp": "2026-12-14T14:23:19.711271"
+  "timestamp": "2026-12-14T14:51:55.834993"
 }

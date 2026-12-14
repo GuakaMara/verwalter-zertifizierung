@@ -4,7 +4,7 @@
   "city": "Heilbronn",
   "lat": 49.1427,
   "lon": 9.2109,
-  "availability": "online",
+  "availability": "online_js",
   "status": "ok",
   "stage": "parser_a",
   "dates_2026": [
@@ -64,8 +64,8 @@
   ],
   "fees": [
     "120,00 €",
-    "200,00 €",
-    "69,00 €"
+    "69,00 €",
+    "200,00 €"
   ],
   "keyword_score": "9/12",
   "strategies_used": [
@@ -80,5 +80,5 @@
     "Datum in der Vergangenheit: 23.10.2026",
     "Event komplett vergangen, entfernt: 22.10.2026, 23.10.2026"
   ],
-  "timestamp": "2026-12-14T14:20:42.986006"
+  "timestamp": "2026-12-14T14:48:31.474273"
 }

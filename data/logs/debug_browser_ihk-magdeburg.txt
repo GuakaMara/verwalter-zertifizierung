@@ -94,11 +94,7 @@ Kostenübernahme
 Wie können wir Ihnen helfen?
 
 Unsere An
-Frame 1: about:blank
-  Text: 
-Frame 2: https://consentcdn.cookiebot.eu/sdk/bc-v5.min.html
-  Text: 
-Frame 3: https://eoa2.bildung1.gfi.ihk.de/kammer/magdeburg/anmeldung/WEG
+Frame 1: https://eoa2.bildung1.gfi.ihk.de/kammer/magdeburg/anmeldung/WEG
   Text: Anmeldeformular für die Sachkundeprüfung Zertifizierter Verwalter WEG
 01
 Variantenauswahl
@@ -119,3 +115,7 @@ Bei Rücktritt aus wichtigem Grund bzw. rechtzeitiger Abmeldung, werden 50% der 
 Gebührentarif‎ eingesehen werden. Diese Bedingungen sind verbindlich und werden mit der Anmeldung anerkannt.
 
 Die Ang
+Frame 2: about:blank
+  Text: 
+Frame 3: https://consentcdn.cookiebot.eu/sdk/bc-v5.min.html
+  Text: 

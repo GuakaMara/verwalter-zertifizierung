@@ -8,12 +8,29 @@
   "status": "ok",
   "stage": "parser_a",
   "dates_2026": [
+    "04.01.2027",
     "05.02.2027",
+    "14.12.2026",
     "22.02.2027",
     "25.02.2027",
+    "28.01.2027",
     "29.11.2026"
   ],
   "exam_events": [
+    {
+      "dates": [
+        "28.01.2027",
+        "04.01.2027"
+      ],
+      "type": "muendlich",
+      "schriftlich": null,
+      "muendlich": "28.01.2027",
+      "anmeldeschluss": "04.01.2027",
+      "status": "unknown",
+      "source": "table",
+      "evidence": "28.01.2027 (Wiederholer) 14.12.2026 04.01.2027",
+      "confidence": 1.0
+    },
     {
       "dates": [
         "22.02.2027",
@@ -31,8 +48,8 @@
     }
   ],
   "fees": [
-    "136 €",
-    "224 €"
+    "224 €",
+    "136 €"
   ],
   "keyword_score": "9/12",
   "strategies_used": [
@@ -43,7 +60,7 @@
   "from_cache": false,
   "validation_errors": [],
   "validation_warnings": [
-    "ENTFERNTE Termine: 29.11.2026"
+    "NEUE Termine: 04.01.2027, 28.01.2027"
   ],
-  "timestamp": "2026-12-14T14:29:39.183417"
+  "timestamp": "2026-12-14T14:58:56.427181"
 }

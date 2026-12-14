@@ -74,8 +74,8 @@
     }
   ],
   "fees": [
-    "50 €",
     "145 €",
+    "50 €",
     "240 €"
   ],
   "keyword_score": "9/12",
@@ -87,8 +87,6 @@
   "url_used": "https://www.ihk.de/karlsruhe/fachthemen/recht/gewerbetreibende-nach-34c-gewo/wohnimmobilienverwalter/zertifizierter-wohnimmobilienverwalter-4926478",
   "from_cache": false,
   "validation_errors": [],
-  "validation_warnings": [
-    "NEUE Termine: 27.10.2027"
-  ],
-  "timestamp": "2026-12-14T14:19:56.829136"
+  "validation_warnings": [],
+  "timestamp": "2026-12-14T14:47:46.488078"
 }

@@ -1,0 +1,58 @@
+{
+  "id": "ihk-neubrandenburg",
+  "name": "IHK zu Neubrandenburg",
+  "city": "Neubrandenburg",
+  "lat": 53.5574,
+  "lon": 13.2603,
+  "availability": "online_js",
+  "status": "ok",
+  "stage": "parser_c",
+  "dates_2026": [
+    "18.05.2027",
+    "13.10.2027",
+    "27.10.2027",
+    "04.05.2027"
+  ],
+  "exam_events": [
+    {
+      "dates": [
+        "18.05.2027",
+        "04.05.2027"
+      ],
+      "type": "exam_date",
+      "schriftlich": "18.05.2027",
+      "muendlich": null,
+      "anmeldeschluss": "04.05.2027",
+      "status": "anmeldung_moeglich",
+      "source": "browser_lux_api",
+      "evidence": "WEG schriftlich 18.05.2027 | ",
+      "confidence": 1.0
+    },
+    {
+      "dates": [
+        "27.10.2027",
+        "13.10.2027"
+      ],
+      "type": "exam_date",
+      "schriftlich": "27.10.2027",
+      "muendlich": null,
+      "anmeldeschluss": "13.10.2027",
+      "status": "anmeldung_moeglich",
+      "source": "browser_lux_api",
+      "evidence": "WEG schriftlich 27.10.2027 | ",
+      "confidence": 1.0
+    }
+  ],
+  "fees": [
+    "319.00 €"
+  ],
+  "keyword_score": "9/12",
+  "strategies_used": [
+    "browser+lux_dates"
+  ],
+  "url_used": "https://www.neubrandenburg.ihk.de/aus-und-weiterbildung/sach-fachkundeunterrichtung/sachkundepruefung",
+  "from_cache": false,
+  "validation_errors": [],
+  "validation_warnings": [],
+  "timestamp": "2026-12-14T14:56:36.297108"
+}

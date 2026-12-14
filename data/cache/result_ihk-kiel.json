@@ -1,0 +1,20 @@
+{
+  "id": "ihk-kiel",
+  "name": "IHK zu Kiel",
+  "city": "Kiel",
+  "lat": 54.3233,
+  "lon": 10.1228,
+  "availability": "online_js",
+  "status": "degraded",
+  "stage": "degraded",
+  "dates_2026": [],
+  "exam_events": [],
+  "fees": [],
+  "keyword_score": "",
+  "strategies_used": [],
+  "url_used": "https://www.ihk.de/schleswig-holstein/bildung/ihk-pruefungen/zvw-ki-5738474",
+  "from_cache": false,
+  "validation_errors": [],
+  "validation_warnings": [],
+  "timestamp": "2026-12-14T15:04:07.479102"
+}

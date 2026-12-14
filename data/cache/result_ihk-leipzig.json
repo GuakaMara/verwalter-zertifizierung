@@ -10,10 +10,10 @@
   "dates_2026": [
     "11.03.2027",
     "18.02.2027",
-    "25.08.2027",
-    "05.05.2027",
     "26.05.2027",
-    "15.09.2027"
+    "05.05.2027",
+    "15.09.2027",
+    "25.08.2027"
   ],
   "exam_events": [
     {
@@ -78,7 +78,7 @@
   "fees": [
     "316.00 €"
   ],
-  "keyword_score": "8/12",
+  "keyword_score": "9/12",
   "strategies_used": [
     "browser+lux_dates",
     "browser+parser_a_extra"
@@ -87,5 +87,5 @@
   "from_cache": false,
   "validation_errors": [],
   "validation_warnings": [],
-  "timestamp": "2026-12-14T14:33:07.849528"
+  "timestamp": "2026-12-14T15:02:18.849489"
 }
