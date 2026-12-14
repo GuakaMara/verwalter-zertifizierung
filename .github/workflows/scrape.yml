@@ -32,7 +32,7 @@ jobs:
       - name: Randomisierte Wartezeit (nur bei automatischem Run)
         if: github.event_name == 'schedule'
         run: |
-          WAIT_MINUTES=$((RANDOM % 600))
+          WAIT_MINUTES=$((RANDOM % 45))
           echo "⏳ Warte $WAIT_MINUTES Minuten (randomisiert)..."
           sleep $((WAIT_MINUTES * 60))
 

@@ -13,6 +13,7 @@ Strategie:
 import re
 from .models import ScrapeResult
 from .parser_a import extract_all_dates, EXAM_KEYWORDS
+from scraper.years import VALID_YEARS, YEARS_LABEL
 
 try:
     import requests
@@ -152,7 +153,7 @@ def _test_candidate(url: str) -> dict:
 
         keyword_hits = sum(1 for kw in EXAM_KEYWORDS if kw in text)
         all_dates = extract_all_dates(resp.text)
-        has_2026 = any(d["year"] == "2026" for d in all_dates)
+        has_2026 = any(d["year"] in VALID_YEARS for d in all_dates)
 
         return {
             "url": resp.url,  # Use final URL after redirects

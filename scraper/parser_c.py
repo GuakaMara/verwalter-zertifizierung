@@ -15,6 +15,7 @@ Benötigt: pip3 install playwright && python3 -m playwright install chromium
 import re
 from .models import ScrapeResult, ExamEvent
 from . import parser_a
+from scraper.years import VALID_YEARS, YEARS_LABEL
 
 # German month names for parsing "7. Oktober 2026" format
 GERMAN_MONTHS = {
@@ -132,7 +133,7 @@ def parse(url: str, ihk_id: str, wait_seconds: int = 5, verbose: bool = True, lu
     if lux_events:
         # Lux-Events als primäre Quelle (korrekte schr/mdl-Zuordnung)
         result.exam_events = lux_events
-        result.raw_dates_2026 = list(set(d for e in lux_events for d in _event_dates(e) if "2026" in d))
+        result.raw_dates_2026 = list(set(d for e in lux_events for d in _event_dates(e) if d[-4:] in VALID_YEARS))
         result.strategies_used = ["browser+lux_dates"]
         result.success = True
 
@@ -348,7 +349,7 @@ def _extract_lux_dates(html: str, verbose: bool = True) -> list:
         mdl_date_str = m.group(4)
 
         month = GERMAN_MONTHS.get(month_name)
-        if not month or year != "2026":
+        if not month or year not in VALID_YEARS:
             continue
 
         schr_date = f"{int(day):02d}.{month:02d}.{year}"
@@ -373,7 +374,7 @@ def _extract_lux_dates(html: str, verbose: bool = True) -> list:
         for m in pattern_simple.finditer(html):
             day, month_name, year = m.group(1), m.group(2).lower(), m.group(3)
             month = GERMAN_MONTHS.get(month_name)
-            if not month or year != "2026":
+            if not month or year not in VALID_YEARS:
                 continue
 
             date_str = f"{int(day):02d}.{month:02d}.{year}"

@@ -52,7 +52,7 @@ Antworte NUR mit validem JSON in diesem Format:
 USER_PROMPT_TEMPLATE = """IHK: {ihk_name} ({ihk_city})
 URL: {url}
 
-Extrahiere alle Prüfungstermine 2026 für den "Zertifizierten Verwalter" aus diesem Text:
+Extrahiere alle kommenden Prüfungstermine für den "Zertifizierten Verwalter" aus diesem Text:
 
 ---
 {text}

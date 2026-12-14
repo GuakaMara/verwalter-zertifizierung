@@ -20,6 +20,7 @@ import re
 from datetime import datetime, timedelta
 from bs4 import BeautifulSoup
 from .models import ScrapeResult, ExamEvent
+from scraper.years import VALID_YEARS, YEARS_LABEL
 
 
 # ─── Date Patterns ──────────────────────────────────────────────────────────
@@ -202,7 +203,7 @@ def parse(html: str, ihk_id: str, url: str = "") -> ScrapeResult:
 
     # All dates
     all_dates = extract_all_dates(full_text)
-    result.raw_dates_2026 = sorted(set(d["date"] for d in all_dates if d["year"] == "2026"))
+    result.raw_dates_2026 = sorted(set(d["date"] for d in all_dates if d["year"] in VALID_YEARS))
 
     events = []
 
@@ -290,7 +291,7 @@ def _extract_from_lines(soup):
                 exam_date = normalize_date(date_parts[0], date_parts[1], date_parts[2])
                 year = date_parts[2]
 
-                if year == "2026":
+                if year in VALID_YEARS:
                     event = ExamEvent(dates=[exam_date])
                     event.source = "line"
                     event.evidence = line[:300]
@@ -353,7 +354,7 @@ def _extract_from_tables(soup):
             cells = row.find_all(["td", "th"])
             row_text = row.get_text(separator=" ", strip=True)
             row_dates = extract_all_dates(row_text)
-            dates_2026 = [d for d in row_dates if d["year"] == "2026"]
+            dates_2026 = [d for d in row_dates if d["year"] in VALID_YEARS]
 
             if not dates_2026:
                 continue
@@ -407,7 +408,7 @@ def _extract_with_columns(cells, col_map, row_text):
             continue
         cell_text = cells[idx].get_text(separator=" ", strip=True)
         cell_dates = extract_all_dates(cell_text)
-        dates_2026 = [d for d in cell_dates if d["year"] == "2026"]
+        dates_2026 = [d for d in cell_dates if d["year"] in VALID_YEARS]
 
         if role == "schriftlich" and dates_2026:
             event.schriftlich = dates_2026[0]["date"]
@@ -463,7 +464,7 @@ def _extract_from_sections(soup):
             # Even without siblings, heading itself may contain dates
             heading_full = heading.get_text(separator=" ", strip=True)
             heading_dates = extract_all_dates(heading_full, filter_non_exam=True)
-            heading_dates_2026 = [d for d in heading_dates if d["year"] == "2026"]
+            heading_dates_2026 = [d for d in heading_dates if d["year"] in VALID_YEARS]
             if heading_dates_2026:
                 event = _build_single_event(heading_full, heading_dates_2026)
                 event.source = "section"
@@ -474,7 +475,7 @@ def _extract_from_sections(soup):
         container = BeautifulSoup(combined_html, "html.parser")
         section_text = heading.get_text(separator=" ", strip=True) + " " + container.get_text(separator=" ", strip=True)
         section_dates = extract_all_dates(section_text, filter_non_exam=True)
-        dates_2026 = [d for d in section_dates if d["year"] == "2026"]
+        dates_2026 = [d for d in section_dates if d["year"] in VALID_YEARS]
 
         if not dates_2026:
             continue
@@ -505,7 +506,7 @@ def _extract_from_sections(soup):
                 if parent and parent.name in ["div", "section", "article", "td", "li"]:
                     parent_text = parent.get_text(separator=" ", strip=True)
                     parent_dates = extract_all_dates(parent_text, filter_non_exam=True)
-                    dates_2026 = [d for d in parent_dates if d["year"] == "2026"]
+                    dates_2026 = [d for d in parent_dates if d["year"] in VALID_YEARS]
                     if dates_2026:
                         if len(dates_2026) > 3:
                             grouped = _group_dates_into_cycles(dates_2026)
@@ -534,7 +535,7 @@ def _extract_from_lists(soup):
     for li in soup.find_all("li"):
         li_text = li.get_text(separator=" ", strip=True)
         li_dates = extract_all_dates(li_text, filter_non_exam=True)
-        dates_2026 = [d for d in li_dates if d["year"] == "2026"]
+        dates_2026 = [d for d in li_dates if d["year"] in VALID_YEARS]
 
         if dates_2026:
             if len(dates_2026) > 3:
@@ -562,7 +563,7 @@ def _extract_from_text_blocks(soup):
             continue
 
         tag_dates = extract_all_dates(tag_text, filter_non_exam=True)
-        dates_2026 = [d for d in tag_dates if d["year"] == "2026"]
+        dates_2026 = [d for d in tag_dates if d["year"] in VALID_YEARS]
 
         if dates_2026:
             tag_lower = tag_text.lower()

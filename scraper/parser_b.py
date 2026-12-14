@@ -12,6 +12,7 @@ import tempfile
 import os
 from .models import ScrapeResult, ExamEvent
 from .parser_a import extract_all_dates, CTX_SCHRIFTLICH, CTX_MUENDLICH, CTX_DEADLINE, CTX_FEE, CTX_FEE_REV, CTX_AUSGEBUCHT, EXAM_KEYWORDS
+from scraper.years import VALID_YEARS, YEARS_LABEL
 
 try:
     import requests
@@ -87,7 +88,7 @@ def parse(url: str, ihk_id: str) -> ScrapeResult:
                     for row in table[1:] if len(table) > 1 else table:
                         row_text = " ".join(str(cell) if cell else "" for cell in row)
                         row_dates = extract_all_dates(row_text)
-                        dates_2026 = [d for d in row_dates if d["year"] == "2026"]
+                        dates_2026 = [d for d in row_dates if d["year"] in VALID_YEARS]
 
                         if dates_2026:
                             event = _build_pdf_event(row, header_lower, row_text, dates_2026)
@@ -98,7 +99,7 @@ def parse(url: str, ihk_id: str) -> ScrapeResult:
                 # Process text paragraphs
                 for para in page_text.split("\n\n"):
                     para_dates = extract_all_dates(para)
-                    dates_2026 = [d for d in para_dates if d["year"] == "2026"]
+                    dates_2026 = [d for d in para_dates if d["year"] in VALID_YEARS]
                     if dates_2026 and any(kw in para.lower() for kw in ["prüfung", "termin", "schriftlich", "mündlich"]):
                         new_events = _build_text_events(para, dates_2026)
                         for event in new_events:
@@ -116,7 +117,7 @@ def parse(url: str, ihk_id: str) -> ScrapeResult:
 
     # Collect results
     all_dates = extract_all_dates(all_text)
-    result.raw_dates_2026 = sorted(set(d["date"] for d in all_dates if d["year"] == "2026"))
+    result.raw_dates_2026 = sorted(set(d["date"] for d in all_dates if d["year"] in VALID_YEARS))
     result.exam_events = events
     result.success = len(result.raw_dates_2026) > 0
     result.content_length = len(all_text)
@@ -150,7 +151,7 @@ def _build_pdf_event(row, header_lower, row_text, dates_2026):
             continue
         cell_text = str(row[i])
         cell_dates = extract_all_dates(cell_text)
-        cell_2026 = [d for d in cell_dates if d["year"] == "2026"]
+        cell_2026 = [d for d in cell_dates if d["year"] in VALID_YEARS]
 
         if "schriftlich" in h and cell_2026:
             event.schriftlich = cell_2026[0]["date"]
@@ -179,7 +180,7 @@ def _build_pdf_event(row, header_lower, row_text, dates_2026):
         if m:
             mdl_date = m.group(1)
             parts = mdl_date.split(".")
-            if len(parts) == 3 and parts[2] == "2026":
+            if len(parts) == 3 and parts[2] in VALID_YEARS:
                 from .parser_a import normalize_date
                 event.muendlich = normalize_date(parts[0], parts[1], parts[2])
                 if event.muendlich not in event.dates:
