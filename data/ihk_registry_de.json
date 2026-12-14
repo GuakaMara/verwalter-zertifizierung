@@ -234,9 +234,10 @@
     "state": "Bayern",
     "lat": 49.7913,
     "lon": 9.9534,
-    "availability": "online",
+    "availability": "on_request",
     "parser": "A",
-    "url": "https://www.wuerzburg.ihk.de/weiterbildungsprogramm/zertifizierter-verwalter-in-231178"
+    "url": "https://www.wuerzburg.ihk.de/weiterbildungsprogramm/zertifizierter-verwalter-in-231178",
+    "notes": "Bisherige URL war die Lehrgangsseite (Stundenplan des Vorbereitungskurses), keine Prüfungstermine. Deaktiviert am 14.12.2026, bis die richtige Prüfungsseite gefunden ist."
   },
   {
     "id": "ihk-aschaffenburg",
