@@ -160,7 +160,8 @@ def run_pipeline(registry: list, options: dict = None) -> list:
             print(f"\n🔔 {len(alerts)} Alert(s):")
             for a in alerts:
                 print(f"   {a['message']}")
-        alert.send_alert_email(alerts)
+        # Keine Email mehr von hier: Terminänderungen sind Alltag. Emails kommen
+        # nur noch vom Wächter (scripts/guard.py) und nur bei ernsten Fällen.
 
     # ── Log ──
     summary = alert.generate_health_summary(all_results)

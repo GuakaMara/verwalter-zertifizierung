@@ -57,6 +57,7 @@ STATE_FILE = DATA / "guard_state.json"
 APPROVALS_FILE = DATA / "guard_approvals.json"
 REPORT_FILE = DATA / "guard_report.json"
 CROSSCHECK_FILE = DATA / "lux_crosscheck.json"
+HISTORY_FILE = DATA / "guard_history.json"
 
 SCRAPED = ("online", "online_js", "pdf", "manual")
 
@@ -414,27 +415,42 @@ def main():
         with open(summary, "a", encoding="utf-8") as fh:
             fh.write("```\n" + "\n".join(lines) + "\n```\n")
 
-    # ── Email bei allem, was Aufmerksamkeit braucht ──
-    alerts = []
-    if abort:
-        alerts.append({"message": f"⛔ Scraper-Lauf abgebrochen, NICHTS veröffentlicht: {abort}"})
-    for h in holds:
-        hint = ("Wird im nächsten Lauf automatisch übernommen, wenn es so bleibt."
-                if h["auto_release"] else "Bleibt angehalten, bis es jemand prüft und freigibt.")
-        alerts.append({"message": (
-            f"✋ {h['name']} angehalten ({h['rule']}): {h['reason']}. "
-            f"Online bleibt der alte Stand. {hint}\n"
-            f"   alt: {', '.join(h['old']) or '—'}\n   neu: {', '.join(h['new']) or '—'}")})
-    for f in fixes:
-        alerts.append({"message": f"🔧 {f}"})
-    for h in hints:
-        alerts.append({"message": f"👀 {h}"})
-    if alerts:
+    # ── Email nur bei ernsten Fällen und nur bei automatischen Läufen ──
+    # Ernst = Lauf abgebrochen ODER Kammer angehalten, die sich nicht von selbst
+    # auflöst. Alles andere steht im Bericht (data/guard_history.json).
+    serious = [h for h in holds if not h["auto_release"] and h["count"] == 1]
+    is_scheduled = os.environ.get("GITHUB_EVENT_NAME", "") == "schedule"
+    if is_scheduled and (abort or serious):
+        parts = []
+        if abort:
+            parts.append(f"⛔ Scraper-Lauf abgebrochen, nichts veröffentlicht: {abort}")
+        for h in serious:
+            parts.append(
+                f"✋ {h['name']} angehalten ({h['rule']}): {h['reason']}\n"
+                f"   online bleibt: {', '.join(h['old']) or '—'}\n"
+                f"   neu gelesen:   {', '.join(h['new']) or '—'}")
+        parts.append("Die Webseite zeigt weiter den letzten geprüften Stand. "
+                     "Zum Klären einfach im Claude-Chat des Projekts nachfragen.")
         try:
             from scraper.alert import send_alert_email
-            send_alert_email(alerts)
+            send_alert_email([{"message": "\n\n".join(parts)}])
         except Exception as e:
             print(f"   ⚠️  Alert-Email nicht möglich: {e}")
+    elif abort or holds or fixes or hints:
+        print("   ✉️  Keine Email (nur bei ernsten Fällen in automatischen Läufen)")
+
+    # ── Verlauf für spätere Nachfragen ──
+    history = _load_json(HISTORY_FILE, [])
+    history.append({
+        "zeit": datetime.now().strftime("%Y-%m-%d %H:%M"),
+        "anlass": os.environ.get("GITHUB_EVENT_NAME", "lokal"),
+        "termine": new_total, "kammern": new_chambers,
+        "abbruch": abort,
+        "angehalten": [f"{h['name']} [{h['rule']}] {h['reason']}" for h in holds],
+        "freigegeben": released, "korrigiert": fixes, "hinweise": hints,
+        "aenderungen": infos,
+    })
+    HISTORY_FILE.write_text(json.dumps(history[-60:], ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
 
     REPORT_FILE.write_text(json.dumps(report, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
 
