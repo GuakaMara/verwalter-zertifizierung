@@ -1,0 +1,713 @@
+[
+  {
+    "city": "Aachen",
+    "slug": "aachen",
+    "datei": "Aachen Germany Imperial-Cathedral-01.jpg",
+    "fx": 0.5,
+    "fy": 0.38,
+    "motiv": "Aachener Dom",
+    "farbe": 3
+  },
+  {
+    "city": "Arnsberg",
+    "slug": "arnsberg",
+    "datei": "Glockenturm (Arnsberg).jpg",
+    "fx": 0.5,
+    "fy": 0.38,
+    "motiv": "Glockenturm",
+    "farbe": 7
+  },
+  {
+    "city": "Aschaffenburg",
+    "slug": "aschaffenburg",
+    "datei": "Schloss Johannisburg FK 2012.JPG",
+    "fx": 0.5,
+    "fy": 0.38,
+    "motiv": "Schloss Johannisburg",
+    "farbe": 4
+  },
+  {
+    "city": "Augsburg",
+    "slug": "augsburg",
+    "datei": "Augsburg-Perlachturm-Rathaus-12-gje.jpg",
+    "fx": 0.5,
+    "fy": 0.38,
+    "motiv": "Rathaus und Perlachturm",
+    "farbe": 2
+  },
+  {
+    "city": "Bayreuth",
+    "slug": "bayreuth",
+    "datei": "Festspielhaus Bayreuth 2016.jpg",
+    "fx": 0.5,
+    "fy": 0.38,
+    "motiv": "Festspielhaus",
+    "farbe": 5
+  },
+  {
+    "city": "Berlin",
+    "slug": "berlin",
+    "datei": "Brandenburger Tor morgens.jpg",
+    "fx": 0.5,
+    "fy": 0.38,
+    "motiv": "Brandenburger Tor",
+    "farbe": 6
+  },
+  {
+    "city": "Bielefeld",
+    "slug": "bielefeld",
+    "datei": "Bi Sparrenburg pano.jpg",
+    "fx": 0.35,
+    "fy": 0.38,
+    "motiv": "Sparrenburg",
+    "farbe": 0
+  },
+  {
+    "city": "Bochum",
+    "slug": "bochum",
+    "datei": "Bergbaumuseum Bochum - panoramio (1).jpg",
+    "fx": 0.45,
+    "fy": 0.38,
+    "motiv": "Deutsches Bergbau-Museum",
+    "farbe": 6
+  },
+  {
+    "city": "Bonn",
+    "slug": "bonn",
+    "datei": "Altes Rathaus Bonn.jpg",
+    "fx": 0.5,
+    "fy": 0.38,
+    "motiv": "Altes Rathaus",
+    "farbe": 6
+  },
+  {
+    "city": "Braunschweig",
+    "slug": "braunschweig",
+    "datei": "Braunschweig Burg Dankwarderode 1.jpg",
+    "fx": 0.4,
+    "fy": 0.38,
+    "motiv": "Burg Dankwarderode",
+    "farbe": 5
+  },
+  {
+    "city": "Bremen",
+    "slug": "bremen",
+    "datei": "Bremen, Rathaus -- 2021 -- 6356.jpg",
+    "fx": 0.5,
+    "fy": 0.38,
+    "motiv": "Rathaus",
+    "farbe": 3
+  },
+  {
+    "city": "Chemnitz",
+    "slug": "chemnitz",
+    "datei": "Roter Turm (Chemnitz) (4).jpg",
+    "fx": 0.5,
+    "fy": 0.38,
+    "motiv": "Roter Turm",
+    "farbe": 5
+  },
+  {
+    "city": "Coburg",
+    "slug": "coburg",
+    "datei": "Veste Coburg West.jpg",
+    "fx": 0.5,
+    "fy": 0.38,
+    "motiv": "Veste Coburg",
+    "farbe": 3
+  },
+  {
+    "city": "Cottbus",
+    "slug": "cottbus",
+    "datei": "Am Spremberger Turm-Cottbus.JPG",
+    "fx": 0.5,
+    "fy": 0.38,
+    "motiv": "Spremberger Turm",
+    "farbe": 0
+  },
+  {
+    "city": "Darmstadt",
+    "slug": "darmstadt",
+    "datei": "Hochzeitsturm Darmstadt 2022.jpg",
+    "fx": 0.5,
+    "fy": 0.38,
+    "motiv": "Hochzeitsturm",
+    "farbe": 7
+  },
+  {
+    "city": "Detmold",
+    "slug": "detmold",
+    "datei": "Hermannsdenkmal 2015.jpg",
+    "fx": 0.5,
+    "fy": 0.38,
+    "motiv": "Hermannsdenkmal",
+    "farbe": 1
+  },
+  {
+    "city": "Dillenburg",
+    "slug": "dillenburg",
+    "datei": "Wilhelmsturm.jpg",
+    "fx": 0.5,
+    "fy": 0.38,
+    "motiv": "Wilhelmsturm",
+    "farbe": 3
+  },
+  {
+    "city": "Dortmund",
+    "slug": "dortmund",
+    "datei": "Dortmund-alter-markt-reinoldikirche (mb).jpg",
+    "fx": 0.35,
+    "fy": 0.38,
+    "motiv": "Reinoldikirche",
+    "farbe": 5
+  },
+  {
+    "city": "Dresden",
+    "slug": "dresden",
+    "datei": "Dresden, Frauenkirche -- 2023 -- 9387.jpg",
+    "fx": 0.5,
+    "fy": 0.38,
+    "motiv": "Frauenkirche",
+    "farbe": 4
+  },
+  {
+    "city": "Duisburg",
+    "slug": "duisburg",
+    "datei": "Duisburg, Innenhafen, Küppersmühle -- 2020 -- 2162.jpg",
+    "fx": 0.5,
+    "fy": 0.38,
+    "motiv": "Innenhafen",
+    "farbe": 6
+  },
+  {
+    "city": "Düsseldorf",
+    "slug": "duesseldorf",
+    "datei": "Düsseldorf, Rheinturm -- 2015 -- 8119.jpg",
+    "fx": 0.5,
+    "fy": 0.38,
+    "motiv": "Rheinturm",
+    "farbe": 4
+  },
+  {
+    "city": "Emden",
+    "slug": "emden",
+    "datei": "Emden, Rathaus, 2010-06 CN-01.jpg",
+    "fx": 0.5,
+    "fy": 0.38,
+    "motiv": "Rathaus",
+    "farbe": 5
+  },
+  {
+    "city": "Erfurt",
+    "slug": "erfurt",
+    "datei": "Erfurter Dom und Severikirche..2H1A4431WI.jpg",
+    "fx": 0.5,
+    "fy": 0.38,
+    "motiv": "Dom und Severikirche",
+    "farbe": 1
+  },
+  {
+    "city": "Essen",
+    "slug": "essen",
+    "datei": "Zeche Zollverein abends.jpg",
+    "fx": 0.5,
+    "fy": 0.38,
+    "motiv": "Zeche Zollverein",
+    "farbe": 5
+  },
+  {
+    "city": "Flensburg",
+    "slug": "flensburg",
+    "datei": "Nordertor im Schnee (Flensburg, Januar 2014).JPG",
+    "fx": 0.5,
+    "fy": 0.38,
+    "motiv": "Nordertor",
+    "farbe": 5
+  },
+  {
+    "city": "Frankfurt (Oder)",
+    "slug": "frankfurt-oder",
+    "datei": "FFO 04-13 Brunnenplatz.jpg",
+    "fx": 0.5,
+    "fy": 0.38,
+    "motiv": "Brunnenplatz",
+    "farbe": 1
+  },
+  {
+    "city": "Frankfurt am Main",
+    "slug": "frankfurt-am-main",
+    "datei": "Frankfurt am Main, Römer -- 2015 -- 6738.jpg",
+    "fx": 0.5,
+    "fy": 0.38,
+    "motiv": "Römer",
+    "farbe": 6
+  },
+  {
+    "city": "Freiburg",
+    "slug": "freiburg",
+    "datei": "Freiburg im Breisgau, Münster, Turm -- 2025 -- 7894.jpg",
+    "fx": 0.5,
+    "fy": 0.38,
+    "motiv": "Münster",
+    "farbe": 6
+  },
+  {
+    "city": "Fulda",
+    "slug": "fulda",
+    "datei": "Fulda Dom-20250523-RM-150207.jpg",
+    "fx": 0.5,
+    "fy": 0.38,
+    "motiv": "Dom",
+    "farbe": 7
+  },
+  {
+    "city": "Gera",
+    "slug": "gera",
+    "datei": "Gera, rathaus.JPG",
+    "fx": 0.4,
+    "fy": 0.38,
+    "motiv": "Rathaus",
+    "farbe": 4
+  },
+  {
+    "city": "Gießen",
+    "slug": "giessen",
+    "datei": "2003-10 Gießen Neues Schloss K.jpg",
+    "fx": 0.5,
+    "fy": 0.38,
+    "motiv": "Neues Schloss",
+    "farbe": 2
+  },
+  {
+    "city": "Hagen",
+    "slug": "hagen",
+    "datei": "Schloss Hohenlimburg - Deutsches Kaltwalzmuseum 05 ies.jpg",
+    "fx": 0.5,
+    "fy": 0.38,
+    "motiv": "Schloss Hohenlimburg",
+    "farbe": 3
+  },
+  {
+    "city": "Halle (Saale)",
+    "slug": "halle-saale",
+    "datei": "Halle (Saale), Marktplatz, Roter Turm, Marktkirche 20170718 001.jpg",
+    "fx": 0.5,
+    "fy": 0.38,
+    "motiv": "Roter Turm und Marktkirche",
+    "farbe": 0
+  },
+  {
+    "city": "Hamburg",
+    "slug": "hamburg",
+    "datei": "Hamburg, Rathaus -- 2023 -- 6597.jpg",
+    "fx": 0.45,
+    "fy": 0.38,
+    "motiv": "Rathaus",
+    "farbe": 6
+  },
+  {
+    "city": "Hanau",
+    "slug": "hanau",
+    "datei": "Schloss Philippsruhe (Westseite).jpg",
+    "fx": 0.5,
+    "fy": 0.38,
+    "motiv": "Schloss Philippsruhe",
+    "farbe": 1
+  },
+  {
+    "city": "Hannover",
+    "slug": "hannover",
+    "datei": "Hannover, das Neue Rathaus Dm IMG 4527 2018-07-01 14.00.jpg",
+    "fx": 0.5,
+    "fy": 0.38,
+    "motiv": "Neues Rathaus",
+    "farbe": 0
+  },
+  {
+    "city": "Heidenheim",
+    "slug": "heidenheim",
+    "datei": "Heidenheim a d Brenz, Schloss Hellenstein v NO, 1.jpeg",
+    "fx": 0.5,
+    "fy": 0.38,
+    "motiv": "Schloss Hellenstein",
+    "farbe": 2
+  },
+  {
+    "city": "Heilbronn",
+    "slug": "heilbronn",
+    "datei": "Heilbronn Kilianskirche 20050828.jpg",
+    "fx": 0.45,
+    "fy": 0.38,
+    "motiv": "Kilianskirche",
+    "farbe": 1
+  },
+  {
+    "city": "Karlsruhe",
+    "slug": "karlsruhe",
+    "datei": "Karlsruhe - Schloss von der Stadtseite.jpg",
+    "fx": 0.5,
+    "fy": 0.38,
+    "motiv": "Schloss",
+    "farbe": 7
+  },
+  {
+    "city": "Kassel",
+    "slug": "kassel",
+    "datei": "Herkules - Bergpark Wilhelmshöhe 01.jpg",
+    "fx": 0.5,
+    "fy": 0.38,
+    "motiv": "Herkules",
+    "farbe": 6
+  },
+  {
+    "city": "Kiel",
+    "slug": "kiel",
+    "datei": "Ayuntamiento, Kiel, Alemania, 2019-09-10, DD 44.jpg",
+    "fx": 0.5,
+    "fy": 0.38,
+    "motiv": "Rathaus",
+    "farbe": 3
+  },
+  {
+    "city": "Koblenz",
+    "slug": "koblenz",
+    "datei": "Koblenz, Kaiser-Wilhelm-I.-Denkmal -- 2015 -- 7637.jpg",
+    "fx": 0.5,
+    "fy": 0.38,
+    "motiv": "Deutsches Eck",
+    "farbe": 5
+  },
+  {
+    "city": "Konstanz",
+    "slug": "konstanz",
+    "datei": "Konstanz Münster Turm 03.jpg",
+    "fx": 0.5,
+    "fy": 0.38,
+    "motiv": "Münster",
+    "farbe": 0
+  },
+  {
+    "city": "Krefeld",
+    "slug": "krefeld",
+    "datei": "Krefeld, Burg Linn, 2011-04 CN-01.jpg",
+    "fx": 0.5,
+    "fy": 0.38,
+    "motiv": "Burg Linn",
+    "farbe": 3
+  },
+  {
+    "city": "Köln",
+    "slug": "koeln",
+    "datei": "Kölner Dom von Osten.jpg",
+    "fx": 0.5,
+    "fy": 0.38,
+    "motiv": "Dom",
+    "farbe": 7
+  },
+  {
+    "city": "Leipzig",
+    "slug": "leipzig",
+    "datei": "Leipzig völkerschlachtdenkmal.jpg",
+    "fx": 0.5,
+    "fy": 0.38,
+    "motiv": "Völkerschlachtdenkmal",
+    "farbe": 6
+  },
+  {
+    "city": "Limburg",
+    "slug": "limburg",
+    "datei": "Cathedral Limburg - Limburger Dom - October 26th 2013 - 03.jpg",
+    "fx": 0.5,
+    "fy": 0.38,
+    "motiv": "Dom",
+    "farbe": 2
+  },
+  {
+    "city": "Ludwigshafen",
+    "slug": "ludwigshafen",
+    "datei": "Ludwigshafen-Pfalzbau-06-2026-gje.jpg",
+    "fx": 0.5,
+    "fy": 0.38,
+    "motiv": "Pfalzbau",
+    "farbe": 1
+  },
+  {
+    "city": "Lübeck",
+    "slug": "luebeck",
+    "datei": "Holstentor in Lübeck Frontseite - Zuschnitt.jpg",
+    "fx": 0.5,
+    "fy": 0.38,
+    "motiv": "Holstentor",
+    "farbe": 4
+  },
+  {
+    "city": "Lüneburg",
+    "slug": "lueneburg",
+    "datei": "Das Rathaus in Lüneburg (2017).jpg",
+    "fx": 0.5,
+    "fy": 0.38,
+    "motiv": "Rathaus",
+    "farbe": 1
+  },
+  {
+    "city": "Magdeburg",
+    "slug": "magdeburg",
+    "datei": "Dom (Magdeburg-Altstadt).Türme.ajb.jpg",
+    "fx": 0.5,
+    "fy": 0.38,
+    "motiv": "Dom",
+    "farbe": 7
+  },
+  {
+    "city": "Mainz",
+    "slug": "mainz",
+    "datei": "Mainz Dom BW 2012-08-18 16-23-02.JPG",
+    "fx": 0.5,
+    "fy": 0.38,
+    "motiv": "Dom",
+    "farbe": 2
+  },
+  {
+    "city": "Mannheim",
+    "slug": "mannheim",
+    "datei": "2026-07-11 Wasserturm Mannheim Friedrichsplatz (Z5-1322M) by Achim Lammerts.jpg",
+    "fx": 0.5,
+    "fy": 0.38,
+    "motiv": "Wasserturm",
+    "farbe": 4
+  },
+  {
+    "city": "München",
+    "slug": "muenchen",
+    "datei": "Frauenkirche Munich March 2013.JPG",
+    "fx": 0.35,
+    "fy": 0.38,
+    "motiv": "Frauenkirche",
+    "farbe": 3
+  },
+  {
+    "city": "Münster",
+    "slug": "muenster",
+    "datei": "Münster, Prinzipalmarkt, Stadtweinhaus und Rathaus -- 2023 -- 7969-73.jpg",
+    "fx": 0.6,
+    "fy": 0.38,
+    "motiv": "Prinzipalmarkt mit Rathaus",
+    "farbe": 3
+  },
+  {
+    "city": "Neubrandenburg",
+    "slug": "neubrandenburg",
+    "datei": "Treptower Tor city gate Neubrandenburg-1.jpg",
+    "fx": 0.55,
+    "fy": 0.38,
+    "motiv": "Treptower Tor",
+    "farbe": 2
+  },
+  {
+    "city": "Nürnberg",
+    "slug": "nuernberg",
+    "datei": "Nürnberg Kaiserburg Heidenturm 01.jpg",
+    "fx": 0.5,
+    "fy": 0.38,
+    "motiv": "Kaiserburg",
+    "farbe": 2
+  },
+  {
+    "city": "Offenbach",
+    "slug": "offenbach",
+    "datei": "Offenbach Isenburger Schloss c.jpg",
+    "fx": 0.5,
+    "fy": 0.38,
+    "motiv": "Isenburger Schloss",
+    "farbe": 1
+  },
+  {
+    "city": "Oldenburg",
+    "slug": "oldenburg",
+    "datei": "Oldenburger Schloss 20141230.jpg",
+    "fx": 0.5,
+    "fy": 0.38,
+    "motiv": "Schloss",
+    "farbe": 4
+  },
+  {
+    "city": "Osnabrück",
+    "slug": "osnabrueck",
+    "datei": "Rathaus Osnabrück.jpg",
+    "fx": 0.5,
+    "fy": 0.38,
+    "motiv": "Rathaus",
+    "farbe": 4
+  },
+  {
+    "city": "Passau",
+    "slug": "passau",
+    "datei": "20230214 St. Stephen's Cathedral Passau 05.jpg",
+    "fx": 0.5,
+    "fy": 0.38,
+    "motiv": "Dom St. Stephan",
+    "farbe": 5
+  },
+  {
+    "city": "Pforzheim",
+    "slug": "pforzheim",
+    "datei": "St Michael Pforzheim Fassade.jpg",
+    "fx": 0.4,
+    "fy": 0.38,
+    "motiv": "Schlosskirche St. Michael",
+    "farbe": 7
+  },
+  {
+    "city": "Potsdam",
+    "slug": "potsdam",
+    "datei": "Schloss Sanssouci November 2013.jpg",
+    "fx": 0.5,
+    "fy": 0.38,
+    "motiv": "Schloss Sanssouci",
+    "farbe": 7
+  },
+  {
+    "city": "Regensburg",
+    "slug": "regensburg",
+    "datei": "Regensburg Cathedral and Stone Bridge, Germany, 20250430 1809 8235.jpg",
+    "fx": 0.65,
+    "fy": 0.38,
+    "motiv": "Dom und Steinerne Brücke",
+    "farbe": 2
+  },
+  {
+    "city": "Reutlingen",
+    "slug": "reutlingen",
+    "datei": "Marienkirche Reutlingen.jpg",
+    "fx": 0.5,
+    "fy": 0.38,
+    "motiv": "Marienkirche",
+    "farbe": 1
+  },
+  {
+    "city": "Rostock",
+    "slug": "rostock",
+    "datei": "Rostock, Rathaus -- 2024 -- 5457.jpg",
+    "fx": 0.5,
+    "fy": 0.38,
+    "motiv": "Rathaus",
+    "farbe": 4
+  },
+  {
+    "city": "Saarbrücken",
+    "slug": "saarbruecken",
+    "datei": "Ludwigskirche Saarbrücken - 03.jpg",
+    "fx": 0.5,
+    "fy": 0.38,
+    "motiv": "Ludwigskirche",
+    "farbe": 0
+  },
+  {
+    "city": "Schwerin",
+    "slug": "schwerin",
+    "datei": "Schweriner Schloss seen from Graf-Schack-Allee.jpg",
+    "fx": 0.5,
+    "fy": 0.38,
+    "motiv": "Schloss",
+    "farbe": 1
+  },
+  {
+    "city": "Siegen",
+    "slug": "siegen",
+    "datei": "Siegen Oberes Schloss Ost.jpg",
+    "fx": 0.45,
+    "fy": 0.38,
+    "motiv": "Oberes Schloss",
+    "farbe": 0
+  },
+  {
+    "city": "Stade",
+    "slug": "stade",
+    "datei": "Museum Schwedenspeicher in Stade (2021).jpg",
+    "fx": 0.45,
+    "fy": 0.38,
+    "motiv": "Schwedenspeicher",
+    "farbe": 0
+  },
+  {
+    "city": "Stuttgart",
+    "slug": "stuttgart",
+    "datei": "Neues Schloss Schlossplatzspringbrunnen Jubiläumssäule Schlossplatz Stuttgart 2015 02.jpg",
+    "fx": 0.5,
+    "fy": 0.38,
+    "motiv": "Neues Schloss",
+    "farbe": 0
+  },
+  {
+    "city": "Suhl",
+    "slug": "suhl",
+    "datei": "Thuringia Suhl asv2020-07 img02 Arms Museum.jpg",
+    "fx": 0.4,
+    "fy": 0.38,
+    "motiv": "Waffenmuseum",
+    "farbe": 2
+  },
+  {
+    "city": "Trier",
+    "slug": "trier",
+    "datei": "Germany Rhineland-Palatinate Trier Porta Nigra seen from ENE.jpg",
+    "fx": 0.5,
+    "fy": 0.38,
+    "motiv": "Porta Nigra",
+    "farbe": 7
+  },
+  {
+    "city": "Ulm",
+    "slug": "ulm",
+    "datei": "Ulm Münster Westturm 01.jpg",
+    "fx": 0.5,
+    "fy": 0.38,
+    "motiv": "Münster",
+    "farbe": 2
+  },
+  {
+    "city": "Villingen-Schwenningen",
+    "slug": "villingen-schwenningen",
+    "datei": "VS - Villingen - Münster Unser Lieben Frau3.jpg",
+    "fx": 0.5,
+    "fy": 0.38,
+    "motiv": "Villinger Münster",
+    "farbe": 3
+  },
+  {
+    "city": "Weingarten",
+    "slug": "weingarten",
+    "datei": "Fassade (Basilika St. Martin (Weingarten)).jpg",
+    "fx": 0.5,
+    "fy": 0.38,
+    "motiv": "Basilika St. Martin",
+    "farbe": 4
+  },
+  {
+    "city": "Wiesbaden",
+    "slug": "wiesbaden",
+    "datei": "Kurhaus(Wiesbaden).jpg",
+    "fx": 0.5,
+    "fy": 0.38,
+    "motiv": "Kurhaus",
+    "farbe": 0
+  },
+  {
+    "city": "Wuppertal",
+    "slug": "wuppertal",
+    "datei": "Wuppertal Friedrich-Ebert-Str 0083.jpg",
+    "fx": 0.5,
+    "fy": 0.38,
+    "motiv": "Schwebebahn",
+    "farbe": 5
+  },
+  {
+    "city": "Würzburg",
+    "slug": "wuerzburg",
+    "datei": "Festung Marienberg, 7.jpg",
+    "fx": 0.5,
+    "fy": 0.38,
+    "motiv": "Festung Marienberg",
+    "farbe": 6
+  }
+]
