@@ -396,8 +396,9 @@ def update_bundle(new_articles_js: list[str]):
     new_array = "const gu=[" + ",".join(all_articles) + "];"
     content = content[:match.start()] + new_array + content[match.end():]
 
-    # useState aktualisieren: immer alle Artikel zeigen (bis 8)
-    display_count = min(len(all_articles), 8)
+    # useState aktualisieren: anfangs bis zu 5 Artikel zeigen (rechte Spalte neben den Terminen),
+    # der Rest über "Alle Artikel anzeigen"
+    display_count = min(len(all_articles), 5)
     content = re.sub(
         r'\[D,T\]=pe\.useState\(\d+\)',
         f'[D,T]=pe.useState({display_count})',

@@ -35,10 +35,13 @@
     .nav-btn{padding:6px 14px;font-size:14px;background:none;border:none;color:#475569;cursor:pointer;border-radius:6px;font-family:inherit;font-weight:500;transition:background 0.15s;}
     .nav-btn:hover{background:#f1f5f9;}
     .nav-btn.active{background:#f1f5f9;}
+    .nav-btn.nav-app{display:inline-flex;align-items:center;gap:8px;padding:6px 13px 6px 7px;margin-left:6px;background:#0f2b4c;color:#fff;font-weight:600;border-radius:8px;}
+    .nav-btn.nav-app::before{content:"";width:20px;height:20px;border-radius:5px;background:url(/assets/app/icon-192.webp) center/cover;flex-shrink:0;}
+    .nav-btn.nav-app:hover{background:#17406d;}
     .nav-label-full{display:inline;}
     .nav-label-short{display:none;}
     @media(max-width:640px){.nav-logo{display:none !important;}}
-    @media(max-width:400px){.nav-label-full{display:none;}.nav-label-short{display:inline;}.nav-btn{padding:4px 10px;font-size:13px;}}
+    @media(max-width:520px){.nav-label-full{display:none;}.nav-label-short{display:inline;}.nav-btn{padding:5px 10px;font-size:13.5px;}.nav-btn.nav-app{padding:5px 11px 5px 6px;gap:6px;margin-left:4px;}.nav-btn.nav-app::before{width:18px;height:18px;}.nav-inner{padding:0 14px;}}
 
     /* Hero – identical to homepage */
     .hero{background:linear-gradient(135deg,#0c1f38 0%,#142e52 40%,#1a3f6b 100%);position:relative;overflow:hidden;}
@@ -93,13 +96,14 @@
     .app-icon{width:72px;height:72px;border-radius:18px;flex-shrink:0;overflow:hidden;}
     .app-icon img{width:100%;height:100%;object-fit:cover;}
     .app-info{flex:1;min-width:240px;}
-    .app-label{font-size:12px;color:#60a5fa;font-weight:700;text-transform:uppercase;letter-spacing:1px;margin-bottom:6px;}
+    .app-label{font-size:13.5px;color:#93c5fd;font-weight:600;margin-bottom:4px;}
     .app-info h3{font-family:'Playfair Display',serif;color:#fff;font-size:22px;font-weight:700;margin-bottom:8px;}
-    .app-info p{color:#94a3b8;font-size:15px;line-height:1.6;margin-bottom:16px;}
+    .app-info p{color:#cbd5e1;font-size:15.5px;line-height:1.6;margin-bottom:16px;}
     .app-btns{display:flex;gap:12px;align-items:center;flex-wrap:wrap;}
     .app-btn{display:inline-flex;align-items:center;gap:8px;padding:10px 20px;background:#fff;color:#0f172a;border-radius:10px;font-size:14px;font-weight:700;text-decoration:none;transition:background 0.15s;}
     .app-btn:hover{background:#f1f5f9;}
-    .app-android{font-size:13px;color:#64748b;}
+    .app-android{font-size:14.5px;color:#cbd5e1;text-decoration:underline;text-underline-offset:3px;}
+    .app-android:hover{color:#fff;}
 
     /* CTA */
     .cta-center{text-align:center;margin:32px 0;}
@@ -134,7 +138,7 @@
       <button onclick="location.href='/#news'" class="nav-btn"><span class="nav-label-full">Aktuelles</span><span class="nav-label-short">News</span></button>
       <button onclick="location.href='/#termine'" class="nav-btn"><span class="nav-label-full">Prüfungstermine</span><span class="nav-label-short">Termine</span></button>
       <button class="nav-btn active"><span class="nav-label-full">Ratgeber</span><span class="nav-label-short">Ratgeber</span></button>
-      <button onclick="location.href='/app.html'" class="nav-btn"><span class="nav-label-full">Prüfungstrainer</span><span class="nav-label-short">App</span></button>
+      <button onclick="location.href='/app.html'" class="nav-btn nav-app"><span class="nav-label-full">Prüfungstrainer</span><span class="nav-label-short">App</span></button>
     </div>
   </div>
 </nav>
@@ -331,14 +335,14 @@
 <!-- App Promo – identical to homepage -->
 <section class="app-promo">
   <div class="app-promo-inner">
-    <div class="app-icon"><img src="/assets/icon.png" alt="WEG Verwalter Prüfungstrainer App"></div>
+    <div class="app-icon"><img src="/assets/app/icon-192.webp" width="72" height="72" alt="WEG Verwalter Prüfungstrainer" loading="lazy"></div>
     <div class="app-info">
-      <div class="app-label">Prüfungsvorbereitung</div>
+      <div class="app-label">Zur Vorbereitung</div>
       <h3>WEG Verwalter Prüfungstrainer</h3>
-      <p>700+ Übungsfragen &middot; Prüfungssimulation mit Timer &middot; 8 Themengebiete &middot; Ausführliche Erklärungen &middot; Offline nutzbar</p>
+      <p>Über 850 Übungsfragen im Format der IHK-Prüfung, eine Simulation mit 50 Fragen in 90 Minuten und zu jeder Antwort eine Erklärung. 10 Fragen täglich kostenlos.</p>
       <div class="app-btns">
-        <a class="app-btn" href="https://apps.apple.com/app/id6759011975" target="_blank" rel="noopener">🍎 Im App Store laden</a>
-        <span class="app-android">🤖 Android: Bald verfügbar</span>
+        <a class="app-btn" href="/app.html">App ansehen</a>
+        <a class="app-android" href="https://apps.apple.com/app/id6759011975" target="_blank" rel="noopener">Im App Store laden</a>
       </div>
     </div>
   </div>
@@ -393,7 +397,7 @@
     <div class="footer-col">
       <div class="footer-col-title">App</div>
       <a href="https://apps.apple.com/app/id6759011975">iOS: Im App Store</a>
-      <span style="font-size:13px;color:#94a3b8;">Android: Bald verfügbar</span>
+      <span style="font-size:13px;color:#94a3b8;">Android: in Planung</span>
     </div>
   </div>
   <div class="footer-bottom">
