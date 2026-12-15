@@ -96,6 +96,16 @@
   #root>div>header>div:last-child{padding-top:26px!important;padding-bottom:22px!important}
   #root .hero-app-hinweis{margin-top:14px;font-size:14.5px}
 }
+/* Kleine Handys: Überschrift auf zwei Zeilen halten, damit der erste Termin früher sichtbar ist */
+@media(max-width:430px){
+  #root>div>header h1{font-size:26px!important;margin-bottom:12px!important}
+  #root>div>header h1 span{font-size:28px!important}
+  #root>div>header p{font-size:16px!important;margin-bottom:20px!important}
+}
+@media(max-width:350px){
+  #root>div>header h1{font-size:23px!important}
+  #root>div>header h1 span{font-size:24.5px!important}
+}
 @media(min-width:1100px){
   #root>div{display:grid;grid-template-columns:minmax(24px,1fr) minmax(0,636px) minmax(0,356px) minmax(24px,1fr);grid-template-rows:auto auto auto 1fr auto;column-gap:28px;align-items:start}
   #root>div>nav,#root>div>header,#root>div>footer{grid-column:1/-1}
