@@ -46,6 +46,10 @@ jobs:
         env:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
           PEXELS_API_KEY: ${{ secrets.PEXELS_API_KEY }}
+
+      - name: Statische Seiten erzeugen (vergangene Termine fallen täglich heraus, neue Artikel kommen dazu)
+        run: python3 scripts/build_static.py || echo "$(date -u +%FT%TZ) build_static im News-Lauf fehlgeschlagen" >> data/static_fehler.log
+
       - name: Änderungen committen und deployen
         run: |
           DATUM=$(date +%d.%m.%Y)

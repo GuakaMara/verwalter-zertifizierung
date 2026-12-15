@@ -1,0 +1,10 @@
+Playfair Display und Source Sans 3 stehen unter der SIL Open Font License 1.1.
+Die Lizenztexte liegen in diesem Ordner: OFL-Playfair-Display.txt und OFL-Source-Sans-3.txt.
+
+Playfair Display: Copyright 2017 The Playfair Display Project Authors
+(https://github.com/clauseggers/Playfair-Display)
+Source Sans 3: Copyright 2010-2022 Adobe (http://www.adobe.com/),
+with Reserved Font Name "Source"
+
+Die Dateien liegen hier, damit die Seiten keine Schriften von fremden Servern
+nachladen müssen.

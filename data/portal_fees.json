@@ -1,0 +1,197 @@
+{
+  "timestamp": "2026-12-15T12:00:00",
+  "chambers": {
+    "ihk-berlin": {
+      "slug": "berlin",
+      "fee": 360,
+      "shown": true,
+      "variant": "WEG Vollprüfung",
+      "kuerzel": "WEG_VP",
+      "fetched": "15.12.2026"
+    },
+    "ihk-bielefeld": {
+      "slug": "bielefeld",
+      "fee": 290,
+      "shown": false,
+      "variant": "WEG Vollprüfung",
+      "kuerzel": "WEG_VP",
+      "fetched": "15.12.2026"
+    },
+    "ihk-braunschweig": {
+      "slug": "braunschweig",
+      "fee": 245,
+      "shown": true,
+      "variant": "WEG Vollprüfung",
+      "kuerzel": "WEG_VP",
+      "fetched": "15.12.2026"
+    },
+    "ihk-bremen": {
+      "slug": "bremen",
+      "fee": 332,
+      "shown": true,
+      "variant": "WEG Vollprüfung",
+      "kuerzel": "WEG_VP",
+      "fetched": "15.12.2026"
+    },
+    "ihk-dresden": {
+      "slug": "dresden",
+      "fee": 290,
+      "shown": true,
+      "variant": "WEG Vollprüfung",
+      "kuerzel": "WEG_VP",
+      "fetched": "15.12.2026"
+    },
+    "ihk-duesseldorf": {
+      "slug": "dusseldorf",
+      "fee": 224,
+      "shown": true,
+      "variant": "WEG Vollprüfung",
+      "kuerzel": "WEG_VP",
+      "fetched": "15.12.2026"
+    },
+    "ihk-frankfurt": {
+      "slug": "frankfurt-am-main",
+      "fee": 305,
+      "shown": true,
+      "variant": "WEG Vollprüfung",
+      "kuerzel": "WEG_VP",
+      "fetched": "15.12.2026"
+    },
+    "ihk-freiburg": {
+      "slug": "sudlicher-oberrhein",
+      "fee": 250,
+      "shown": true,
+      "variant": "WEG_S",
+      "kuerzel": "WEG_S",
+      "fetched": "15.12.2026"
+    },
+    "ihk-gera": {
+      "slug": "gera",
+      "fee": 237,
+      "shown": true,
+      "variant": "WEG Vollprüfung",
+      "kuerzel": "WEG_VP",
+      "fetched": "15.12.2026"
+    },
+    "ihk-giessen": {
+      "slug": "giessen-friedberg",
+      "fee": 285,
+      "shown": false,
+      "variant": "WEG Vollprüfung",
+      "kuerzel": "WEG_VP",
+      "fetched": "15.12.2026"
+    },
+    "ihk-hamburg": {
+      "slug": "hamburg",
+      "fee": 300,
+      "shown": true,
+      "variant": "WEG Vollprüfung",
+      "kuerzel": "WEG_VP",
+      "fetched": "15.12.2026"
+    },
+    "ihk-hannover": {
+      "slug": "hannover",
+      "fee": 343,
+      "shown": true,
+      "variant": "WEG Vollprüfung",
+      "kuerzel": "WEG_VP",
+      "fetched": "15.12.2026"
+    },
+    "ihk-heilbronn": {
+      "slug": "heilbronn-franken",
+      "fee": 200,
+      "shown": true,
+      "variant": "WEG Vollprüfung",
+      "kuerzel": "WEG_VP",
+      "fetched": "15.12.2026"
+    },
+    "ihk-karlsruhe": {
+      "slug": "karlsruhe",
+      "fee": 240,
+      "shown": true,
+      "variant": "WEG Vollprüfung",
+      "kuerzel": "WEG_VP",
+      "fetched": "15.12.2026"
+    },
+    "ihk-kassel": {
+      "slug": "kassel-marburg",
+      "fee": 246,
+      "shown": false,
+      "variant": "WEG Vollprüfung",
+      "kuerzel": "WEG_VP",
+      "fetched": "15.12.2026"
+    },
+    "ihk-kiel": {
+      "slug": "kiel",
+      "fee": 250,
+      "shown": true,
+      "variant": "WEG Vollprüfung",
+      "kuerzel": "WEG_VP",
+      "fetched": "15.12.2026"
+    },
+    "ihk-koblenz": {
+      "slug": "koblenz",
+      "fee": 242,
+      "shown": true,
+      "variant": "WEG Vollprüfung",
+      "kuerzel": "WEG_VP",
+      "fetched": "15.12.2026"
+    },
+    "ihk-leipzig": {
+      "slug": "leipzig",
+      "fee": 316,
+      "shown": true,
+      "variant": "WEG Vollprüfung",
+      "kuerzel": "WEG_VP",
+      "fetched": "15.12.2026"
+    },
+    "ihk-magdeburg": {
+      "slug": "magdeburg",
+      "fee": 370,
+      "shown": true,
+      "variant": "WEG Vollprüfung",
+      "kuerzel": "WEG_VP",
+      "fetched": "15.12.2026"
+    },
+    "ihk-muenchen": {
+      "slug": "munchen",
+      "fee": 400,
+      "shown": true,
+      "variant": "WEG Vollprüfung",
+      "kuerzel": "WEG_VP",
+      "fetched": "15.12.2026"
+    },
+    "ihk-neubrandenburg": {
+      "slug": "neubrandenburg",
+      "fee": 319,
+      "shown": true,
+      "variant": "WEG Vollprüfung",
+      "kuerzel": "WEG_VP",
+      "fetched": "15.12.2026"
+    },
+    "ihk-regensburg": {
+      "slug": "regensburg",
+      "fee": 320,
+      "shown": true,
+      "variant": "WEG Vollprüfung",
+      "kuerzel": "WEG_VP",
+      "fetched": "15.12.2026"
+    },
+    "ihk-stade": {
+      "slug": "elbe-weser",
+      "fee": 275,
+      "shown": true,
+      "variant": "WEG Vollprüfung",
+      "kuerzel": "WEG_VP",
+      "fetched": "15.12.2026"
+    },
+    "ihk-stuttgart": {
+      "slug": "region-stuttgart",
+      "fee": 250,
+      "shown": true,
+      "variant": "WEG Vollprüfung",
+      "kuerzel": "WEG_VP",
+      "fetched": "15.12.2026"
+    }
+  }
+}

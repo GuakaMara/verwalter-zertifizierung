@@ -10,6 +10,7 @@
 #
 # scraper: eigene Dateien unter data/ auf den neuen Stand legen und das Bundle neu bauen.
 #          So bleiben fremde Änderungen im selben Bundle (z. B. neue News) erhalten.
+#          Die erzeugten Seiten (Startseite, termine/, Sitemap) werden danach ebenfalls neu gebaut.
 # news:    Rebase. Kollidiert er, wird dieser Lauf verworfen; die Artikel stehen dann noch
 #          nicht in news_seen.json und werden vom nächsten Lauf erneut gefunden.
 set -uo pipefail
@@ -27,14 +28,28 @@ esac
 git config user.name "github-actions[bot]"
 git config user.email "github-actions[bot]@users.noreply.github.com"
 
+# Erzeugte Seiten (scripts/build_static.py): Startseite, Kammerseiten, Ratgeber, Sitemap
+STATIC_PATHS="index.html sitemap.xml termine pruefung.html"
+
 stage() {
   if [ "$MODE" = "scraper" ]; then
     git add data/ assets/
   else
     git add assets/
-    for f in data/news_seen.json data/news_images_done.json; do
+    for f in data/news_seen.json data/news_images_done.json data/static_meta.json data/static_fehler.log; do
       if [ -e "$f" ]; then git add "$f"; fi
     done
+  fi
+  for f in $STATIC_PATHS; do
+    if [ -e "$f" ]; then git add -A "$f"; fi
+  done
+  return 0
+}
+
+# Erzeugte Seiten auf dem aktuellen Stand neu bauen. Ein Fehler hält die Veröffentlichung nicht auf.
+rebuild_static() {
+  if [ -f scripts/build_static.py ]; then
+    python3 scripts/build_static.py || echo "$(date -u +%FT%TZ) build_static nach Abgleich fehlgeschlagen" >> data/static_fehler.log
   fi
   return 0
 }
@@ -85,6 +100,7 @@ while [ "$TRY" -le "$MAX_TRIES" ]; do
       echo "❌ Bundle konnte auf dem neuen Stand nicht gebaut werden"
       exit 1
     fi
+    rebuild_static
     stage
     if git diff --cached --quiet; then
       echo "ℹ️  Nach dem Abgleich keine Änderungen mehr — fertig"
@@ -99,6 +115,15 @@ while [ "$TRY" -le "$MAX_TRIES" ]; do
       git rebase --abort 2>/dev/null || true
       echo "⚠️  Konflikt mit dem neuen Stand. Dieser News-Lauf wird verworfen, der nächste holt die Artikel nach."
       exit 0
+    fi
+    # Die erzeugten Seiten gehören zum neuen Stand: neu bauen und in denselben Commit legen
+    rebuild_static
+    stage
+    if ! git diff --cached --quiet; then
+      if ! git commit -q --amend --no-edit; then
+        echo "❌ Commit fehlgeschlagen"
+        exit 1
+      fi
     fi
   fi
 done

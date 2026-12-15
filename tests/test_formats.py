@@ -19,6 +19,8 @@ sys.path.insert(0, str(ROOT / "scripts"))
 
 from scraper import parser_a, parser_c  # noqa: E402
 import guard  # noqa: E402
+import build_bundle  # noqa: E402
+import portal_fees  # noqa: E402
 
 # Die Beispiele stammen aus 2026/2027: gültige Jahre für den Test festnageln.
 YEARS = {"2026", "2027"}
@@ -226,6 +228,83 @@ check("Gegenprobe: Portal bestätigt Webseite", cc(["27.01.2027", "31.03.2027"],
 check("Gegenprobe: Webseite eine Woche daneben", cc(["03.02.2027", "07.04.2027"], ["31.03.2027"])[0], "ABWEICHUNG")
 check("Gegenprobe: Portal-Termin fehlt auf der Webseite, wird ergänzt", cc(["27.01.2027"], ["02.06.2027"]),
       (None, ["02.06.2027", "27.01.2027"]))
+
+# ───────────────────────── Gebühren ─────────────────────────
+def fees(html):
+    r = parser_a.parse("<html><body>" + html + "</body></html>", "test")
+    return sorted(build_bundle.fee_candidates(r.fees))
+
+check("Gebühr lesen: '166,- Euro' (Hagen)", fees("<p>beträgt die Gebühr für die Prüfung aktuell 166,- Euro.</p>"), [166.0])
+check("Gebühr lesen: '248,- Prüfungsgebühr' ohne Währung (Bonn)", fees(
+    "<table><tr><td>248,-</td><td>Prüfungsgebühr</td></tr><tr><td>181,-</td><td>Rücktrittsgebühr</td></tr></table>"),
+    [181.0, 248.0])
+check("Gebühr lesen: Lehrgangspreis '1.850€' wird nicht zu 850 (Gießen)", fees(
+    "<p>Vorbereitungskurs 1.850€. Die Prüfungsgebühr beträgt 285,00 Euro, Wiederholung 200,00 Euro.</p>"),
+    [200.0, 285.0])
+
+check("Betrag: Dezimalpunkt aus dem Portal", build_bundle.parse_amount("332.00 €"), 332.0)
+check("Betrag: Dezimalkomma", build_bundle.parse_amount("369,50 €"), 369.5)
+check("Betrag: Tausenderpunkt", build_bundle.parse_amount("1.850 €"), 1850.0)
+check("Betrag: ganze Zahl", build_bundle.parse_amount("224 €"), 224.0)
+check("Betrag: leer", build_bundle.parse_amount(""), None)
+
+
+def fee(reg=None, page=None, portal=None):
+    return build_bundle.resolve_fee(reg or {}, page or [], portal)[:2]
+
+VER = lambda a: {"fee_verified": {"amount": a, "checked": "15.12.2026", "source": "Test"}}
+check("Gebühr: Portal schlägt veralteten Seitentext (Hannover 343 statt 317)",
+      fee(page=["317 €", "173 €"], portal={"fee": 343, "shown": True}), (343, "portal"))
+check("Gebühr: geprüfter Betrag, Seite nennt keine Beträge", fee(VER(270)), (270, "geprueft"))
+check("Gebühr: geprüfter Betrag, Seite bestätigt ihn", fee(VER(310), ["310,00 €", "60 €"]), (310, "geprueft"))
+check("Gebühr: geprüfter Betrag mit Cent", fee(VER(369.5), ["369,50 €"]), (369.5, "geprueft"))
+check("Gebühr: Seite zeigt inzwischen andere Beträge → lieber keine Angabe",
+      fee(VER(310), ["325,00 €", "60 €"]), (None, "unbekannt"))
+check("Gebühr: verborgener Portal-Betrag nur, wenn die Seite ihn bestätigt",
+      fee(VER(246), ["260,00 €"], {"fee": 260, "shown": False}), (260, "portal_verborgen"))
+check("Gebühr: verborgener Portal-Betrag, dem die Seite widerspricht",
+      fee(page=["246,00 €"], portal={"fee": 190, "shown": False}), (None, "unbekannt"))
+check("Gebühr: keine Quelle → kein Betrag (kein Standardwert)", fee(page=["850 €", "200 €"]), (None, "unbekannt"))
+
+
+def pv(*rows):
+    return portal_fees.pick_full_exam([{"kuerzel": k, "name": n, "gebuehr": g, "anzeigen": a} for k, n, g, a in rows])
+
+check("Portal: Vollprüfung neben Wiederholung",
+      pv(("WEG_VP", "WEG Vollprüfung", 343, True), ("WEG_WDH", "WEG Wiederholungsprüfung", 260, True)),
+      {"fee": 343, "shown": True, "variant": "WEG Vollprüfung", "kuerzel": "WEG_VP"})
+check("Portal Freiburg: WEG_S ist die Gesamtprüfung, WEG_M nur mündlich",
+      pv(("WEG_S", "WEG_S", 250, True), ("WEG_M", "WEG_M", 170, True), ("WEG_S_WDH", "WEG_S_WDH", 250, True))["kuerzel"], "WEG_S")
+check("Portal Magdeburg: teurere Wiederholungsvariante zählt nicht",
+      pv(("WEG_VP", "WEG Vollprüfung", 370, True), ("WEG_WDH_schriftlich", "WEG Wiederholungsprüfung (schriftlich + mündlich)", 277.5, True))["fee"], 370)
+check("Portal Dresden: Betrag gilt als angezeigt, wenn eine Vollprüfungs-Variante ihn zeigt",
+      pv(("WEG_VP", "WEG Vollprüfung", 290, False), ("WEG_VP_1t", "WEG Vollprüfung", 290, True))["shown"], True)
+check("Portal Bielefeld: Betrag hinterlegt, aber nicht angezeigt",
+      pv(("WEG_VP", "WEG Vollprüfung", 290, False), ("WEG_WDH", "WEG Wiederholungsprüfung", 170, False))["shown"], False)
+check("Portal: Betrag 0 ist keine Gebühr", pv(("WEG_VP", "WEG Vollprüfung", 0, False)), None)
+check("Portal: alter Stand bleibt, wenn der Abruf für eine Kammer scheitert",
+      portal_fees.merge({"chambers": {"ihk-x": {"slug": "x", "fee": 300, "shown": True, "fetched": "01.12.2026"}}},
+                        {"ihk-x": ("x", None)}, "15.12.2026")[0]["ihk-x"]["fetched"], "01.12.2026")
+
+# Verweise: Ketten bis zur prüfenden Kammer
+REG = [
+    {"id": "ihk-a", "name": "IHK A", "city": "A", "state": "X", "lat": 1, "lon": 1, "availability": "refers_to", "refers_to": "ihk-b"},
+    {"id": "ihk-b", "name": "IHK B", "city": "B", "state": "X", "lat": 2, "lon": 2, "availability": "refers_to", "refers_to": "ihk-c"},
+    {"id": "ihk-c", "name": "IHK C", "city": "C", "state": "X", "lat": 3, "lon": 3, "availability": "online",
+     "fee_verified": {"amount": 250, "checked": "15.12.2026", "source": "Test"}},
+    {"id": "ihk-d", "name": "IHK D", "city": "D", "state": "X", "lat": 4, "lon": 4, "availability": "refers_to", "refers_to": "ihk-e"},
+    {"id": "ihk-e", "name": "IHK E", "city": "E", "state": "X", "lat": 5, "lon": 5, "availability": "refers_to", "refers_to": "ihk-d"},
+    {"id": "ihk-f", "name": "IHK F", "city": "F", "state": "X", "lat": 6, "lon": 6, "availability": "online"},
+]
+DATA = [{"id": "ihk-c", "name": "IHK C", "exam_events": [{"schriftlich": "01.01.2099", "muendlich": "08.01.2099"}], "fees": ["250 €"]},
+        {"id": "ihk-f", "name": "IHK F", "exam_events": [{"schriftlich": "02.01.2099"}], "fees": ["850 €"]}]
+ENT = build_bundle.build_entries(DATA, REG, portal_fees={})
+check("Verweiskette A → B → C: beide zeigen auf die prüfende Kammer C, unabhängig von der Reihenfolge",
+      sorted((e["_ihk_id"], e.get("via")) for e in ENT if e["_ihk_id"] in ("ihk-a", "ihk-b")),
+      [("ihk-a", "IHK C"), ("ihk-b", "IHK C")])
+check("Verweis im Kreis (D ↔ E) erzeugt keine Einträge", [e for e in ENT if e["_ihk_id"] in ("ihk-d", "ihk-e")], [])
+check("Kammer ohne verlässliche Gebühr bekommt keinen Betrag", [e["fee"] for e in ENT if e["_ihk_id"] == "ihk-f"], [None])
+check("JS-Ausgabe: fehlende Gebühr wird null", "fee:null" in build_bundle.entry_to_js([e for e in ENT if e["_ihk_id"] == "ihk-f"][0]), True)
 
 print()
 if FAILED:

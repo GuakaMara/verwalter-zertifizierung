@@ -1,0 +1,491 @@
+{
+  "stand": "Dezember 2026",
+  "bereiche": [
+    {
+      "id": "immo",
+      "name": "Grundlagen der Immobilienwirtschaft",
+      "echt": 5
+    },
+    {
+      "id": "recht",
+      "name": "Rechtliche Grundlagen",
+      "echt": 25
+    },
+    {
+      "id": "kauf",
+      "name": "Kaufmännische Grundlagen",
+      "echt": 9
+    },
+    {
+      "id": "technik",
+      "name": "Technische Grundlagen",
+      "echt": 11
+    }
+  ],
+  "fragen": [
+    {
+      "bereich": "immo",
+      "frage": "Welche Bauzeichnung zeigt ein Gebäude senkrecht aufgeschnitten, sodass Geschosshöhen und Deckenaufbauten zu erkennen sind?",
+      "antworten": [
+        [
+          "Ansicht",
+          false
+        ],
+        [
+          "Grundriss",
+          false
+        ],
+        [
+          "Lageplan",
+          false
+        ],
+        [
+          "Schnitt",
+          true
+        ]
+      ],
+      "erklaerung": "Der Schnitt zeigt das Gebäude senkrecht aufgeschnitten. Daraus lassen sich Geschosshöhen, Deckenstärken und der Verlauf der Treppen ablesen. Der Grundriss ist ein waagerechter Schnitt durch ein Geschoss, die Ansicht zeigt die Fassade von außen, der Lageplan die Lage des Gebäudes auf dem Grundstück."
+    },
+    {
+      "bereich": "immo",
+      "frage": "Ein Fußgänger stürzt auf dem vereisten, nicht gestreuten Zugangsweg der Wohnanlage und verlangt Schmerzensgeld von der Gemeinschaft der Wohnungseigentümer. Welche Versicherung ist für solche Ansprüche gedacht?",
+      "antworten": [
+        [
+          "Haus- und Grundbesitzerhaftpflichtversicherung",
+          true
+        ],
+        [
+          "Hausratversicherung",
+          false
+        ],
+        [
+          "Vermögensschadenhaftpflichtversicherung des Verwalters",
+          false
+        ],
+        [
+          "Wohngebäudeversicherung",
+          false
+        ]
+      ],
+      "erklaerung": "Die Haus- und Grundbesitzerhaftpflichtversicherung deckt Schadensersatzansprüche Dritter, die aus dem Zustand von Grundstück und Gebäude entstehen, etwa bei verletzter Räum- und Streupflicht. Nach § 19 Abs. 2 Nr. 3 WEG gehört sie zur ordnungsmäßigen Verwaltung, ebenso wie die Versicherung des gemeinschaftlichen Eigentums zum Neuwert. Die Wohngebäudeversicherung ersetzt dagegen Schäden am Gebäude selbst, zum Beispiel durch Feuer, Leitungswasser oder Sturm."
+    },
+    {
+      "bereich": "recht",
+      "frage": "Eine Wohnanlage wurde gerade in Wohnungseigentum aufgeteilt. Für wie lange darf der erste Verwalter höchstens bestellt werden?",
+      "antworten": [
+        [
+          "ein Jahr",
+          false
+        ],
+        [
+          "drei Jahre",
+          true
+        ],
+        [
+          "fünf Jahre",
+          false
+        ],
+        [
+          "unbefristet",
+          false
+        ]
+      ],
+      "erklaerung": "§ 26 Abs. 2 Satz 1 WEG: Die Bestellung ist auf höchstens fünf Jahre möglich, bei der ersten Bestellung nach der Begründung von Wohnungseigentum aber nur auf höchstens drei Jahre. Eine Wiederbestellung ist zulässig. Sie braucht einen neuen Beschluss, der frühestens ein Jahr vor Ablauf der Bestellungszeit gefasst werden kann."
+    },
+    {
+      "bereich": "recht",
+      "frage": "Die Wohnungseigentümer berufen den Verwalter in der Versammlung ab. Wann endet der Verwaltervertrag spätestens?",
+      "antworten": [
+        [
+          "einen Monat nach der Abberufung",
+          false
+        ],
+        [
+          "drei Monate nach der Abberufung",
+          false
+        ],
+        [
+          "sechs Monate nach der Abberufung",
+          true
+        ],
+        [
+          "erst mit Ablauf der vereinbarten Vertragslaufzeit",
+          false
+        ]
+      ],
+      "erklaerung": "§ 26 Abs. 3 WEG: Der Verwalter kann jederzeit abberufen werden, ein wichtiger Grund ist dafür nicht nötig. Der Vertrag mit dem Verwalter endet spätestens sechs Monate nach der Abberufung. Abweichungen davon sind nach § 26 Abs. 5 WEG nicht zulässig."
+    },
+    {
+      "bereich": "recht",
+      "frage": "Welche Frist soll bei der Einberufung einer Eigentümerversammlung mindestens eingehalten werden, wenn kein Fall besonderer Dringlichkeit vorliegt?",
+      "antworten": [
+        [
+          "eine Woche",
+          false
+        ],
+        [
+          "zehn Tage",
+          false
+        ],
+        [
+          "zwei Wochen",
+          false
+        ],
+        [
+          "drei Wochen",
+          true
+        ]
+      ],
+      "erklaerung": "§ 24 Abs. 4 WEG: Die Einberufung erfolgt in Textform. Die Frist soll mindestens drei Wochen betragen, sofern kein Fall besonderer Dringlichkeit vorliegt. Bis zur Reform 2020 waren es zwei Wochen."
+    },
+    {
+      "bereich": "recht",
+      "typ": "mehrere",
+      "frage": "Welche Aussagen zum Beschluss ohne Versammlung (Umlaufbeschluss) treffen zu? Zwei Antworten sind richtig.",
+      "antworten": [
+        [
+          "Er ist gültig, wenn alle Wohnungseigentümer ihre Zustimmung in Textform erklären.",
+          true
+        ],
+        [
+          "Es genügt immer die Mehrheit der abgegebenen Stimmen.",
+          false
+        ],
+        [
+          "Die Wohnungseigentümer können beschließen, dass für einen einzelnen Gegenstand die Mehrheit der abgegebenen Stimmen genügt.",
+          true
+        ],
+        [
+          "Die Zustimmung muss eigenhändig unterschrieben auf Papier vorliegen.",
+          false
+        ]
+      ],
+      "erklaerung": "§ 23 Abs. 3 WEG: Ohne Versammlung ist ein Beschluss gültig, wenn alle Wohnungseigentümer in Textform zustimmen. Textform heißt zum Beispiel E-Mail, eine Unterschrift ist nicht nötig. Für einen einzelnen Gegenstand können die Wohnungseigentümer vorab beschließen, dass im Umlaufverfahren die Mehrheit der abgegebenen Stimmen genügt."
+    },
+    {
+      "bereich": "recht",
+      "frage": "Ein Wohnungseigentümer hält einen Beschluss der Eigentümerversammlung für rechtswidrig. Innerhalb welcher Frist muss er die Anfechtungsklage erheben?",
+      "antworten": [
+        [
+          "innerhalb eines Monats nach der Beschlussfassung",
+          true
+        ],
+        [
+          "innerhalb von zwei Monaten nach der Beschlussfassung",
+          false
+        ],
+        [
+          "innerhalb von sechs Monaten nach der Beschlussfassung",
+          false
+        ],
+        [
+          "innerhalb eines Jahres nach der Beschlussfassung",
+          false
+        ]
+      ],
+      "erklaerung": "§ 45 WEG: Die Anfechtungsklage muss innerhalb eines Monats nach der Beschlussfassung erhoben und innerhalb zweier Monate nach der Beschlussfassung begründet werden. Zu richten ist sie gegen die Gemeinschaft der Wohnungseigentümer (§ 44 Abs. 2 WEG), nicht gegen die übrigen Eigentümer."
+    },
+    {
+      "bereich": "recht",
+      "frage": "Der Verwalter vertritt die Gemeinschaft der Wohnungseigentümer nach außen. Bei welchem Geschäft hängt seine Vertretungsmacht nach dem Gesetz von einem Beschluss der Wohnungseigentümer ab?",
+      "antworten": [
+        [
+          "Beauftragung eines Handwerkers mit einer Reparatur",
+          false
+        ],
+        [
+          "Kündigung des Hausmeistervertrags",
+          false
+        ],
+        [
+          "Abschluss eines Darlehensvertrags",
+          true
+        ],
+        [
+          "Abschluss eines Wartungsvertrags für die Heizung",
+          false
+        ]
+      ],
+      "erklaerung": "§ 9b Abs. 1 WEG: Der Verwalter vertritt die Gemeinschaft gerichtlich und außergerichtlich. Nur beim Abschluss eines Grundstückskauf- oder Darlehensvertrags vertritt er sie allein aufgrund eines Beschlusses der Wohnungseigentümer. Im Übrigen ist eine Beschränkung der Vertretungsmacht Dritten gegenüber unwirksam. Davon zu trennen ist das Innenverhältnis: Ob der Verwalter eine Maßnahme ohne Beschluss treffen darf, regelt § 27 WEG."
+    },
+    {
+      "bereich": "recht",
+      "frage": "Welche bauliche Veränderung kann ein einzelner Wohnungseigentümer nach § 20 Abs. 2 WEG verlangen, sofern sie angemessen ist?",
+      "antworten": [
+        [
+          "Anbringen einer Markise",
+          false
+        ],
+        [
+          "Einbau einer Ladestation für sein Elektroauto",
+          true
+        ],
+        [
+          "Verglasung seines Balkons",
+          false
+        ],
+        [
+          "Anbau eines Wintergartens",
+          false
+        ]
+      ],
+      "erklaerung": "§ 20 Abs. 2 WEG: Jeder Wohnungseigentümer kann angemessene bauliche Veränderungen verlangen, die dem Gebrauch durch Menschen mit Behinderungen, dem Laden elektrisch betriebener Fahrzeuge, dem Einbruchsschutz, dem Anschluss an ein Telekommunikationsnetz mit sehr hoher Kapazität oder der Stromerzeugung durch Steckersolargeräte dienen. Über die Durchführung beschließen die Wohnungseigentümer im Rahmen ordnungsmäßiger Verwaltung."
+    },
+    {
+      "bereich": "recht",
+      "typ": "mehrere",
+      "frage": "Die Bestellung eines zertifizierten Verwalters gehört zur ordnungsmäßigen Verwaltung. Unter welchen Voraussetzungen gilt das ausnahmsweise nicht? Drei Antworten sind richtig, sie müssen zusammen vorliegen.",
+      "antworten": [
+        [
+          "Es bestehen weniger als neun Sondereigentumsrechte.",
+          true
+        ],
+        [
+          "Der Verwalter ist seit mindestens fünf Jahren im Amt.",
+          false
+        ],
+        [
+          "Ein Wohnungseigentümer wurde zum Verwalter bestellt.",
+          true
+        ],
+        [
+          "Weniger als ein Drittel der Wohnungseigentümer verlangt die Bestellung eines zertifizierten Verwalters.",
+          true
+        ]
+      ],
+      "erklaerung": "§ 19 Abs. 2 Nr. 6 WEG: Die Bestellung eines zertifizierten Verwalters gehört zur ordnungsmäßigen Verwaltung, es sei denn, es bestehen weniger als neun Sondereigentumsrechte, ein Wohnungseigentümer wurde zum Verwalter bestellt und weniger als ein Drittel der Wohnungseigentümer verlangt die Bestellung eines zertifizierten Verwalters. Die Vorschrift ist seit dem 1. Dezember 2023 anwendbar (§ 48 Abs. 4 WEG). Wie lange ein Verwalter schon im Amt ist, spielt keine Rolle."
+    },
+    {
+      "bereich": "recht",
+      "frage": "Der Abrechnungszeitraum für die Betriebskosten einer vermieteten Wohnung endet am 31. Dezember 2026. Bis wann muss die Abrechnung dem Mieter spätestens mitgeteilt werden?",
+      "antworten": [
+        [
+          "bis zum 31. März 2027",
+          false
+        ],
+        [
+          "bis zum 30. Juni 2027",
+          false
+        ],
+        [
+          "bis zum 31. Dezember 2027",
+          true
+        ],
+        [
+          "bis zum 31. Dezember 2028",
+          false
+        ]
+      ],
+      "erklaerung": "§ 556 Abs. 3 BGB: Über die Vorauszahlungen ist jährlich abzurechnen. Die Abrechnung ist dem Mieter spätestens bis zum Ablauf des zwölften Monats nach Ende des Abrechnungszeitraums mitzuteilen. Danach kann der Vermieter eine Nachforderung nicht mehr geltend machen, es sei denn, er hat die Verspätung nicht zu vertreten."
+    },
+    {
+      "bereich": "recht",
+      "typ": "mehrere",
+      "frage": "Wann ist die Erlaubnis nach § 34c der Gewerbeordnung für Wohnimmobilienverwalter zu versagen? Drei Antworten sind richtig.",
+      "antworten": [
+        [
+          "wenn die erforderliche Zuverlässigkeit fehlt",
+          true
+        ],
+        [
+          "wenn der Antragsteller in ungeordneten Vermögensverhältnissen lebt",
+          true
+        ],
+        [
+          "wenn die Prüfung zum zertifizierten Verwalter nicht bestanden wurde",
+          false
+        ],
+        [
+          "wenn keine Berufshaftpflichtversicherung nachgewiesen wird",
+          true
+        ]
+      ],
+      "erklaerung": "§ 34c Abs. 2 GewO nennt drei Versagungsgründe: fehlende Zuverlässigkeit, ungeordnete Vermögensverhältnisse und für Wohnimmobilienverwalter der fehlende Nachweis einer Berufshaftpflichtversicherung. Eine Sachkundeprüfung verlangt die Gewerbeordnung nicht. Die Prüfung zum zertifizierten Verwalter ist davon unabhängig: Sie betrifft den Anspruch der Wohnungseigentümer aus § 19 Abs. 2 Nr. 6 WEG. Zusätzlich gilt für Wohnimmobilienverwalter eine Weiterbildungspflicht von 20 Stunden in drei Kalenderjahren (§ 34c Abs. 2a GewO)."
+    },
+    {
+      "bereich": "kauf",
+      "frage": "Der Verwalter legt den Wirtschaftsplan für das kommende Jahr vor. Worüber beschließen die Wohnungseigentümer nach § 28 Abs. 1 WEG?",
+      "antworten": [
+        [
+          "über die Vorschüsse zur Kostentragung und zu den Rücklagen",
+          true
+        ],
+        [
+          "über den Wirtschaftsplan als Rechenwerk",
+          false
+        ],
+        [
+          "über die Entlastung des Verwalters",
+          false
+        ],
+        [
+          "über die Vergütung des Verwalters",
+          false
+        ]
+      ],
+      "erklaerung": "§ 28 Abs. 1 WEG: Die Wohnungseigentümer beschließen über die Vorschüsse zur Kostentragung und zu den Rücklagen. Der Wirtschaftsplan, den der Verwalter für ein Kalenderjahr aufstellt, bereitet diesen Beschluss vor. Nach Ablauf des Jahres wird entsprechend über Nachschüsse oder die Anpassung der Vorschüsse beschlossen, vorbereitet durch die Jahresabrechnung (§ 28 Abs. 2 WEG)."
+    },
+    {
+      "bereich": "kauf",
+      "typ": "mehrere",
+      "frage": "Was muss der Vermögensbericht enthalten, den der Verwalter nach Ablauf des Kalenderjahres erstellt? Zwei Antworten sind richtig.",
+      "antworten": [
+        [
+          "die Einzelabrechnungen aller Wohnungseigentümer",
+          false
+        ],
+        [
+          "den Stand der Rücklagen",
+          true
+        ],
+        [
+          "den Wirtschaftsplan für das Folgejahr",
+          false
+        ],
+        [
+          "eine Aufstellung des wesentlichen Gemeinschaftsvermögens",
+          true
+        ]
+      ],
+      "erklaerung": "§ 28 Abs. 4 WEG: Der Vermögensbericht enthält den Stand der Rücklagen und eine Aufstellung des wesentlichen Gemeinschaftsvermögens. Er ist jedem Wohnungseigentümer zur Verfügung zu stellen. Die Einzelabrechnungen gehören zur Jahresabrechnung, nicht zum Vermögensbericht."
+    },
+    {
+      "bereich": "kauf",
+      "frage": "Die Gemeinschaft beschließt eine Sonderumlage von 40.000 Euro für die Dachsanierung. Verteilt wird nach Miteigentumsanteilen. Welcher Betrag entfällt auf eine Wohnung mit 85/1.000 Miteigentumsanteilen?",
+      "antworten": [
+        [
+          "850 Euro",
+          false
+        ],
+        [
+          "1.700 Euro",
+          false
+        ],
+        [
+          "2.125 Euro",
+          false
+        ],
+        [
+          "3.400 Euro",
+          true
+        ]
+      ],
+      "erklaerung": "40.000 Euro × 85 / 1.000 = 3.400 Euro. Nach § 16 Abs. 2 Satz 1 WEG trägt jeder Wohnungseigentümer die Kosten der Gemeinschaft nach dem Verhältnis seines Miteigentumsanteils, solange nichts anderes vereinbart oder beschlossen ist."
+    },
+    {
+      "bereich": "kauf",
+      "frage": "Nach welchem Grundsatz wird die Jahresabrechnung einer Wohnungseigentümergemeinschaft aufgestellt?",
+      "antworten": [
+        [
+          "als Bilanz mit Gewinn- und Verlustrechnung nach dem Handelsgesetzbuch",
+          false
+        ],
+        [
+          "als Einnahmen-Ausgaben-Rechnung nach den tatsächlichen Geldflüssen des Abrechnungsjahres",
+          true
+        ],
+        [
+          "nach den im Wirtschaftsplan geplanten Beträgen",
+          false
+        ],
+        [
+          "nach den Sollstellungen, unabhängig davon, ob gezahlt wurde",
+          false
+        ]
+      ],
+      "erklaerung": "Die Jahresabrechnung enthält nach § 28 Abs. 2 WEG die Einnahmen und Ausgaben. Maßgeblich ist, was im Abrechnungsjahr tatsächlich auf den Konten der Gemeinschaft eingegangen und abgeflossen ist (Zufluss- und Abflussprinzip). Abgrenzungen wie in einer Bilanz gibt es grundsätzlich nicht. Eine anerkannte Ausnahme sind die Heizkosten: Sie werden in den Einzelabrechnungen nach dem Verbrauch des Abrechnungszeitraums verteilt."
+    },
+    {
+      "bereich": "technik",
+      "frage": "Was sagt der U-Wert eines Bauteils aus?",
+      "antworten": [
+        [
+          "wie stark das Bauteil Schall dämmt",
+          false
+        ],
+        [
+          "wie lange das Bauteil einem Brand standhält",
+          false
+        ],
+        [
+          "wie viel Wärme je Quadratmeter und Kelvin Temperaturunterschied durch das Bauteil hindurchgeht",
+          true
+        ],
+        [
+          "wie viel Feuchtigkeit das Bauteil aufnehmen kann",
+          false
+        ]
+      ],
+      "erklaerung": "Der U-Wert ist der Wärmedurchgangskoeffizient, gemessen in Watt je Quadratmeter und Kelvin. Je kleiner der U-Wert, desto weniger Wärme geht durch das Bauteil verloren und desto besser ist die Wärmedämmung."
+    },
+    {
+      "bereich": "technik",
+      "frage": "In welchem Abstand muss ein Personenaufzug spätestens von einer zugelassenen Überwachungsstelle wiederkehrend geprüft werden (Hauptprüfung)?",
+      "antworten": [
+        [
+          "jedes Jahr",
+          false
+        ],
+        [
+          "alle zwei Jahre",
+          true
+        ],
+        [
+          "alle vier Jahre",
+          false
+        ],
+        [
+          "alle fünf Jahre",
+          false
+        ]
+      ],
+      "erklaerung": "Betriebssicherheitsverordnung, Anhang 2 Abschnitt 2 Nr. 4.1: Die Prüffrist für die Hauptprüfung darf zwei Jahre nicht überschreiten. In der Mitte zwischen zwei Hauptprüfungen findet zusätzlich eine Zwischenprüfung statt (Nr. 4.3)."
+    },
+    {
+      "bereich": "technik",
+      "frage": "Eine Wohnanlage hat eine zentrale Warmwasserbereitung mit einem Speicher von 800 Litern und Duschen in den Wohnungen. Ein Teil der Wohnungen ist vermietet. Wie oft muss das Trinkwasser mindestens auf Legionellen untersucht werden?",
+      "antworten": [
+        [
+          "alle sechs Monate",
+          false
+        ],
+        [
+          "jedes Jahr",
+          false
+        ],
+        [
+          "alle zwei Jahre",
+          false
+        ],
+        [
+          "alle drei Jahre",
+          true
+        ]
+      ],
+      "erklaerung": "§ 31 Abs. 2 Nr. 2 Buchst. a Trinkwasserverordnung: Wird Trinkwasser im Rahmen einer gewerblichen, nicht aber öffentlichen Tätigkeit abgegeben, etwa bei der Vermietung, ist mindestens alle drei Jahre zu untersuchen. Die Pflicht besteht nach § 31 Abs. 1, wenn die Anlage einen Trinkwassererwärmer mit mehr als 400 Litern Inhalt oder mehr als 3 Liter Inhalt in einer Leitung zwischen Trinkwassererwärmer und Entnahmestelle hat, wenn Duschen vorhanden sind und es sich nicht um ein Ein- oder Zweifamilienhaus handelt."
+    },
+    {
+      "bereich": "technik",
+      "frage": "Welche vier Grundmaßnahmen fasst die DIN 31051 unter dem Begriff Instandhaltung zusammen?",
+      "antworten": [
+        [
+          "Wartung, Inspektion, Instandsetzung und Verbesserung",
+          true
+        ],
+        [
+          "Planung, Ausschreibung, Vergabe und Abnahme",
+          false
+        ],
+        [
+          "Reinigung, Pflege, Reparatur und Abriss",
+          false
+        ],
+        [
+          "Modernisierung, Sanierung, Umbau und Erweiterung",
+          false
+        ]
+      ],
+      "erklaerung": "Nach DIN 31051 umfasst die Instandhaltung vier Grundmaßnahmen: Wartung (den Sollzustand bewahren), Inspektion (den Istzustand feststellen), Instandsetzung (den Sollzustand wiederherstellen) und Verbesserung. Das Wohnungseigentumsgesetz fasst Instandhaltung und Instandsetzung unter dem Begriff Erhaltung zusammen (§ 13 Abs. 2 WEG)."
+    }
+  ]
+}

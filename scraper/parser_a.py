@@ -51,8 +51,11 @@ CTX_MUENDLICH = re.compile(r"m[üu]ndlich", re.IGNORECASE)
 CTX_SAME_DAY = re.compile(r"schriftlich\w*/m[üu]ndlich|schriftlich\w?\s+und\s+m[üu]ndlich|schriftlich\w?\s+(?:sowie|&)\s+m[üu]ndlich", re.IGNORECASE)
 CTX_DEADLINE = re.compile(r"anmelde(?:schluss|frist)|anmeldung\s+bis|(?:bis\s+(?:zum\s+)?)\d{1,2}\.", re.IGNORECASE)
 CTX_ANMELDUNG_AB = re.compile(r"anmeldung\s+ab\s+(\d{1,2}\.\d{1,2}\.\d{4})", re.IGNORECASE)
-CTX_FEE = re.compile(r"(\d{2,4}(?:[,.]\d{2})?)\s*(?:€|EUR|Euro)", re.IGNORECASE)
-CTX_FEE_REV = re.compile(r"(?:€|EUR|Euro)\s*(\d{2,4}(?:[,.]\d{2})?)", re.IGNORECASE)
+# Lookbehind: "1.850 €" (Lehrgangspreis) darf nicht als "850 €" gelesen werden
+CTX_FEE = re.compile(r"(?<![\d.,])(\d{2,4}(?:[,.]\d{2})?)\s*(?:€|EUR|Euro)", re.IGNORECASE)
+CTX_FEE_REV = re.compile(r"(?:€|EUR|Euro)\s*(\d{2,4}(?:[,.]\d{2})?)(?![\d.])", re.IGNORECASE)
+# Schreibweise "166,- Euro" / "248,-"
+CTX_FEE_DASH = re.compile(r"(?<![\d.,])(\d{2,4}),-(?!\d)")
 CTX_AUSGEBUCHT = re.compile(r"ausgebucht|belegt|voll|keine\s+(?:Anmeldung|Plätze)", re.IGNORECASE)
 CTX_WARTELISTE = re.compile(r"warteliste|nachrücker", re.IGNORECASE)
 CTX_ANMELDUNG_MOEGLICH = re.compile(r"anmeldung\s+(?:ab\s+\S+\s+)?möglich|plätze\s+frei|freie\s+plätze", re.IGNORECASE)
@@ -249,7 +252,7 @@ def parse(html: str, ihk_id: str, url: str = "") -> ScrapeResult:
     result.keyword_score = f"{kw_hits}/{len(EXAM_KEYWORDS)}"
 
     # Fee extraction (both "430 €" and "€ 430" patterns)
-    fees = list(set(CTX_FEE.findall(full_text) + CTX_FEE_REV.findall(full_text)))
+    fees = list(set(CTX_FEE.findall(full_text) + CTX_FEE_REV.findall(full_text) + CTX_FEE_DASH.findall(full_text)))
     result.fees = [f"{f} €" for f in fees if int(f.split(",")[0].split(".")[0]) >= 50]
 
     # All dates

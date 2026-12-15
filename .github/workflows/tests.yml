@@ -6,6 +6,8 @@ on:
       - 'scraper/**'
       - 'scripts/**'
       - 'tests/**'
+      - 'index.html'
+      - 'data/ihk_registry_de.json'
   workflow_dispatch:
 
 permissions:
@@ -23,3 +25,5 @@ jobs:
       - run: pip install beautifulsoup4 requests pdfplumber
       - name: Format-Tests
         run: python3 tests/test_formats.py
+      - name: Statische Seiten
+        run: python3 tests/test_static.py

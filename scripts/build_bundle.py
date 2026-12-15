@@ -12,7 +12,13 @@ Das G1-Array enthält alle Prüfungstermine im Format:
 
 Zusätzlich werden refers_to-IHKs aufgelöst: wenn IHK Darmstadt auf
 IHK Frankfurt verweist, bekommt Darmstadt die Frankfurt-Termine mit
-eigenen Koordinaten.
+eigenen Koordinaten. Verweisketten (A → B → C) werden bis zu der Kammer
+verfolgt, die tatsächlich prüft.
+
+Gebühren: Es wird nie ein Betrag geraten. Quelle ist das Anmeldeportal
+(data/portal_fees.json) oder ein von Hand geprüfter Betrag in der Registry
+("fee_verified"). Passt nichts davon, bleibt die Gebühr leer (fee:null).
+Das Ergebnis steht zur Kontrolle in data/fee_status.json.
 """
 
 import json
@@ -109,21 +115,95 @@ DISPLAY_NAMES = {
 }
 
 
-def parse_fee(fees_list):
-    """Extract largest numeric fee from scraper fees (= Gesamtprüfung)."""
-    if not fees_list:
+def parse_amount(text):
+    """Liest einen Euro-Betrag aus einem Scraper-String ("285,00 €", "332.00 €", "1.850 €")."""
+    t = re.sub(r"[^0-9.,]", "", str(text or ""))
+    if not t or not t[0].isdigit():
         return None
-    max_fee = None
-    for fee_str in fees_list:
-        cleaned = fee_str.replace("€", "").replace(".", "").replace(",", ".").strip()
-        try:
-            val = float(cleaned)
-            if 20 <= val <= 1000:
-                if max_fee is None or val > max_fee:
-                    max_fee = val
-        except ValueError:
-            continue
-    return int(max_fee) if max_fee else None
+    if re.fullmatch(r"\d{1,3}(\.\d{3})+(,\d{1,2})?", t):      # 1.850 oder 1.850,00
+        t = t.replace(".", "").replace(",", ".")
+    elif "," in t and "." in t:                                # 1.234,5 → Punkt = Tausender
+        t = t.replace(".", "").replace(",", ".")
+    elif "," in t:                                             # 285,00
+        t = t.replace(",", ".")
+    # sonst: 332.00 oder 224 (Punkt = Dezimaltrenner)
+    try:
+        return float(t)
+    except ValueError:
+        return None
+
+
+def fee_candidates(fees_list):
+    """Alle Beträge, die der Scraper auf der Kammerseite gefunden hat."""
+    out = set()
+    for f in fees_list or []:
+        v = parse_amount(f)
+        if v is not None:
+            out.add(round(v, 2))
+    return out
+
+
+def tidy_amount(v):
+    """293.0 → 293, 369.5 bleibt 369.5."""
+    return int(v) if float(v).is_integer() else round(float(v), 2)
+
+
+def resolve_fee(reg_entry, scraped_fees, portal):
+    """Gebühr der Gesamtprüfung für eine prüfende Kammer.
+
+    Reihenfolge:
+      1. Betrag, den das Anmeldeportal dem Prüfling bei der Buchung anzeigt.
+      2. Von Hand geprüfter Betrag aus der Registry. Zeigt die Kammerseite inzwischen
+         Beträge, unter denen unserer nicht mehr vorkommt, gilt er als überholt.
+      3. Im Portal hinterlegter, aber dort nicht angezeigter Betrag, sofern ihm
+         nichts auf der Kammerseite widerspricht.
+    Gibt (betrag oder None, quelle, hinweis) zurück.
+    """
+    cands = fee_candidates(scraped_fees)
+    p = portal or {}
+    p_fee = p.get("fee") if isinstance(p.get("fee"), (int, float)) and 50 <= p.get("fee") <= 1000 else None
+
+    if p_fee is not None and p.get("shown"):
+        return tidy_amount(p_fee), "portal", f"Anmeldeportal, abgerufen {p.get('fetched', '?')}"
+
+    ver = reg_entry.get("fee_verified") or {}
+    v_fee = ver.get("amount") if isinstance(ver.get("amount"), (int, float)) else None
+    note = ""
+    if v_fee is not None:
+        if cands and round(float(v_fee), 2) not in cands:
+            note = f"geprüfter Betrag {v_fee} € steht nicht mehr auf der Kammerseite ({sorted(cands)})"
+        else:
+            return tidy_amount(v_fee), "geprueft", f"{ver.get('source', '')} (geprüft {ver.get('checked', '?')})"
+
+    if p_fee is not None and (not cands or round(float(p_fee), 2) in cands):
+        return tidy_amount(p_fee), "portal_verborgen", f"Anmeldeportal (dort nicht angezeigt), abgerufen {p.get('fetched', '?')}"
+
+    return None, "unbekannt", note or "keine verlässliche Quelle"
+
+
+def resolve_referral(ihk_id, reg_by_id, has_dates, max_depth=5):
+    """Folgt refers_to bis zu der Kammer, die tatsächlich Termine hat. None, wenn die Kette ins Leere läuft."""
+    seen = {ihk_id}
+    cur = reg_by_id.get(ihk_id, {})
+    for _ in range(max_depth):
+        if cur.get("availability") != "refers_to":
+            return None
+        nxt = cur.get("refers_to")
+        if not nxt or nxt in seen or nxt not in reg_by_id:
+            return None
+        if nxt in has_dates:
+            return nxt
+        seen.add(nxt)
+        cur = reg_by_id[nxt]
+    return None
+
+
+def load_portal_fees():
+    f = ROOT / "data" / "portal_fees.json"
+    try:
+        return (json.loads(f.read_text(encoding="utf-8")).get("chambers") or {}) if f.exists() else {}
+    except Exception:
+        return {}
 
 
 def is_future(date_str):
@@ -135,8 +215,14 @@ def is_future(date_str):
         return False
 
 
-def build_entries(exam_data, registry):
-    """Build G1-compatible entries from scraper data."""
+def build_entries(exam_data, registry, portal_fees=None, fee_log=None):
+    """Build G1-compatible entries from scraper data.
+
+    portal_fees: Inhalt von data/portal_fees.json ("chambers"); None = Datei laden.
+    fee_log:     optionales dict, das je Kammer Betrag, Quelle und Hinweis aufnimmt.
+    """
+    if portal_fees is None:
+        portal_fees = load_portal_fees()
     # Index registry by ID
     reg_by_id = {r["id"]: r for r in registry}
 
@@ -166,10 +252,10 @@ def build_entries(exam_data, registry):
         lat = d.get("lat") or reg_entry.get("lat", 0)
         lon = d.get("lon") or reg_entry.get("lon", 0)
 
-        # Fee: from scraper, or registry, or default
-        fee = parse_fee(d.get("fees"))
-        if not fee:
-            fee = reg_entry.get("fee_amount") or 200
+        # Gebühr: Portal oder geprüfter Registry-Wert, nie ein geratener Betrag
+        fee, fee_src, fee_note = resolve_fee(reg_entry, d.get("fees"), portal_fees.get(ihk_id))
+        if fee_log is not None:
+            fee_log[ihk_id] = {"fee": fee, "source": fee_src, "note": fee_note}
 
         for event in events:
             schr = event.get("schriftlich")
@@ -213,17 +299,21 @@ def build_entries(exam_data, registry):
                 "_ihk_id": ihk_id,  # internal, not in output
             })
 
-    # Step 2: Duplicate entries for refers_to IHKs
+    # Step 2: Duplicate entries for refers_to IHKs.
+    # Verweisketten werden bis zur tatsächlich prüfenden Kammer verfolgt, unabhängig
+    # von der Reihenfolge in der Registry.
+    own_entries = list(entries)
+    has_dates = {e["_ihk_id"] for e in own_entries}
     for reg_entry in registry:
         if reg_entry.get("availability") != "refers_to":
             continue
 
-        refers_to = reg_entry.get("refers_to")
+        refers_to = resolve_referral(reg_entry["id"], reg_by_id, has_dates)
         if not refers_to:
             continue
 
         # Find source IHK's entries
-        source_entries = [e for e in entries if e["_ihk_id"] == refers_to]
+        source_entries = [e for e in own_entries if e["_ihk_id"] == refers_to]
         if not source_entries:
             continue
 
@@ -293,10 +383,11 @@ def entry_to_js(e):
         f'ihk:{val(e["ihk"])},'
         f'city:{val(e["city"])},'
         f'state:{val(e["state"])},'
-        f'fee:{e["fee"]},'
+        f'fee:{val(e["fee"])},'
         f'lat:{val(e["lat"])},'
         f'lon:{val(e["lon"])}'
         + (f',via:{val(e["via"])}' if e.get("via") else "")
+        + (f',id:{val(e["_ihk_id"])}' if e.get("_ihk_id") else "")   # für den Link zur Kammerseite
         + "}"
     )
 
@@ -367,11 +458,19 @@ def main():
     print(f"   📄 {len(registry)} IHKs in Registry")
 
     # Build entries
-    entries = build_entries(exam_data, registry)
+    fee_log = {}
+    entries = build_entries(exam_data, registry, fee_log=fee_log)
 
-    # Remove internal field
-    for e in entries:
-        del e["_ihk_id"]
+    # Kontrolle der Gebühren: je prüfender Kammer Betrag, Quelle und Hinweis
+    with_dates = {e["_ihk_id"] for e in entries if not e.get("via")}
+    status = {k: v for k, v in sorted(fee_log.items()) if k in with_dates}
+    missing = [k for k, v in status.items() if v["fee"] is None]
+    (ROOT / "data" / "fee_status.json").write_text(
+        json.dumps({"ohne_gebuehr": missing, "kammern": status}, ensure_ascii=False, indent=2) + "\n",
+        encoding="utf-8")
+    print(f"   💶 Gebühren: {len(status) - len(missing)} von {len(status)} Kammern mit Betrag")
+    for k in missing:
+        print(f"   ⚠️  {k}: Gebühr wird nicht angezeigt ({status[k]['note']})")
 
     # Stats
     ihk_names = set(e["ihk"] for e in entries)

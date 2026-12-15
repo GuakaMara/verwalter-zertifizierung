@@ -8,7 +8,12 @@
     "lon": 8.466,
     "availability": "online",
     "parser": "A",
-    "url": "https://www.ihk.de/rhein-neckar/wirtschaftsstandort/branchen/dienstleistungen/immobilienwirtschaft/pruefung-zertifizierter-verwalter-5033716"
+    "url": "https://www.ihk.de/rhein-neckar/wirtschaftsstandort/branchen/dienstleistungen/immobilienwirtschaft/pruefung-zertifizierter-verwalter-5033716",
+    "fee_verified": {
+      "amount": 310,
+      "checked": "15.12.2026",
+      "source": "IHK-Seite: Gesamtprüfung 310,00 Euro"
+    }
   },
   {
     "id": "ihk-reutlingen",
@@ -33,7 +38,8 @@
     "availability": "online_js",
     "parser": "C",
     "url": "https://www.ihk.de/stuttgart/bildung-schulung-pruefung/pruefungen/dienstleistungen/anmeldung-zum-zertifizierten-verwalter-5619738",
-    "notes": "Anmeldeformular direkt auf der Hauptseite eingebettet (kein eoa2-iframe)."
+    "notes": "Anmeldeformular direkt auf der Hauptseite eingebettet (kein eoa2-iframe).",
+    "portal_slug": "region-stuttgart"
   },
   {
     "id": "ihk-karlsruhe",
@@ -56,7 +62,12 @@
     "lon": 9.1758,
     "availability": "online",
     "parser": "A",
-    "url": "https://www.ihk.de/konstanz/berufliche-bildung/unterrichtungen-sachkunde/zertifizierter-hausverwalter/pruefungstermine-5689984"
+    "url": "https://www.ihk.de/konstanz/berufliche-bildung/unterrichtungen-sachkunde/zertifizierter-hausverwalter/pruefungstermine-5689984",
+    "fee_verified": {
+      "amount": 265,
+      "checked": "15.12.2026",
+      "source": "IHK-Seite: 265,00 Euro für die gesamte Prüfung"
+    }
   },
   {
     "id": "ihk-heilbronn",
@@ -134,10 +145,9 @@
     "state": "Baden-Württemberg",
     "lat": 48.4011,
     "lon": 9.9876,
-    "availability": "refers_to",
-    "refers_to": "ihk-reutlingen",
+    "availability": "not_offered",
     "parser": "none",
-    "note": "Verweist auf IHK Reutlingen."
+    "note": "Auf der Website der IHK Ulm gibt es keine Seite zur Prüfung nach § 26a WEG (Suche und Sitemap durchsucht). Der frühere Verweis auf die IHK Reutlingen ist überholt: Reutlingen prüft selbst nicht mehr. Geprüft 15.12.2026."
   },
   {
     "id": "ihk-ostwuerttemberg",
@@ -162,7 +172,6 @@
     "parser": "B",
     "url": "https://www.ihk-muenchen.de/berufszugang/zulassungspflichtige-berufe/zertifizierter-wohnimmobilienverwalter/",
     "pdf_url": "https://www.ihk-muenchen.de/ihk/documents/Sach-und-Fachkundepr%C3%BCfung/Verwalter/Pruefungstermine-zertifizierter-Verwalter-nach-WEG.pdf",
-    "fee": "350 €",
     "lux_check": "munchen"
   },
   {
@@ -210,7 +219,12 @@
     ],
     "fees": [
       "369,50 €"
-    ]
+    ],
+    "fee_verified": {
+      "amount": 369.5,
+      "checked": "15.12.2026",
+      "source": "Anmeldeformular der IHK (PDF)"
+    }
   },
   {
     "id": "ihk-augsburg",
@@ -221,7 +235,12 @@
     "lon": 10.8978,
     "availability": "online",
     "parser": "A",
-    "url": "https://www.ihk.de/schwaben/produktmarken/meine-pruefung/weiterbildungspruefungen/pruefungen-a-z/zertifizierter-verwalter-5744580"
+    "url": "https://www.ihk.de/schwaben/produktmarken/meine-pruefung/weiterbildungspruefungen/pruefungen-a-z/zertifizierter-verwalter-5744580",
+    "fee_verified": {
+      "amount": 270,
+      "checked": "15.12.2026",
+      "source": "IHK-Seite, Gebührentabelle: Gesamtprüfung 270,00"
+    }
   },
   {
     "id": "ihk-bayreuth",
@@ -257,7 +276,12 @@
     "lon": 13.4319,
     "availability": "online",
     "parser": "A",
-    "url": "https://www.ihk-niederbayern.de/berufliche-bildung/fortbildung/sachkundepruefungen/zertifizierter-verwalter/"
+    "url": "https://www.ihk-niederbayern.de/berufliche-bildung/fortbildung/sachkundepruefungen/zertifizierter-verwalter/",
+    "fee_verified": {
+      "amount": 320,
+      "checked": "15.12.2026",
+      "source": "IHK-Seite: Gesamtprüfung 320,00 Euro"
+    }
   },
   {
     "id": "ihk-coburg",
@@ -269,7 +293,12 @@
     "availability": "online",
     "parser": "A",
     "url": "https://www.ihk.de/coburg/beratung-und-service/gewerbeerlaubnisse/wohnimmobilienverwalter-34-c-abs-1-s-1-nr-4--5819076",
-    "notes": "Termine als Textzeilen auf der Seite (\"TT.MM.JJJJ (schriftlich/PC-Prüfung) und TT.MM.JJJJ (mündliche Prüfung)\"). Anmeldeschluss jeweils 30 Kalendertage vorher. Geprüft 14.12.2026: 4 Termine 2027."
+    "notes": "Termine als Textzeilen auf der Seite (\"TT.MM.JJJJ (schriftlich/PC-Prüfung) und TT.MM.JJJJ (mündliche Prüfung)\"). Anmeldeschluss jeweils 30 Kalendertage vorher. Geprüft 14.12.2026: 4 Termine 2027.",
+    "fee_verified": {
+      "amount": 395,
+      "checked": "15.12.2026",
+      "source": "IHK-Seite: Vollprüfung 395,00 €"
+    }
   },
   {
     "id": "ihk-wuerzburg",
@@ -314,12 +343,14 @@
     "state": "Brandenburg",
     "lat": 52.3906,
     "lon": 13.0645,
-    "availability": "on_request",
+    "availability": "refers_to",
     "url": "https://www.ihk.de/potsdam/ihk-service-und-beratung/brancheninfos2/versicherung-finanzdienstleistung/wohnimmobilienverwalter-4086808",
     "contact": {
       "name": "Anett Reppich",
       "phone": "0331 2786-210"
-    }
+    },
+    "refers_to": "ihk-berlin",
+    "note": "Merkblatt der IHK Potsdam (Stand 31.07.2024): Prüfung wird in Potsdam nicht angeboten, Verweis auf IHK Ostbrandenburg und IHK Berlin. Laut IHK Ostbrandenburg wird seit 2026 gebündelt bei der IHK Berlin geprüft. Geprüft 15.12.2026."
   },
   {
     "id": "ihk-cottbus",
@@ -329,7 +360,8 @@
     "lat": 51.7563,
     "lon": 14.3329,
     "availability": "refers_to",
-    "refers_to": "ihk-frankfurt-oder"
+    "refers_to": "ihk-berlin",
+    "note": "Keine eigene Seite zur Prüfung (Sitemap der IHK Cottbus durchsucht). Laut IHK Ostbrandenburg werden Brandenburger Prüflinge seit 2026 gebündelt bei der IHK Berlin geprüft. Geprüft 15.12.2026."
   },
   {
     "id": "ihk-frankfurt-oder",
@@ -340,7 +372,8 @@
     "lon": 14.5506,
     "availability": "refers_to",
     "refers_to": "ihk-berlin",
-    "note": "Verweist auf IHK Berlin."
+    "note": "Laut eigener Seite (Stand 08/2026) melden sich Brandenburger Prüflinge bei der IHK Berlin an; die Hauptstadtregion wird dort seit 2026 gebündelt geprüft. Geprüft 15.12.2026.",
+    "url": "https://www.ihk.de/ostbrandenburg/zielgruppeneinstieg-gruender/dienstleistungen/zertifizierter-wohnimmobilienverwalter-weg--5432322"
   },
   {
     "id": "ihk-bremen",
@@ -406,7 +439,12 @@
     "url": "https://www.ihk.de/kassel-marburg/hauptnavigation/gruendung/branchen-a-bis-z/pruefung-zum-zertifizierten-verwalter-5711706",
     "notes": "Termine werden per JavaScript-Buchungsportal auf der Seite geladen. Benötigt Browser/Parser C.",
     "lux_url": "https://eoa2.bildung1.gfi.ihk.de/kammer/kassel-marburg/anmeldung/WEG",
-    "note": "Lux-Portal: https://eoa2.bildung1.gfi.ihk.de/kammer/kassel-marburg/anmeldung/WEG"
+    "note": "Lux-Portal: https://eoa2.bildung1.gfi.ihk.de/kammer/kassel-marburg/anmeldung/WEG",
+    "fee_verified": {
+      "amount": 246,
+      "checked": "15.12.2026",
+      "source": "IHK-Seite: Vollständige Prüfung 246,00 Euro, und Anmeldeportal"
+    }
   },
   {
     "id": "ihk-giessen",
@@ -419,7 +457,12 @@
     "parser": "A",
     "url": "https://www.ihk.de/giessen-friedberg/geschaeftsbereiche/recht-und-steuern/recht/versicherungsvermittlerrichtlinie/ihk-zertifizierung-fuer-wohnimmobilienverwalter-5266286",
     "notes": "URL needs verification - placeholder may 404",
-    "lux_check": "giessen-friedberg"
+    "lux_check": "giessen-friedberg",
+    "fee_verified": {
+      "amount": 285,
+      "checked": "15.12.2026",
+      "source": "IHK-Seite: 285,00 Euro, und Anmeldeportal"
+    }
   },
   {
     "id": "ihk-wiesbaden",
@@ -443,7 +486,12 @@
     "availability": "online",
     "parser": "A",
     "url": "https://www.ihk.de/hanau/standort/immobilien/pruefung-zum-zertifizierter-weg-verwalter-5716906",
-    "notes": "URL needs verification - placeholder may 404"
+    "notes": "URL needs verification - placeholder may 404",
+    "fee_verified": {
+      "amount": 235,
+      "checked": "15.12.2026",
+      "source": "IHK-Seite: Vollständige Prüfung 235 €"
+    }
   },
   {
     "id": "ihk-fulda",
@@ -507,7 +555,12 @@
     "availability": "online",
     "parser": "A",
     "url": "https://veranstaltungen.unikam.de/rostock.ihk.de/?kategorie=6&veranstaltungstyp=1",
-    "notes": "Termine über unikam.de-Portal."
+    "notes": "Termine über unikam.de-Portal.",
+    "fee_verified": {
+      "amount": 315,
+      "checked": "15.12.2026",
+      "source": "Veranstaltungsliste der IHK: Gebühr 315,00 €"
+    }
   },
   {
     "id": "ihk-schwerin",
@@ -583,7 +636,8 @@
     "availability": "refers_to",
     "url": "https://www.ihk.de/osnabrueck/recht-und-fair-play/handel-und-gewerbe/makler-bautraeger-baubetreuer/der-zertifizierte-verwalter-im-wohnungseigentumsgesetz-5066114",
     "notes": "Bietet Prüfung nicht selbst an. Verweist auf andere IHKs (Hannover, Bremen, Nord Westfalen).",
-    "refers_to": "ihk-hannover"
+    "refers_to": "ihk-muenster",
+    "note": "Bietet Prüfung nicht selbst an. Verweist auf andere IHKs (Hannover, Bremen, Nord Westfalen). Hinterlegt ist die nächstgelegene davon (Nord Westfalen in Münster)."
   },
   {
     "id": "ihk-lueneburg",
@@ -632,8 +686,9 @@
     "availability": "refers_to",
     "parser": "A",
     "url": "https://www.ihk.de/koeln/hauptnavigation/recht-steuern/die-weg-reform-das-aendert-sich-fuer-verwalter-5222986",
-    "refers_to": "ihk-duesseldorf",
-    "notes": "Info-Seite ohne eigene Prüfungstermine. Verweist auf andere NRW-IHKs."
+    "refers_to": "ihk-bonn",
+    "notes": "Info-Seite ohne eigene Prüfungstermine. Verweist auf andere NRW-IHKs.",
+    "note": "Bietet die Prüfung nicht selbst an. Nennt als prüfende Kammern in NRW: Bonn, Düsseldorf, Hagen, Mittlerer Niederrhein, Niederrhein, Nord Westfalen, Ostwestfalen. Hinterlegt ist die nächstgelegene davon (Bonn). Geprüft 15.12.2026."
   },
   {
     "id": "ihk-duesseldorf",
@@ -682,7 +737,12 @@
     "lon": 7.6261,
     "availability": "online",
     "parser": "A",
-    "url": "https://www.ihk.de/nordwestfalen/bildung/sach-und-fachkundepruefungen/zertifizierter-verwalter-5334538"
+    "url": "https://www.ihk.de/nordwestfalen/bildung/sach-und-fachkundepruefungen/zertifizierter-verwalter-5334538",
+    "fee_verified": {
+      "amount": 293,
+      "checked": "15.12.2026",
+      "source": "IHK-Seite: Gesamtprüfung 293 Euro, Gebührentarif seit 1. Januar 2025"
+    }
   },
   {
     "id": "ihk-bielefeld",
@@ -694,7 +754,12 @@
     "availability": "online",
     "parser": "A",
     "url": "https://www.ostwestfalen.ihk.de/pruefung/sach-und-fachkundepruefungen-und-unterrichtung/wohnimmobilienverwalter/",
-    "lux_check": "bielefeld"
+    "lux_check": "bielefeld",
+    "fee_verified": {
+      "amount": 290,
+      "checked": "15.12.2026",
+      "source": "IHK-Seite und Anmeldeportal"
+    }
   },
   {
     "id": "ihk-aachen",
@@ -717,7 +782,12 @@
     "lon": 7.0982,
     "availability": "online",
     "parser": "A",
-    "url": "https://www.ihk-bonn.de/berufsbildung-und-fachkraeftesicherung/weiterbildung/sachkundepruefung-zum-zertifizierten-verwalter"
+    "url": "https://www.ihk-bonn.de/berufsbildung-und-fachkraeftesicherung/weiterbildung/sachkundepruefung-zum-zertifizierten-verwalter",
+    "fee_verified": {
+      "amount": 248,
+      "checked": "15.12.2026",
+      "source": "IHK-Seite: 248,- Prüfungsgebühr"
+    }
   },
   {
     "id": "ihk-wuppertal",
@@ -753,7 +823,12 @@
     "lon": 6.5853,
     "availability": "online",
     "parser": "A",
-    "url": "https://mittlerer-niederrhein.ihk.de/de/pruefungen/sachkundepruefungen-und-unterrichtungen/zertifizierter-verwalter-weg-verwalter-.html"
+    "url": "https://mittlerer-niederrhein.ihk.de/de/pruefungen/sachkundepruefungen-und-unterrichtungen/zertifizierter-verwalter-weg-verwalter-.html",
+    "fee_verified": {
+      "amount": 199,
+      "checked": "15.12.2026",
+      "source": "IHK-Seite: seit dem 1. Januar 2026 199 Euro"
+    }
   },
   {
     "id": "ihk-hagen",
@@ -764,7 +839,12 @@
     "lon": 7.4633,
     "availability": "online_js",
     "parser": "C",
-    "url": "https://www.ihk.de/hagen/servicemarken/branchen/dienstleistungen/pruefung-zertifizierter-verwalter-5008336"
+    "url": "https://www.ihk.de/hagen/servicemarken/branchen/dienstleistungen/pruefung-zertifizierter-verwalter-5008336",
+    "fee_verified": {
+      "amount": 166,
+      "checked": "15.12.2026",
+      "source": "IHK-Seite: Gebühr für die Prüfung aktuell 166,- Euro"
+    }
   },
   {
     "id": "ihk-bochum",
@@ -852,7 +932,12 @@
     "availability": "online",
     "parser": "A",
     "url": "https://www.ihk.de/pfalz/infrastruktur-und-digitale-wirtschaft/sach-und-fachkundepruefungen-unterrichtungen/sachkundepruefung-zertifizierte-weg-verwalter-5970104",
-    "notes": "Termine direkt auf der Seite als Tabelle + Eventliste."
+    "notes": "Termine direkt auf der Seite als Tabelle + Eventliste.",
+    "fee_verified": {
+      "amount": 320,
+      "checked": "15.12.2026",
+      "source": "IHK-Seite: Gebühr für die Prüfung 320,00 €"
+    }
   },
   {
     "id": "ihk-trier",
@@ -903,7 +988,12 @@
     "availability": "online",
     "parser": "A",
     "url": "https://www.ihk.de/dresden/hauptnavigation/gewerbe-und-berufszugang/pruefung-zertifizierter-verwalter-5929696",
-    "lux_check": "dresden"
+    "lux_check": "dresden",
+    "fee_verified": {
+      "amount": 290,
+      "checked": "15.12.2026",
+      "source": "Gebührentarif der IHK Dresden, Ziffer 26.1, und Anmeldeportal"
+    }
   },
   {
     "id": "ihk-leipzig",
@@ -1011,7 +1101,8 @@
     "lon": 12.0833,
     "availability": "online_js",
     "parser": "C",
-    "url": "https://www.ihk.de/gera/ausbildung-weiterbildung/pruefungen-pruefer/sachkundepruefungen/pruefung-zum-zertifizierten-weg-verwalter-5610032"
+    "url": "https://www.ihk.de/gera/ausbildung-weiterbildung/pruefungen-pruefer/sachkundepruefungen/pruefung-zum-zertifizierten-weg-verwalter-5610032",
+    "portal_slug": "gera"
   },
   {
     "id": "ihk-suhl",

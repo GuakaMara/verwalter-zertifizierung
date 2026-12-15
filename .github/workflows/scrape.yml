@@ -80,8 +80,16 @@ jobs:
           ALERT_SMTP_USER: ${{ secrets.ALERT_SMTP_USER }}
           ALERT_SMTP_PASS: ${{ secrets.ALERT_SMTP_PASS }}
 
+      - name: Gebühren aus dem Anmeldeportal (verlässlicher als Beträge aus dem Seitentext)
+        continue-on-error: true
+        run: python3 scripts/portal_fees.py
+
       - name: Bundle aktualisieren
         run: python3 scripts/build_bundle.py
+
+      - name: Statische Seiten erzeugen (Startseite ohne JavaScript, Kammerseiten, Sitemap)
+        # Ein Fehler hier darf die neuen Termine nicht aufhalten. Er wird in data/static_fehler.log vermerkt.
+        run: python3 scripts/build_static.py || echo "$(date -u +%FT%TZ) build_static im Scraper-Lauf fehlgeschlagen" >> data/static_fehler.log
 
       - name: Änderungen committen und deployen
         run: |
