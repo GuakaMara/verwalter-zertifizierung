@@ -622,6 +622,8 @@ def start_block(daten, news):
     kommend, eintraege = daten["kommend"], daten["eintraege"]
     n_eigene = sum(1 for e in kommend if not e.get("via"))
     n_bezirke = len({e["ihk"] for e in eintraege})
+    # wie die App: jede Prüfung einmal zählen, auch wenn sie bei mehreren verweisenden Kammern erscheint
+    n_pruefungen = len({(e["schr"], e.get("via") or e["ihk"]) for e in kommend})
     laender = sorted({e["state"] for e in eintraege if e["state"]})
 
     def nav(href, voll, kurz_):
@@ -674,7 +676,7 @@ def start_block(daten, news):
         '<div style="display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin-bottom:16px">'
         f'<select aria-label="Bundesland" style="{wahl}"><option>Alle Bundesländer</option>' + "".join(f"<option>{esc(l)}</option>" for l in laender) + "</select>"
         f'<select aria-label="Sortierung" style="{wahl}"><option>Nach Datum</option><option>Günstigste zuerst</option></select>'
-        f'<span style="font-size:14px;color:#64748b;margin-left:auto">{len(kommend)} Termine</span></div>'
+        f'<span style="font-size:14px;color:#64748b;margin-left:auto">{n_pruefungen} Termine</span></div>'
         + "".join(karten)
         + '<a href="/termine/" style="display:block;width:100%;padding:14px;border:1px solid #d1d5db;border-radius:12px;background:#fff;font-size:15px;font-weight:600;color:#475569;text-align:center;margin-top:8px">'
         f"Alle {n_eigene} Termine nach IHK ansehen</a></section>"
