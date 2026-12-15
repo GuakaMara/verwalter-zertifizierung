@@ -66,6 +66,69 @@ LAND_FARBE = {
 }
 LAND_FARBE_STANDARD = "linear-gradient(135deg,#334155,#64748b)"
 
+# Stadtfotos der Terminkacheln: acht gedeckte Farbtöne, je Stadt fest zugeordnet
+# (data/stadtbilder.json). Das Foto liegt weichgezeichnet unter einem Farbschleier.
+KACHEL_FARBEN = [(30, 96, 70), (146, 68, 46), (28, 78, 128), (20, 104, 116),
+                 (92, 58, 128), (128, 44, 62), (58, 74, 96), (134, 98, 40)]
+BUNDLE = "assets/index-EXWOLlBA.js"
+
+
+def lade_stadtbilder(ziel=None):
+    """Stadt -> (slug, Farbnummer), nur für Fotos, die es als Datei gibt."""
+    basis = Path(ziel) if ziel else ROOT
+    try:
+        liste = json.loads((ROOT / "data" / "stadtbilder.json").read_text(encoding="utf-8"))
+    except Exception:
+        return {}
+    return {e["city"]: (e["slug"], e["farbe"] % len(KACHEL_FARBEN)) for e in liste
+            if (basis / "assets" / "staedte" / f"{e['slug']}.webp").exists()
+            or (ROOT / "assets" / "staedte" / f"{e['slug']}.webp").exists()}
+
+
+STADTBILDER = lade_stadtbilder()
+
+
+def kachel_hintergrund(city, state):
+    """CSS-Wert für background der Kachel; muss zu Kh() im Bundle passen."""
+    if city not in STADTBILDER:
+        return LAND_FARBE.get(state, LAND_FARBE_STANDARD)
+    slug, nr = STADTBILDER[city]
+    r, g, b = KACHEL_FARBEN[nr]
+    dr, dg, db = (round(x * 0.62) for x in (r, g, b))
+    return (f"linear-gradient(180deg,rgba({r},{g},{b},.44) 0%,rgba({r},{g},{b},.54) 45%,rgba({dr},{dg},{db},.88) 100%),"
+            f"url(/assets/staedte/{slug}.webp) center/cover no-repeat,rgb({dr},{dg},{db})")
+
+
+def kachel_js():
+    """Dieselbe Zuordnung als JavaScript für das Bundle (steht direkt vor function z3)."""
+    daten = json.dumps({c: [sl, nr] for c, (sl, nr) in sorted(STADTBILDER.items())}, ensure_ascii=False, separators=(",", ":"))
+    farben = json.dumps([list(f) for f in KACHEL_FARBEN], separators=(",", ":"))
+    return ("const SB=" + daten + ",SF=" + farben + ";function Kh(c){const e=SB[c];if(!e)return null;"
+            "const f=SF[e[1]],r=f[0],g=f[1],b=f[2],k=x=>Math.round(x*.62),p=r+\",\"+g+\",\"+b,q=k(r)+\",\"+k(g)+\",\"+k(b);"
+            "return\"linear-gradient(180deg,rgba(\"+p+\",.44) 0%,rgba(\"+p+\",.54) 45%,rgba(\"+q+\",.88) 100%),"
+            "url(/assets/staedte/\"+e[0]+\".webp) center/cover no-repeat,rgb(\"+q+\")\"}")
+
+
+def setze_kacheln_bundle(ziel):
+    """Trägt Zuordnung und Farben ins Bundle ein. Ändert nur etwas, wenn sich die Liste geändert hat."""
+    pfad = Path(ziel) / BUNDLE
+    if not pfad.exists():
+        return False
+    js = pfad.read_text(encoding="utf-8")
+    neu = kachel_js()
+    alt = re.search(r"const SB=\{.*?\}function z3\(", js, re.S)
+    if alt:
+        js2 = js[:alt.start()] + neu + "function z3(" + js[alt.end():]
+    else:
+        js2 = js.replace("function z3(", neu + "function z3(", 1)
+    alt_q = 'const q=b3[j]||"linear-gradient(135deg,#334155,#64748b)";'
+    neu_q = 'const q=Kh(H)||b3[j]||"linear-gradient(135deg,#334155,#64748b)";'
+    if alt_q in js2:
+        js2 = js2.replace(alt_q, neu_q, 1)
+    if neu_q not in js2:
+        raise RuntimeError("Bundle: Kachel-Funktion z3 nicht gefunden")
+    return schreibe(pfad, js2)
+
 # Offizielle Namen, wo die Registry den Kurznamen führt
 NAME_KORREKTUR = {"ihk-stade": "IHK Elbe-Weser"}
 # Ortsangabe in Klammern, wo die Stadt schon Klammern enthält
@@ -259,7 +322,7 @@ def fuss_html():
 <div class="footer-grid">
 <div class="footer-col"><div class="footer-col-title">verwalter-zertifizierung.de</div><p>Alle IHK-Prüfungstermine für die Zertifizierung zum WEG-Verwalter nach § 26a WEG. Keine offizielle IHK-Seite.</p></div>
 <div class="footer-col"><div class="footer-col-title">Inhalte</div><a href="/termine/">Termine nach IHK</a><a href="/pruefung.html">Prüfungsratgeber</a><a href="/pruefungsfragen.html">Kostenlose Prüfungsfragen</a><a href="/app.html">Prüfungstrainer-App</a></div>
-<div class="footer-col"><div class="footer-col-title">Rechtliches</div><a href="/impressum.html">Impressum</a><a href="/datenschutz.html">Datenschutz</a><a href="/nutzungsbedingungen.html">Nutzungsbedingungen</a><a href="/support.html">Support</a></div>
+<div class="footer-col"><div class="footer-col-title">Rechtliches</div><a href="/impressum.html">Impressum</a><a href="/datenschutz.html">Datenschutz</a><a href="/nutzungsbedingungen.html">Nutzungsbedingungen</a><a href="/bildnachweise.html">Bildnachweise</a><a href="/support.html">Support</a></div>
 <div class="footer-col"><div class="footer-col-title">App</div><a href="{APP_STORE}" rel="noopener">iOS: Im App Store</a><span>Android: in Planung</span></div>
 </div>
 <div class="footer-bottom"><span>© 2026 Krähenweg Ventures · Heidelberg · <a href="/nutzungsbedingungen.html">Datenbankschutz gem. §§ 87a ff. UrhG</a></span><span>Alle Angaben ohne Gewähr.</span></div>
@@ -581,7 +644,7 @@ BTN = "background:none;border:none;color:#475569;cursor:pointer;border-radius:6p
 
 
 def start_karte(e):
-    farbe = LAND_FARBE.get(e["state"], LAND_FARBE_STANDARD)
+    farbe = kachel_hintergrund(e["city"], e["state"])
     via = (f'<div style="font-size:12px;color:#b45309;margin-top:2px;font-weight:600">Prüfung findet bei der {esc(e["via"])} statt</div>'
            if e.get("via") else "")
     return (
@@ -693,7 +756,7 @@ def start_block(daten, news):
         f'<div><div style="{fuss_t}">Inhalte</div><div style="{fuss_sp}"><a href="/termine/" style="{fuss_a}">Termine nach IHK</a><a href="/pruefung.html" style="{fuss_a}">Prüfungsratgeber</a>'
         f'<a href="/pruefungsfragen.html" style="{fuss_a}">Kostenlose Prüfungsfragen</a><a href="/app.html" style="{fuss_a}">Prüfungstrainer-App</a></div></div>'
         f'<div><div style="{fuss_t}">Rechtliches</div><div style="{fuss_sp}"><a href="/impressum.html" style="{fuss_a}">Impressum</a><a href="/datenschutz.html" style="{fuss_a}">Datenschutz</a>'
-        f'<a href="/nutzungsbedingungen.html" style="{fuss_a}">Nutzungsbedingungen</a><a href="/support.html" style="{fuss_a}">Support</a></div></div>'
+        f'<a href="/nutzungsbedingungen.html" style="{fuss_a}">Nutzungsbedingungen</a><a href="/bildnachweise.html" style="{fuss_a}">Bildnachweise</a><a href="/support.html" style="{fuss_a}">Support</a></div></div>'
         f'<div><div style="{fuss_t}">App</div><a href="{APP_STORE}" style="{fuss_a};display:block;margin-bottom:2px">iOS: Im App Store</a><span style="font-size:13px;color:#94a3b8">Android: in Planung</span></div></div>'
         '<div style="border-top:1px solid #e5e7eb;padding-top:16px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px;font-size:12px;color:#94a3b8">'
         '<span>© 2026 Krähenweg Ventures · Heidelberg · <a href="/nutzungsbedingungen.html" style="color:#94a3b8">Datenbankschutz gem. §§ 87a ff. UrhG</a></span><span>Alle Angaben ohne Gewähr.</span></div></footer>'
@@ -710,6 +773,45 @@ def setze_start_block(index_html, block):
     if leer not in index_html:
         raise RuntimeError('index.html: <div id="root"></div> nicht gefunden')
     return index_html.replace(leer, '<div id="root">' + neu + "</div>", 1)
+
+
+# ───────────────────────── Bildnachweise ─────────────────────────
+
+# Angaben, die Commons nicht sauber als Namen liefert
+URHEBER_KORREKTUR = {"Gießen": "Bitchen (Wikimedia Commons)", "Würzburg": "Rainer Lippert", "Stuttgart": "Julian Herzog"}
+
+
+def bildnachweise_seite():
+    try:
+        liste = json.loads((ROOT / "data" / "bildnachweise.json").read_text(encoding="utf-8"))
+    except Exception:
+        liste = []
+    zeilen = []
+    for n in sorted(liste, key=lambda n: n["city"]):
+        urheber = URHEBER_KORREKTUR.get(n["city"]) or n.get("urheber") or "unbekannt"
+        urheber = re.sub(r"\s+,", ",", urheber)
+        urheber = re.sub(r"\(\s+", "(", re.sub(r"\s+\)", ")", urheber))
+        liz = esc(n.get("lizenz") or "")
+        if n.get("lizenz_url"):
+            liz = f'<a href="{esc(n["lizenz_url"])}" rel="noopener nofollow">{liz}</a>'
+        quelle = f'<a href="{esc(n["quelle"])}" rel="noopener nofollow">Commons</a>' if n.get("quelle") else "Wikimedia Commons"
+        zeilen.append(f'<tr><td>{esc(n["city"])}</td><td>{esc(n["motiv"])}</td><td>{esc(urheber)}</td><td>{liz}</td><td>{quelle}</td></tr>')
+    titel = "Bildnachweise | verwalter-zertifizierung.de"
+    beschr = "Urheber und Lizenzen der Stadtfotos auf verwalter-zertifizierung.de."
+    kopf = kopf_html(titel, beschr, "/bildnachweise.html").replace('content="index, follow"', 'content="noindex, follow"')
+    krume = '<div class="krume"><a href="/">Startseite</a><b aria-hidden="true">/</b>Bildnachweise</div>'
+    inhalt = ('<section class="karte"><h2>Stadtfotos der Terminübersicht</h2>'
+              '<p>Die Fotos in den Kacheln der Terminübersicht stammen von Wikimedia Commons. '
+              'Sie wurden für diese Seite zugeschnitten, verkleinert, weichgezeichnet und farbig überlagert. '
+              'Die Fotos stehen unter der jeweils genannten Lizenz; bearbeitete Fassungen von Fotos unter einer '
+              'Lizenz mit Weitergabe unter gleichen Bedingungen stehen unter derselben Lizenz.</p>'
+              '<div style="overflow-x:auto"><table class="tabelle"><thead><tr><th>Stadt</th><th>Motiv</th><th>Urheber</th><th>Lizenz</th><th>Quelle</th></tr></thead><tbody>'
+              + "".join(zeilen) + '</tbody></table></div>'
+              '<p class="leise">Ein Hinweis fehlt oder stimmt nicht? Schreib an '
+              '<a href="mailto:wegtrainer.app@gmail.com">wegtrainer.app@gmail.com</a>, dann wird es korrigiert.</p></section>\n')
+    return (kopf + nav_html("")
+            + f'<header class="kopf"><div class="kopf-inner">{krume}<h1>Bildnachweise</h1><p>Urheber und Lizenzen der verwendeten Stadtfotos.</p></div></header>\n'
+            + "<main>\n" + inhalt + "</main>\n" + fuss_html())
 
 
 # ───────────────────────── Schreiben, Sitemap ─────────────────────────
@@ -750,6 +852,12 @@ def main(ziel=None, heute=None):
     block = start_block(daten, lade_news())
     geaendert = schreibe(index, setze_start_block(index.read_text(encoding="utf-8"), block))
     print(f"   {'✏️ ' if geaendert else '＝'} index.html: Vorab-Ansicht mit {min(10, len(daten['kommend']))} Terminen ({len(block) // 1024} KB)")
+
+    # Stadtfotos: Zuordnung ins Bundle, Seite mit Bildnachweisen
+    if setze_kacheln_bundle(ziel):
+        print(f"   ✏️  Bundle: Stadtfotos für {len(STADTBILDER)} Orte eingetragen")
+    geaendert = schreibe(ziel / "bildnachweise.html", bildnachweise_seite())
+    print(f"   {'✏️ ' if geaendert else '＝'} bildnachweise.html")
 
     # Kammerseiten und Übersicht
     n = 0

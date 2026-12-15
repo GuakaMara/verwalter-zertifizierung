@@ -29,7 +29,7 @@ git config user.name "github-actions[bot]"
 git config user.email "github-actions[bot]@users.noreply.github.com"
 
 # Erzeugte Seiten (scripts/build_static.py): Startseite, Kammerseiten, Ratgeber, Sitemap
-STATIC_PATHS="index.html sitemap.xml termine pruefung.html"
+STATIC_PATHS="index.html sitemap.xml termine pruefung.html bildnachweise.html"
 
 stage() {
   if [ "$MODE" = "scraper" ]; then
