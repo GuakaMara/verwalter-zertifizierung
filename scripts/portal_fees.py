@@ -31,9 +31,13 @@ REPEAT = re.compile(r"wiederhol|wdh|(^|[_\s])m(\s|$)|m[üu]ndl", re.IGNORECASE)
 
 _JS = """
 async (slugs) => {
-  const J = async (u) => { try { const r = await fetch(u); if (!r.ok) return null; return await r.json(); } catch (e) { return null; } };
+  // Jede Anfrage bricht nach 8 Sekunden ab, der ganze Abruf nach 2 Minuten: ein hängendes Portal darf den Lauf nicht aufhalten.
+  const J = async (u) => { const c = new AbortController(); const t = setTimeout(() => c.abort(), 8000);
+    try { const r = await fetch(u, {signal: c.signal}); if (!r.ok) return null; return await r.json(); } catch (e) { return null; } finally { clearTimeout(t); } };
   const out = {};
+  const ende = Date.now() + 120000;
   for (const slug of slugs) {
+    if (Date.now() > ende) { out[slug] = null; continue; }
     const base = `/fb/api/Elvis/${slug}`;
     const ps = await J(`${base}/Pruefungen`);
     if (!Array.isArray(ps)) { out[slug] = null; continue; }
@@ -126,6 +130,7 @@ def main():
                 browser = p.chromium.launch(headless=True)
                 context = browser.new_context(locale="de-DE")
                 page = context.new_page()
+                page.set_default_timeout(30000)
                 page.goto(PORTAL.format(slug=targets[0][1]), wait_until="domcontentloaded", timeout=30000)
                 raw = page.evaluate(_JS, [slug for _, slug in targets]) or {}
                 browser.close()
