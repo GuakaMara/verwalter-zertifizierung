@@ -10,5 +10,17 @@
     "korrigiert": [],
     "hinweise": [],
     "aenderungen": []
+  },
+  {
+    "zeit": "2026-12-15 04:14",
+    "anlass": "workflow_dispatch",
+    "termine": 142,
+    "kammern": 36,
+    "abbruch": null,
+    "angehalten": [],
+    "freigegeben": [],
+    "korrigiert": [],
+    "hinweise": [],
+    "aenderungen": []
   }
 ]

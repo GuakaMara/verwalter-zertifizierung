@@ -39,7 +39,9 @@
       "confidence": 1.0
     }
   ],
-  "fees": [],
+  "fees": [
+    "275 €"
+  ],
   "keyword_score": "9/12",
   "strategies_used": [
     "section",
@@ -50,5 +52,5 @@
   "from_cache": false,
   "validation_errors": [],
   "validation_warnings": [],
-  "timestamp": "2026-12-15T00:43:28.625724"
+  "timestamp": "2026-12-15T04:11:30.583694"
 }

@@ -50,7 +50,6 @@
     }
   ],
   "fees": [
-    "850 €",
     "285,00 €",
     "200,00 €"
   ],
@@ -63,5 +62,5 @@
   "from_cache": false,
   "validation_errors": [],
   "validation_warnings": [],
-  "timestamp": "2026-12-15T00:40:46.146268"
+  "timestamp": "2026-12-15T04:09:57.313351"
 }
