@@ -4708,5 +4708,13 @@
     "date": "2026-12-14T23:48:44.461884",
     "passed_keywords": true,
     "score": 5
+  },
+  "207861afa695": {
+    "title": "WEG: Tücken beim Verwalterwechsel",
+    "url": "https://www.haufe.de/immobilien/verwaltung/verwalterwechsel-in-der-weg-fallstricke-bei-der-uebernahme_258_705590.html",
+    "date": "2026-12-15T00:31:44.079688",
+    "passed_keywords": true,
+    "score": 9,
+    "published": true
   }
 }
