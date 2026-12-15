@@ -16,6 +16,12 @@ on:
 permissions:
   contents: write
 
+# Scraper und News-Updater schreiben beide ins selbe Bundle. Die gemeinsame Gruppe sorgt dafür,
+# dass immer nur einer von beiden läuft; der andere wartet, statt am Push zu scheitern.
+concurrency:
+  group: website-schreiben
+  cancel-in-progress: false
+
 jobs:
   scrape:
     runs-on: ubuntu-latest
@@ -25,6 +31,8 @@ jobs:
       - name: Checkout Repository
         uses: actions/checkout@v4
         with:
+          # Immer den aktuellen Stand von main holen (nicht den Stand vom Zeitpunkt der Auslösung)
+          ref: main
           token: ${{ secrets.GITHUB_TOKEN }}
 
       - name: Setup Python
@@ -77,23 +85,7 @@ jobs:
 
       - name: Änderungen committen und deployen
         run: |
-          git config user.name "github-actions[bot]"
-          git config user.email "github-actions[bot]@users.noreply.github.com"
-          
-          git add data/ assets/
-          
-          if git diff --cached --quiet; then
-            echo "ℹ️  Keine Änderungen — nichts zu committen"
-          else
-            DATUM=$(date +%d.%m.%Y)
-            TERMINE=$(python3 -c "
-          import json
-          data = json.load(open('data/ihk_exam_dates.json'))
-          n = sum(1 for d in data if d.get('exam_events'))
-          print(n)
-          " 2>/dev/null || echo "?")
-            
-            git commit -m "🔄 Scraper-Update $DATUM — $TERMINE IHKs mit Terminen"
-            git push
-            echo "✅ Änderungen gepusht"
-          fi
+          DATUM=$(date +%d.%m.%Y)
+          TERMINE=$(python3 -c "import json; print(sum(1 for d in json.load(open('data/ihk_exam_dates.json')) if d.get('exam_events')))" 2>/dev/null || echo "?")
+          # Push mit Absicherung: wird er abgelehnt, weil sich main geändert hat, wird neu aufgesetzt
+          bash scripts/ci_publish.sh scraper "🔄 Scraper-Update $DATUM — $TERMINE IHKs mit Terminen"

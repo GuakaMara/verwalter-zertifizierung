@@ -10,6 +10,11 @@ on:
 permissions:
   contents: write
 
+# Gleiche Gruppe wie der Scraper: beide schreiben ins selbe Bundle und laufen deshalb nie gleichzeitig.
+concurrency:
+  group: website-schreiben
+  cancel-in-progress: false
+
 jobs:
   update-news:
     runs-on: ubuntu-latest
@@ -19,6 +24,8 @@ jobs:
       - name: Checkout Repository
         uses: actions/checkout@v4
         with:
+          # Immer den aktuellen Stand von main holen (nicht den Stand vom Zeitpunkt der Auslösung)
+          ref: main
           token: ${{ secrets.GITHUB_TOKEN }}
 
       - name: Setup Python
@@ -41,18 +48,6 @@ jobs:
           PEXELS_API_KEY: ${{ secrets.PEXELS_API_KEY }}
       - name: Änderungen committen und deployen
         run: |
-          git config user.name "github-actions[bot]"
-          git config user.email "github-actions[bot]@users.noreply.github.com"
-          
-          git add assets/ data/news_seen.json data/news_images_done.json
-          
-          if git diff --cached --quiet; then
-            echo "ℹ️  Keine neuen Artikel — nichts zu committen"
-          else
-            DATUM=$(date +%d.%m.%Y)
-            NEUE=$(git diff --cached --stat assets/ | grep -c "changed" || echo "0")
-            
-            git commit -m "📰 News-Update $DATUM"
-            git push
-            echo "✅ Neue Artikel veröffentlicht"
-          fi
+          DATUM=$(date +%d.%m.%Y)
+          # Push mit Absicherung: wird er abgelehnt, weil sich main geändert hat, wird neu aufgesetzt
+          bash scripts/ci_publish.sh news "📰 News-Update $DATUM"
