@@ -4716,5 +4716,30 @@
     "passed_keywords": true,
     "score": 9,
     "published": true
+  },
+  "d0866bf14484": {
+    "title": "Referentenentwurf zur KWKG-Novelle: Ministerium will Förderung für kleine Blockheizkraftwerke kürzen",
+    "url": "https://www.haufe.de/immobilien/verwaltung/eigenstromversorgung-fuer-eigentuemergemeinschaften_258_386900.html",
+    "date": "2026-12-16T01:42:25.285685",
+    "passed_keywords": true,
+    "score": 5
+  },
+  "3b6b0272271b": {
+    "title": "Ende der Übergangsfrist: Asbest: Das gilt ab 20.12.2026 für Auftraggeber und Betriebe",
+    "url": "https://www.haufe.de/immobilien/wirtschaft-politik/asbesthaltige-baustoffe-vorsicht-bei-asbestsanierungen_84342_399654.html",
+    "date": "2026-12-16T01:42:25.285707",
+    "passed_keywords": false
+  },
+  "72c0cec228aa": {
+    "title": "EZB-Showdown im Dezember: 40 Prozent der Institute erwarten steigende Bauzinsen",
+    "url": "https://www.haufe.de/immobilien/investment/immobilienfinanzierung-die-zinswende-ist-da_256_455806.html",
+    "date": "2026-12-16T01:42:25.285727",
+    "passed_keywords": false
+  },
+  "ac66d3fa0196": {
+    "title": "Empfehlungen an Justizministerin Hubig: Experten schlagen Bußgeld erst ab 30 Prozent Mietaufschlag vor",
+    "url": "https://www.haufe.de/immobilien/wirtschaft-politik/bundestag-beraet-ueber-schaerferen-mietwucher-paragrafen_84342_507688.html",
+    "date": "2026-12-16T01:42:25.285752",
+    "passed_keywords": false
   }
 }
