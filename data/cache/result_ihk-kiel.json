@@ -30,19 +30,6 @@
   "exam_events": [
     {
       "dates": [
-        "16.11.2026"
-      ],
-      "type": "combined",
-      "schriftlich": "09.11.2026",
-      "muendlich": "16.11.2026",
-      "anmeldeschluss": "19.10.2026",
-      "status": "unknown",
-      "source": "table",
-      "evidence": "9. November 2026 / 16. November 2026 19. Oktober 2026",
-      "confidence": 1.0
-    },
-    {
-      "dates": [
         "04.02.2027",
         "14.01.2027",
         "11.02.2027"
@@ -128,7 +115,10 @@
   "validation_errors": [],
   "validation_warnings": [
     "Datum in der Vergangenheit: 09.11.2026",
-    "Datum in der Vergangenheit: 19.10.2026"
+    "Datum in der Vergangenheit: 19.10.2026",
+    "Datum in der Vergangenheit: 16.11.2026",
+    "Event komplett vergangen, entfernt: 09.11.2026, 19.10.2026, 16.11.2026",
+    "ENTFERNTE Termine: 16.11.2026"
   ],
-  "timestamp": "2026-12-15T04:13:25.497788"
+  "timestamp": "2026-12-16T02:45:58.941858"
 }

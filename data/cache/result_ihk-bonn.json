@@ -109,10 +109,10 @@
     }
   ],
   "fees": [
-    "126 €",
     "248 €",
+    "181 €",
     "145 €",
-    "181 €"
+    "126 €"
   ],
   "keyword_score": "8/12",
   "strategies_used": [
@@ -126,5 +126,5 @@
     "Datum in der Vergangenheit: 23.01.2026",
     "Event komplett vergangen, entfernt: 23.01.2026"
   ],
-  "timestamp": "2026-12-15T04:11:55.232662"
+  "timestamp": "2026-12-16T02:44:15.741545"
 }

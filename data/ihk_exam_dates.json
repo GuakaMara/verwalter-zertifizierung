@@ -97,7 +97,7 @@
     "validation_warnings": [
       "Datum in der Vergangenheit: 23.10.2026"
     ],
-    "timestamp": "2026-12-15T04:05:04.524326"
+    "timestamp": "2026-12-16T02:36:50.018480"
   },
   {
     "id": "ihk-reutlingen",
@@ -122,10 +122,10 @@
     "status": "ok",
     "stage": "parser_c",
     "dates_2026": [
-      "05.04.2027",
-      "21.04.2027",
       "14.06.2027",
+      "21.04.2027",
       "15.03.2027",
+      "05.04.2027",
       "30.06.2027",
       "24.05.2027"
     ],
@@ -162,9 +162,9 @@
       }
     ],
     "fees": [
-      "250.00 €",
+      "250 €",
       "150 €",
-      "250 €"
+      "250.00 €"
     ],
     "keyword_score": "9/12",
     "strategies_used": [
@@ -174,7 +174,7 @@
     "from_cache": false,
     "validation_errors": [],
     "validation_warnings": [],
-    "timestamp": "2026-12-15T04:05:10.911189"
+    "timestamp": "2026-12-16T02:36:57.411198"
   },
   {
     "id": "ihk-karlsruhe",
@@ -252,8 +252,8 @@
       }
     ],
     "fees": [
-      "145 €",
       "50 €",
+      "145 €",
       "240 €"
     ],
     "keyword_score": "9/12",
@@ -266,7 +266,7 @@
     "from_cache": false,
     "validation_errors": [],
     "validation_warnings": [],
-    "timestamp": "2026-12-15T04:05:34.848873"
+    "timestamp": "2026-12-16T02:37:24.332207"
   },
   {
     "id": "ihk-konstanz",
@@ -361,8 +361,8 @@
       }
     ],
     "fees": [
-      "151,00 €",
-      "265,00 €"
+      "265,00 €",
+      "151,00 €"
     ],
     "keyword_score": "7/12",
     "strategies_used": [
@@ -374,7 +374,7 @@
     "from_cache": false,
     "validation_errors": [],
     "validation_warnings": [],
-    "timestamp": "2026-12-15T04:05:40.963566"
+    "timestamp": "2026-12-16T02:37:31.597321"
   },
   {
     "id": "ihk-heilbronn",
@@ -386,21 +386,21 @@
     "status": "ok",
     "stage": "parser_c",
     "dates_2026": [
-      "29.07.2027",
-      "04.06.2027",
-      "30.04.2027",
-      "03.06.2027",
-      "30.07.2027",
-      "03.12.2027",
       "14.10.2027",
-      "04.07.2027",
-      "14.11.2027",
+      "30.07.2027",
+      "02.12.2027",
+      "03.12.2027",
+      "30.04.2027",
+      "04.06.2027",
       "29.04.2027",
+      "17.05.2027",
+      "15.10.2027",
+      "03.06.2027",
       "26.09.2027",
       "11.04.2027",
-      "02.12.2027",
-      "17.05.2027",
-      "15.10.2027"
+      "29.07.2027",
+      "14.11.2027",
+      "04.07.2027"
     ],
     "exam_events": [
       {
@@ -509,9 +509,9 @@
     ],
     "fees": [
       "120,00 €",
+      "69,00 €",
       "200.00 €",
-      "200,00 €",
-      "69,00 €"
+      "200,00 €"
     ],
     "keyword_score": "9/12",
     "strategies_used": [
@@ -526,7 +526,7 @@
       "Datum in der Vergangenheit: 23.10.2026",
       "Event komplett vergangen, entfernt: 22.10.2026, 23.10.2026"
     ],
-    "timestamp": "2026-12-15T04:05:46.842215"
+    "timestamp": "2026-12-16T02:37:38.987429"
   },
   {
     "id": "ihk-freiburg",
@@ -538,18 +538,18 @@
     "status": "ok",
     "stage": "parser_c",
     "dates_2026": [
+      "18.01.2027",
       "02.02.2027",
-      "03.02.2027",
-      "24.06.2027",
+      "01.12.2027",
+      "06.10.2027",
       "08.06.2027",
       "04.10.2027",
-      "23.06.2027",
-      "01.12.2027",
+      "19.09.2027",
       "15.11.2027",
       "30.11.2027",
-      "06.10.2027",
-      "19.09.2027",
-      "18.01.2027"
+      "23.06.2027",
+      "24.06.2027",
+      "03.02.2027"
     ],
     "exam_events": [
       {
@@ -614,10 +614,10 @@
       }
     ],
     "fees": [
-      "250.00 €",
+      "250 €",
       "50,00 €",
-      "170 €",
-      "250 €"
+      "250.00 €",
+      "170 €"
     ],
     "keyword_score": "10/12",
     "strategies_used": [
@@ -627,7 +627,7 @@
     "from_cache": false,
     "validation_errors": [],
     "validation_warnings": [],
-    "timestamp": "2026-12-15T04:06:17.963309"
+    "timestamp": "2026-12-16T02:38:12.824590"
   },
   {
     "id": "ihk-pforzheim",
@@ -789,7 +789,7 @@
     "validation_warnings": [
       "Datum in der Vergangenheit: 25.03.2026"
     ],
-    "timestamp": "2026-12-15T04:06:56.167832"
+    "timestamp": "2026-12-16T02:38:40.394501"
   },
   {
     "id": "ihk-nuernberg",
@@ -991,7 +991,7 @@
     "from_cache": false,
     "validation_errors": [],
     "validation_warnings": [],
-    "timestamp": "2026-12-15T04:07:02.188384"
+    "timestamp": "2026-12-16T02:38:47.731626"
   },
   {
     "id": "ihk-bayreuth",
@@ -1015,16 +1015,16 @@
     "status": "ok",
     "stage": "parser_c",
     "dates_2026": [
-      "23.09.2027",
-      "12.09.2027",
-      "05.05.2027",
-      "28.07.2027",
-      "24.01.2027",
       "04.02.2027",
-      "24.04.2027",
-      "17.07.2027",
+      "04.11.2027",
+      "28.07.2027",
+      "05.05.2027",
+      "24.01.2027",
       "24.10.2027",
-      "04.11.2027"
+      "24.04.2027",
+      "23.09.2027",
+      "17.07.2027",
+      "12.09.2027"
     ],
     "exam_events": [
       {
@@ -1114,7 +1114,7 @@
     "from_cache": false,
     "validation_errors": [],
     "validation_warnings": [],
-    "timestamp": "2026-12-15T04:07:08.015047"
+    "timestamp": "2026-12-16T02:38:54.879980"
   },
   {
     "id": "ihk-passau",
@@ -1186,7 +1186,7 @@
         "anmeldeschluss": "29.12.2026",
         "status": "unknown",
         "source": "table",
-        "evidence": "12.01.2027 13.01.2027 29.12.2026 verfügbar",
+        "evidence": "12.01.2027 13.01.2027 29.12.2026 nicht verfügbar",
         "confidence": 1.0
       },
       {
@@ -1296,7 +1296,7 @@
       "Event komplett vergangen, entfernt: 05.05.2026, 06.05.2026, 21.04.2026",
       "Event komplett vergangen, entfernt: 13.10.2026, 14.10.2026, 29.09.2026"
     ],
-    "timestamp": "2026-12-15T04:07:40.014542"
+    "timestamp": "2026-12-16T02:39:29.002496"
   },
   {
     "id": "ihk-coburg",
@@ -1389,7 +1389,7 @@
     "from_cache": false,
     "validation_errors": [],
     "validation_warnings": [],
-    "timestamp": "2026-12-15T04:07:46.089532"
+    "timestamp": "2026-12-16T02:39:36.394393"
   },
   {
     "id": "ihk-wuerzburg",
@@ -1425,7 +1425,7 @@
     "status": "ok",
     "stage": "parser_a",
     "dates_2026": [
-      "03.12.2026",
+      "04.01.2027",
       "06.05.2027",
       "07.07.2027",
       "09.12.2027",
@@ -1436,35 +1436,15 @@
       "11.02.2027",
       "14.01.2027",
       "15.07.2027",
-      "16.09.2026",
       "18.03.2027",
-      "18.11.2026",
       "23.06.2027",
       "23.09.2027",
       "24.02.2027",
-      "24.09.2026",
       "24.11.2027",
       "27.08.2027",
-      "28.01.2027",
-      "28.10.2026",
-      "31.08.2026"
+      "28.01.2027"
     ],
     "exam_events": [
-      {
-        "dates": [
-          "18.11.2026",
-          "03.12.2026",
-          "02.12.2026"
-        ],
-        "type": "combined",
-        "schriftlich": "18.11.2026",
-        "muendlich": "02.12.2026",
-        "anmeldeschluss": "28.10.2026",
-        "status": "unknown",
-        "source": "table",
-        "evidence": "Schriftlich 18.11.2026 Mündlich 02.12./03.12.2026 28.10.2026",
-        "confidence": 1.0
-      },
       {
         "dates": [
           "28.01.2027",
@@ -1563,10 +1543,10 @@
       }
     ],
     "fees": [
-      "360,00 €",
+      "65,00 €",
       "330,00 €",
       "250,00 €",
-      "65,00 €",
+      "360,00 €",
       "50,00 €",
       "280,00 €"
     ],
@@ -1580,14 +1560,9 @@
     "from_cache": false,
     "validation_errors": [],
     "validation_warnings": [
-      "Datum in der Vergangenheit: 16.09.2026",
-      "Datum in der Vergangenheit: 24.09.2026",
-      "Datum in der Vergangenheit: 23.09.2026",
-      "Datum in der Vergangenheit: 31.08.2026",
-      "Datum in der Vergangenheit: 28.10.2026",
-      "Event komplett vergangen, entfernt: 16.09.2026, 24.09.2026, 23.09.2026, 31.08.2026"
+      "ENTFERNTE Termine: 02.12.2026, 03.12.2026, 18.11.2026"
     ],
-    "timestamp": "2026-12-15T04:07:51.934147"
+    "timestamp": "2026-12-16T02:39:44.173856"
   },
   {
     "id": "ihk-potsdam",
@@ -1638,12 +1613,12 @@
     "status": "ok",
     "stage": "parser_c",
     "dates_2026": [
-      "28.04.2027",
-      "31.03.2027",
-      "12.05.2027",
+      "19.05.2027",
       "21.04.2027",
-      "14.04.2027",
-      "19.05.2027"
+      "28.04.2027",
+      "12.05.2027",
+      "31.03.2027",
+      "14.04.2027"
     ],
     "exam_events": [
       {
@@ -1689,7 +1664,7 @@
     "from_cache": false,
     "validation_errors": [],
     "validation_warnings": [],
-    "timestamp": "2026-12-15T04:07:57.805781"
+    "timestamp": "2026-12-16T02:39:51.392708"
   },
   {
     "id": "ihk-hamburg",
@@ -1779,7 +1754,7 @@
       "Event komplett vergangen, entfernt: 08.06.2026",
       "ENTFERNTE Termine: 04.05.2026, 06.04.2026, 08.06.2026, 11.05.2026"
     ],
-    "timestamp": "2026-12-15T04:08:54.689076"
+    "timestamp": "2026-12-16T02:40:53.954609"
   },
   {
     "id": "ihk-frankfurt",
@@ -1915,7 +1890,7 @@
     "from_cache": false,
     "validation_errors": [],
     "validation_warnings": [],
-    "timestamp": "2026-12-15T04:09:00.396400"
+    "timestamp": "2026-12-16T02:41:00.986461"
   },
   {
     "id": "ihk-darmstadt",
@@ -1939,8 +1914,8 @@
     "status": "ok",
     "stage": "parser_c",
     "dates_2026": [
-      "26.04.2027",
-      "05.04.2027"
+      "05.04.2027",
+      "26.04.2027"
     ],
     "exam_events": [
       {
@@ -1967,7 +1942,7 @@
     "from_cache": false,
     "validation_errors": [],
     "validation_warnings": [],
-    "timestamp": "2026-12-15T04:09:06.319548"
+    "timestamp": "2026-12-16T02:41:08.156532"
   },
   {
     "id": "ihk-giessen",
@@ -2021,8 +1996,8 @@
       }
     ],
     "fees": [
-      "285,00 €",
-      "200,00 €"
+      "200,00 €",
+      "285,00 €"
     ],
     "keyword_score": "9/12",
     "strategies_used": [
@@ -2033,7 +2008,7 @@
     "from_cache": false,
     "validation_errors": [],
     "validation_warnings": [],
-    "timestamp": "2026-12-15T04:09:57.313351"
+    "timestamp": "2026-12-16T02:42:01.407783"
   },
   {
     "id": "ihk-wiesbaden",
@@ -2110,7 +2085,7 @@
       "Datum in der Vergangenheit: 29.09.2026",
       "Event komplett vergangen, entfernt: 17.09.2026, 29.09.2026"
     ],
-    "timestamp": "2026-12-15T04:10:03.208877"
+    "timestamp": "2026-12-16T02:42:08.665915"
   },
   {
     "id": "ihk-fulda",
@@ -2241,7 +2216,7 @@
     "from_cache": false,
     "validation_errors": [],
     "validation_warnings": [],
-    "timestamp": "2026-12-15T04:10:11.298232"
+    "timestamp": "2026-12-16T02:42:17.844803"
   },
   {
     "id": "ihk-schwerin",
@@ -2306,7 +2281,7 @@
       "Event komplett vergangen, entfernt: 02.07.2026, 03.07.2026, 21.05.2026",
       "Event komplett vergangen, entfernt: 08.10.2026, 09.10.2026, 27.08.2026"
     ],
-    "timestamp": "2026-12-15T04:10:17.197158"
+    "timestamp": "2026-12-16T02:42:24.919093"
   },
   {
     "id": "ihk-neubrandenburg",
@@ -2319,9 +2294,9 @@
     "stage": "parser_c",
     "dates_2026": [
       "18.05.2027",
-      "27.10.2027",
       "13.10.2027",
-      "04.05.2027"
+      "04.05.2027",
+      "27.10.2027"
     ],
     "exam_events": [
       {
@@ -2364,7 +2339,7 @@
     "from_cache": false,
     "validation_errors": [],
     "validation_warnings": [],
-    "timestamp": "2026-12-15T04:10:23.392565"
+    "timestamp": "2026-12-16T02:42:32.139753"
   },
   {
     "id": "ihk-hannover",
@@ -2376,21 +2351,21 @@
     "status": "ok",
     "stage": "parser_c",
     "dates_2026": [
-      "21.01.2027",
-      "09.09.2027",
-      "26.12.2026",
       "26.01.2027",
-      "02.09.2027",
-      "25.02.2027",
-      "29.06.2027",
-      "02.06.2027",
-      "27.03.2027",
       "16.04.2027",
+      "15.02.2027",
+      "27.03.2027",
+      "22.06.2027",
       "15.01.2027",
       "13.08.2027",
+      "09.09.2027",
+      "25.02.2027",
       "22.04.2027",
-      "22.06.2027",
-      "15.02.2027"
+      "26.12.2026",
+      "21.01.2027",
+      "02.06.2027",
+      "02.09.2027",
+      "29.06.2027"
     ],
     "exam_events": [
       {
@@ -2470,10 +2445,10 @@
       }
     ],
     "fees": [
-      "343.00 €",
       "317 €",
-      "173 €",
-      "185 €"
+      "343.00 €",
+      "185 €",
+      "173 €"
     ],
     "keyword_score": "10/12",
     "strategies_used": [
@@ -2483,7 +2458,7 @@
     "from_cache": false,
     "validation_errors": [],
     "validation_warnings": [],
-    "timestamp": "2026-12-15T04:10:52.747781"
+    "timestamp": "2026-12-16T02:43:04.018741"
   },
   {
     "id": "ihk-braunschweig",
@@ -2595,10 +2570,10 @@
       }
     ],
     "fees": [
-      "170,00 €",
+      "122,50 €",
       "245,00 €",
       "85,00 €",
-      "122,50 €"
+      "170,00 €"
     ],
     "keyword_score": "11/12",
     "strategies_used": [
@@ -2611,7 +2586,7 @@
     "from_cache": false,
     "validation_errors": [],
     "validation_warnings": [],
-    "timestamp": "2026-12-15T04:11:24.743350"
+    "timestamp": "2026-12-16T02:43:38.906542"
   },
   {
     "id": "ihk-oldenburg",
@@ -2704,7 +2679,7 @@
     "from_cache": false,
     "validation_errors": [],
     "validation_warnings": [],
-    "timestamp": "2026-12-15T04:11:30.583694"
+    "timestamp": "2026-12-16T02:43:46.083002"
   },
   {
     "id": "ihk-emden",
@@ -2779,7 +2754,7 @@
     "from_cache": false,
     "validation_errors": [],
     "validation_warnings": [],
-    "timestamp": "2026-12-15T04:11:36.643021"
+    "timestamp": "2026-12-16T02:43:53.266539"
   },
   {
     "id": "ihk-dortmund",
@@ -2883,16 +2858,16 @@
       }
     ],
     "fees": [
-      "117 €",
-      "116 €",
-      "149 €",
-      "293 €",
-      "62 €",
-      "166 €",
-      "100 €",
-      "265 €",
       "125 €",
-      "160 €"
+      "62 €",
+      "149 €",
+      "166 €",
+      "117 €",
+      "293 €",
+      "265 €",
+      "116 €",
+      "160 €",
+      "100 €"
     ],
     "keyword_score": "9/12",
     "strategies_used": [
@@ -2903,7 +2878,7 @@
     "from_cache": false,
     "validation_errors": [],
     "validation_warnings": [],
-    "timestamp": "2026-12-15T04:11:42.797173"
+    "timestamp": "2026-12-16T02:44:00.799880"
   },
   {
     "id": "ihk-bielefeld",
@@ -2975,8 +2950,8 @@
       }
     ],
     "fees": [
-      "290 €",
       "170 €",
+      "290 €",
       "54 €"
     ],
     "keyword_score": "11/12",
@@ -3010,7 +2985,7 @@
       "Event komplett vergangen, entfernt: 19.08.2026, 21.08.2026, 04.08.2026",
       "Event komplett vergangen, entfernt: 21.10.2026, 23.10.2026, 06.10.2026"
     ],
-    "timestamp": "2026-12-15T04:11:49.245935"
+    "timestamp": "2026-12-16T02:44:08.518895"
   },
   {
     "id": "ihk-aachen",
@@ -3134,10 +3109,10 @@
       }
     ],
     "fees": [
-      "126 €",
       "248 €",
+      "181 €",
       "145 €",
-      "181 €"
+      "126 €"
     ],
     "keyword_score": "8/12",
     "strategies_used": [
@@ -3151,7 +3126,7 @@
       "Datum in der Vergangenheit: 23.01.2026",
       "Event komplett vergangen, entfernt: 23.01.2026"
     ],
-    "timestamp": "2026-12-15T04:11:55.232662"
+    "timestamp": "2026-12-16T02:44:15.741545"
   },
   {
     "id": "ihk-wuppertal",
@@ -3275,7 +3250,7 @@
       "Datum in der Vergangenheit: 01.01.2026",
       "Event komplett vergangen, entfernt: 01.01.2026"
     ],
-    "timestamp": "2026-12-15T04:12:01.269833"
+    "timestamp": "2026-12-16T02:44:23.011985"
   },
   {
     "id": "ihk-hagen",
@@ -3297,7 +3272,6 @@
       "09.08.2027",
       "09.09.2027",
       "09.11.2027",
-      "10.11.2026",
       "12.07.2027",
       "12.10.2027",
       "13.04.2027",
@@ -3306,24 +3280,9 @@
       "16.02.2027",
       "16.11.2027",
       "16.12.2026",
-      "17.11.2026",
-      "22.02.2027",
-      "27.10.2026"
+      "22.02.2027"
     ],
     "exam_events": [
-      {
-        "dates": [
-          "17.11.2026"
-        ],
-        "type": "combined",
-        "schriftlich": "10.11.2026",
-        "muendlich": "17.11.2026",
-        "anmeldeschluss": "27.10.2026",
-        "status": "ausgebucht",
-        "source": "table",
-        "evidence": "10.11.2026 - ausgebucht 17.11.2026 - ausgebucht 27.10.2026",
-        "confidence": 1.0
-      },
       {
         "dates": [
           "16.02.2027",
@@ -3424,11 +3383,10 @@
     "validation_errors": [],
     "validation_warnings": [
       "Datum in der Vergangenheit: 03.08.2026",
-      "Datum in der Vergangenheit: 10.11.2026",
-      "Datum in der Vergangenheit: 27.10.2026",
-      "Event komplett vergangen, entfernt: 03.08.2026"
+      "Event komplett vergangen, entfernt: 03.08.2026",
+      "ENTFERNTE Termine: 17.11.2026"
     ],
-    "timestamp": "2026-12-15T04:12:07.445688"
+    "timestamp": "2026-12-16T02:44:30.169358"
   },
   {
     "id": "ihk-bochum",
@@ -3600,8 +3558,8 @@
       }
     ],
     "fees": [
-      "121,00 €",
-      "242,00 €"
+      "242,00 €",
+      "121,00 €"
     ],
     "keyword_score": "9/12",
     "strategies_used": [
@@ -3612,7 +3570,7 @@
     "from_cache": false,
     "validation_errors": [],
     "validation_warnings": [],
-    "timestamp": "2026-12-15T04:12:13.601119"
+    "timestamp": "2026-12-16T02:44:37.271399"
   },
   {
     "id": "ihk-mainz",
@@ -3701,7 +3659,7 @@
     "from_cache": false,
     "validation_errors": [],
     "validation_warnings": [],
-    "timestamp": "2026-12-15T04:12:19.534500"
+    "timestamp": "2026-12-16T02:44:44.500128"
   },
   {
     "id": "ihk-trier",
@@ -3870,7 +3828,7 @@
       "Datum in der Vergangenheit: 21.09.2026",
       "Event komplett vergangen, entfernt: 21.09.2026"
     ],
-    "timestamp": "2026-12-15T04:12:25.600718"
+    "timestamp": "2026-12-16T02:44:51.890219"
   },
   {
     "id": "ihk-leipzig",
@@ -3882,12 +3840,12 @@
     "status": "ok",
     "stage": "parser_c",
     "dates_2026": [
+      "25.08.2027",
+      "11.03.2027",
       "26.05.2027",
       "05.05.2027",
       "15.09.2027",
-      "11.03.2027",
-      "18.02.2027",
-      "25.08.2027"
+      "18.02.2027"
     ],
     "exam_events": [
       {
@@ -3947,7 +3905,7 @@
     "from_cache": false,
     "validation_errors": [],
     "validation_warnings": [],
-    "timestamp": "2026-12-15T04:12:31.350799"
+    "timestamp": "2026-12-16T02:44:59.184477"
   },
   {
     "id": "ihk-chemnitz",
@@ -3971,15 +3929,15 @@
     "status": "ok",
     "stage": "parser_c",
     "dates_2026": [
-      "07.04.2027",
-      "03.02.2027",
-      "03.06.2027",
-      "16.06.2027",
       "06.01.2027",
-      "17.02.2027",
       "21.04.2027",
+      "07.04.2027",
       "22.04.2027",
-      "24.02.2027"
+      "17.02.2027",
+      "24.02.2027",
+      "16.06.2027",
+      "03.06.2027",
+      "03.02.2027"
     ],
     "exam_events": [
       {
@@ -4039,7 +3997,7 @@
     "from_cache": false,
     "validation_errors": [],
     "validation_warnings": [],
-    "timestamp": "2026-12-15T04:13:00.934303"
+    "timestamp": "2026-12-16T02:45:31.445865"
   },
   {
     "id": "ihk-halle",
@@ -4083,19 +4041,6 @@
       "29.03.2027"
     ],
     "exam_events": [
-      {
-        "dates": [
-          "16.11.2026"
-        ],
-        "type": "combined",
-        "schriftlich": "09.11.2026",
-        "muendlich": "16.11.2026",
-        "anmeldeschluss": "19.10.2026",
-        "status": "unknown",
-        "source": "table",
-        "evidence": "9. November 2026 / 16. November 2026 19. Oktober 2026",
-        "confidence": 1.0
-      },
       {
         "dates": [
           "04.02.2027",
@@ -4183,9 +4128,12 @@
     "validation_errors": [],
     "validation_warnings": [
       "Datum in der Vergangenheit: 09.11.2026",
-      "Datum in der Vergangenheit: 19.10.2026"
+      "Datum in der Vergangenheit: 19.10.2026",
+      "Datum in der Vergangenheit: 16.11.2026",
+      "Event komplett vergangen, entfernt: 09.11.2026, 19.10.2026, 16.11.2026",
+      "ENTFERNTE Termine: 16.11.2026"
     ],
-    "timestamp": "2026-12-15T04:13:25.497788"
+    "timestamp": "2026-12-16T02:45:58.941858"
   },
   {
     "id": "ihk-luebeck",
@@ -4233,18 +4181,18 @@
     "status": "ok",
     "stage": "parser_c",
     "dates_2026": [
-      "22.11.2027",
       "26.01.2027",
-      "30.03.2027",
-      "28.09.2027",
-      "20.04.2027",
-      "17.08.2027",
-      "15.06.2027",
-      "19.10.2027",
+      "27.07.2027",
       "13.12.2027",
       "25.05.2027",
+      "19.10.2027",
+      "20.04.2027",
       "16.02.2027",
-      "27.07.2027"
+      "30.03.2027",
+      "15.06.2027",
+      "28.09.2027",
+      "17.08.2027",
+      "22.11.2027"
     ],
     "exam_events": [
       {
@@ -4343,7 +4291,7 @@
     "from_cache": false,
     "validation_errors": [],
     "validation_warnings": [],
-    "timestamp": "2026-12-15T04:13:31.383254"
+    "timestamp": "2026-12-16T02:46:06.370458"
   },
   {
     "id": "ihk-suhl",

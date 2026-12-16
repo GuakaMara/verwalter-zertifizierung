@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-15T04:14:43",
+  "timestamp": "2026-12-16T02:47:13",
   "chambers": {
     "ihk-berlin": {
       "slug": "berlin",
@@ -7,7 +7,7 @@
       "shown": true,
       "variant": "WEG Vollprüfung",
       "kuerzel": "WEG_VP",
-      "fetched": "15.12.2026"
+      "fetched": "16.12.2026"
     },
     "ihk-bielefeld": {
       "slug": "bielefeld",
@@ -15,7 +15,7 @@
       "shown": false,
       "variant": "WEG Vollprüfung",
       "kuerzel": "WEG_VP",
-      "fetched": "15.12.2026"
+      "fetched": "16.12.2026"
     },
     "ihk-braunschweig": {
       "slug": "braunschweig",
@@ -23,7 +23,7 @@
       "shown": true,
       "variant": "WEG Vollprüfung",
       "kuerzel": "WEG_VP",
-      "fetched": "15.12.2026"
+      "fetched": "16.12.2026"
     },
     "ihk-bremen": {
       "slug": "bremen",
@@ -31,7 +31,7 @@
       "shown": true,
       "variant": "WEG Vollprüfung",
       "kuerzel": "WEG_VP",
-      "fetched": "15.12.2026"
+      "fetched": "16.12.2026"
     },
     "ihk-dresden": {
       "slug": "dresden",
@@ -39,7 +39,7 @@
       "shown": true,
       "variant": "WEG Vollprüfung",
       "kuerzel": "WEG_VP",
-      "fetched": "15.12.2026"
+      "fetched": "16.12.2026"
     },
     "ihk-duesseldorf": {
       "slug": "dusseldorf",
@@ -47,7 +47,7 @@
       "shown": true,
       "variant": "WEG Vollprüfung",
       "kuerzel": "WEG_VP",
-      "fetched": "15.12.2026"
+      "fetched": "16.12.2026"
     },
     "ihk-frankfurt": {
       "slug": "frankfurt-am-main",
@@ -55,7 +55,7 @@
       "shown": true,
       "variant": "WEG Vollprüfung",
       "kuerzel": "WEG_VP",
-      "fetched": "15.12.2026"
+      "fetched": "16.12.2026"
     },
     "ihk-freiburg": {
       "slug": "sudlicher-oberrhein",
@@ -63,7 +63,7 @@
       "shown": true,
       "variant": "WEG_S",
       "kuerzel": "WEG_S",
-      "fetched": "15.12.2026"
+      "fetched": "16.12.2026"
     },
     "ihk-gera": {
       "slug": "gera",
@@ -71,7 +71,7 @@
       "shown": true,
       "variant": "WEG Vollprüfung",
       "kuerzel": "WEG_VP",
-      "fetched": "15.12.2026"
+      "fetched": "16.12.2026"
     },
     "ihk-giessen": {
       "slug": "giessen-friedberg",
@@ -79,7 +79,7 @@
       "shown": false,
       "variant": "WEG Vollprüfung",
       "kuerzel": "WEG_VP",
-      "fetched": "15.12.2026"
+      "fetched": "16.12.2026"
     },
     "ihk-hamburg": {
       "slug": "hamburg",
@@ -87,7 +87,7 @@
       "shown": true,
       "variant": "WEG Vollprüfung",
       "kuerzel": "WEG_VP",
-      "fetched": "15.12.2026"
+      "fetched": "16.12.2026"
     },
     "ihk-hannover": {
       "slug": "hannover",
@@ -95,7 +95,7 @@
       "shown": true,
       "variant": "WEG Vollprüfung",
       "kuerzel": "WEG_VP",
-      "fetched": "15.12.2026"
+      "fetched": "16.12.2026"
     },
     "ihk-heilbronn": {
       "slug": "heilbronn-franken",
@@ -103,7 +103,7 @@
       "shown": true,
       "variant": "WEG Vollprüfung",
       "kuerzel": "WEG_VP",
-      "fetched": "15.12.2026"
+      "fetched": "16.12.2026"
     },
     "ihk-karlsruhe": {
       "slug": "karlsruhe",
@@ -111,7 +111,7 @@
       "shown": true,
       "variant": "WEG Vollprüfung",
       "kuerzel": "WEG_VP",
-      "fetched": "15.12.2026"
+      "fetched": "16.12.2026"
     },
     "ihk-kassel": {
       "slug": "kassel-marburg",
@@ -119,7 +119,7 @@
       "shown": false,
       "variant": "WEG Vollprüfung",
       "kuerzel": "WEG_VP",
-      "fetched": "15.12.2026"
+      "fetched": "16.12.2026"
     },
     "ihk-kiel": {
       "slug": "kiel",
@@ -127,7 +127,7 @@
       "shown": true,
       "variant": "WEG Vollprüfung",
       "kuerzel": "WEG_VP",
-      "fetched": "15.12.2026"
+      "fetched": "16.12.2026"
     },
     "ihk-koblenz": {
       "slug": "koblenz",
@@ -135,7 +135,7 @@
       "shown": true,
       "variant": "WEG Vollprüfung",
       "kuerzel": "WEG_VP",
-      "fetched": "15.12.2026"
+      "fetched": "16.12.2026"
     },
     "ihk-leipzig": {
       "slug": "leipzig",
@@ -143,7 +143,7 @@
       "shown": true,
       "variant": "WEG Vollprüfung",
       "kuerzel": "WEG_VP",
-      "fetched": "15.12.2026"
+      "fetched": "16.12.2026"
     },
     "ihk-magdeburg": {
       "slug": "magdeburg",
@@ -151,7 +151,7 @@
       "shown": true,
       "variant": "WEG Vollprüfung",
       "kuerzel": "WEG_VP",
-      "fetched": "15.12.2026"
+      "fetched": "16.12.2026"
     },
     "ihk-muenchen": {
       "slug": "munchen",
@@ -159,7 +159,7 @@
       "shown": true,
       "variant": "WEG Vollprüfung",
       "kuerzel": "WEG_VP",
-      "fetched": "15.12.2026"
+      "fetched": "16.12.2026"
     },
     "ihk-neubrandenburg": {
       "slug": "neubrandenburg",
@@ -167,7 +167,7 @@
       "shown": true,
       "variant": "WEG Vollprüfung",
       "kuerzel": "WEG_VP",
-      "fetched": "15.12.2026"
+      "fetched": "16.12.2026"
     },
     "ihk-regensburg": {
       "slug": "regensburg",
@@ -175,7 +175,7 @@
       "shown": true,
       "variant": "WEG Vollprüfung",
       "kuerzel": "WEG_VP",
-      "fetched": "15.12.2026"
+      "fetched": "16.12.2026"
     },
     "ihk-stade": {
       "slug": "elbe-weser",
@@ -183,7 +183,7 @@
       "shown": true,
       "variant": "WEG Vollprüfung",
       "kuerzel": "WEG_VP",
-      "fetched": "15.12.2026"
+      "fetched": "16.12.2026"
     },
     "ihk-stuttgart": {
       "slug": "region-stuttgart",
@@ -191,7 +191,7 @@
       "shown": true,
       "variant": "WEG Vollprüfung",
       "kuerzel": "WEG_VP",
-      "fetched": "15.12.2026"
+      "fetched": "16.12.2026"
     }
   }
 }
