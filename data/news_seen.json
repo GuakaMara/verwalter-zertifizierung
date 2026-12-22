@@ -4844,5 +4844,31 @@
     "url": "https://www.haufe.de/immobilien/wirtschaft-politik/eeg-erneuerbare-energien-gesetz_84342_559758.html",
     "date": "2026-12-21T13:45:27.974057",
     "passed_keywords": false
+  },
+  "5828b9d22086": {
+    "title": "Vermieter profitieren: Forscher erwarten Mietplus von 6,5 Prozent",
+    "url": "https://www.haufe.de/immobilien/entwicklung-vermarktung/marktanalysen/wohnen-in-deutschland-wird-noch-teurer_84324_139664.html",
+    "date": "2026-12-22T13:08:18.655151",
+    "passed_keywords": false
+  },
+  "ee99b7cc10d3": {
+    "title": "Bilanz eines Umbruchjahres: Gesetze und BGH-Urteile von 2026 schreiben die Regeln neu",
+    "url": "https://www.haufe.de/immobilien/wirtschaft-politik/jahresrueckblick-immobilien-highlights-und-miseren_84342_638224.html",
+    "date": "2026-12-22T13:08:18.655188",
+    "passed_keywords": true,
+    "score": 7
+  },
+  "28cd66e2752d": {
+    "title": "Facility & Property Management: CAFM – Software nicht nur für FM",
+    "url": "https://www.haufe.de/immobilien/verwaltung/facility-property-management-cafm-software-im-check_258_706158.html",
+    "date": "2026-12-22T13:08:18.655198",
+    "passed_keywords": true,
+    "score": 4
+  },
+  "528a2e59bcc6": {
+    "title": "Große BauGB-Novelle: Grünes Licht für Vorrang von Wohnungsbau",
+    "url": "https://www.haufe.de/immobilien/wirtschaft-politik/bundestag-beschliesst-novelle-des-baugesetzbuchs_84342_175786.html",
+    "date": "2026-12-22T13:08:18.655207",
+    "passed_keywords": false
   }
 }
