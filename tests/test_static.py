@@ -201,6 +201,22 @@ try:
     check("Sitemap: lastmod ändert sich nur mit dem Inhalt", all(v["lastmod"] == "2020-01-01" for v in meta2.values()),
           [k for k, v in meta2.items() if v["lastmod"] != "2020-01-01"][:5])
 
+    # ── Startseite: Barrierefreiheit und Schriften (Lighthouse-Bericht vom 24.12.2026) ──
+    bundle = (ROOT / "assets" / "index-EXWOLlBA.js").read_text(encoding="utf-8")
+    start = (tmp / "index.html").read_text(encoding="utf-8")
+    check("Startseite: keine Schriften von Google", all("fonts.googleapis" not in t and "fonts.gstatic" not in t for t in (start, bundle)))
+    check("Startseite: Schriften lokal und vorab geladen", start.count('rel="preload" href="/assets/fonts/') == 4
+          and all((ROOT / "assets" / "fonts" / f).exists() for f in re.findall(r'href="/assets/fonts/([^"]+)"', start)))
+    check("Startseite: Auswahlfelder beschriftet (App und Vorab-Ansicht)",
+          '"aria-label":"Bundesland"' in bundle and '"aria-label":"Sortierung"' in bundle
+          and 'aria-label="Bundesland"' in start and 'aria-label="Sortierung"' in start)
+    check("Startseite: Hauptbereich ausgezeichnet (App und Vorab-Ansicht)", 'id:"termine",role:"main"' in bundle and '<section id="termine" role="main"' in start)
+    vorab = start[start.find("<!--STATISCH:ANFANG"):start.find("<!--STATISCH:ENDE-->")]
+    hell = re.sub(r"<header\b.*?</header>", "", vorab, flags=re.DOTALL)   # im dunklen Kopf ist das helle Grau richtig
+    blass = [m for m in re.findall(r'<(?:span|div|a|p)\b[^>]*color:(#94a3b8|#3b82f6)[^>]*>[^<]{2,}', hell)]
+    check("Startseite: kein blasser Text auf hellem Grund in der Vorab-Ansicht", not blass, blass[:5])
+    check("Startseite: App startet erst nach dem ersten Bild der Vorab-Ansicht", 'type:"largest-contentful-paint",buffered:!0' in bundle and 'd3.createRoot(' in bundle)
+
     # ── Hilfsfunktionen ──
     check("Betrag: ganze Euro ohne Nachkommastellen", bs.eur(400) == "400\u00a0€" and bs.eur(369.5) == "369,50\u00a0€" and bs.eur(None) == "")
     check("Entfernung: auf 5 km gerundet", bs.km_text(33.4) == "rund 35 km" and bs.km_text(6.2) == "rund 6 km")

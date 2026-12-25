@@ -664,7 +664,7 @@ def start_karte(e):
 def start_news(news):
     if not news:
         return ""
-    out = ('<section id="news" style="background:#fff;border-bottom:1px solid #e5e7eb;scroll-margin-top:60px"><div style="max-width:920px;margin:0 auto;padding:32px 24px">'
+    out = ('<section id="news" aria-label="News und Aktuelles" style="background:#fff;border-bottom:1px solid #e5e7eb;scroll-margin-top:60px"><div style="max-width:920px;margin:0 auto;padding:32px 24px">'
            f'<h2 style="{SERIF};font-size:24px;font-weight:700;color:#0f172a;margin-bottom:20px">News &amp; Aktuelles</h2>')
     for a in news:
         bild = (f'<div style="width:100%;height:160px;background-image:url({esc(a["image"])});background-size:cover;background-position:center"></div>'
@@ -672,11 +672,11 @@ def start_news(news):
         out += (f'<div style="background:{a["bg"]};border:1px solid {a["color"]}20;border-radius:14px;margin-bottom:12px;overflow:hidden">{bild}'
                 '<div style="padding:16px 20px;display:flex;align-items:flex-start;gap:12px"><div style="flex:1">'
                 f'<div style="display:flex;align-items:center;gap:8px;margin-bottom:8px"><span style="background:{a["color"]};color:#fff;padding:2px 8px;border-radius:4px;font-size:11px;font-weight:700">{esc(a["tag"])}</span>'
-                f'<span style="font-size:12px;color:#94a3b8">{esc(a["date"])}</span></div>'
+                f'<span style="font-size:12px;color:#5f6e85">{esc(a["date"])}</span></div>'
                 f'<div style="{SERIF};font-size:16px;font-weight:700;color:#1e293b;line-height:1.3;margin-bottom:4px">{esc(a["title"])}</div>'
                 f'<div style="font-size:14px;color:#475569;line-height:1.55">{esc(a["summary"])}</div></div>'
                 f'<div style="color:#94a3b8;margin-top:4px;flex-shrink:0">{PFEIL}</div></div></div>')
-    return (out + '<div style="text-align:center;padding-top:4px"><span style="font-size:14px;color:#3b82f6;font-weight:500">Alle Artikel anzeigen →</span></div>'
+    return (out + '<div style="text-align:center;padding-top:4px"><span style="font-size:14px;color:#2563eb;font-weight:500">Alle Artikel anzeigen →</span></div>'
             + "</div></section>")
 
 
@@ -701,14 +701,13 @@ def start_block(daten, news):
                           '<span class="app-karte-los">Ansehen</span></a>')
         karten.append(start_karte(e))
     wahl = "padding:8px 12px;border:1px solid #d1d5db;border-radius:8px;background:#fff;font-size:14px;font-family:inherit;cursor:pointer"
-    fuss_a = "font-size:13px;color:#3b82f6"
+    fuss_a = "font-size:13px;color:#2563eb;padding:3px 0;line-height:18px"
     fuss_t = "font-weight:700;font-size:14px;color:#1e293b;margin-bottom:8px"
-    fuss_sp = "display:flex;flex-direction:column;gap:4px"
+    fuss_sp = "display:flex;flex-direction:column;gap:0"
 
     return (
         "<div class=\"vorab\" style=\"font-family:'Source Sans 3','Segoe UI',sans-serif;background:#f8f8f6;color:#1e293b;min-height:100vh\">"
-        "<style>@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Source+Sans+3:wght@300;400;600;700&display=swap');"
-        "*{margin:0;padding:0;box-sizing:border-box;}::selection{background:#dbeafe;}a{color:#2563eb;text-decoration:none;}a:hover{text-decoration:underline;}"
+        "<style>*{margin:0;padding:0;box-sizing:border-box;}::selection{background:#dbeafe;}a{color:#2563eb;text-decoration:none;}a:hover{text-decoration:underline;}"
         ".nav-logo{display:block;}.nav-label-full{display:inline;}.nav-label-short{display:none;}.nav-btn{padding:6px 14px;font-size:14px;}"
         "@media(max-width:640px){.nav-logo{display:none !important;}}"
         "@media(max-width:400px){.nav-label-full{display:none;}.nav-label-short{display:inline;}.nav-btn{padding:4px 10px;font-size:13px;}}</style>"
@@ -729,22 +728,22 @@ def start_block(daten, news):
         f'<p style="color:#94a3b8;font-size:17px;line-height:1.65;max-width:560px;margin-bottom:28px">Alle {n_eigene} Prüfungstermine für {n_bezirke} IHK-Bezirke zur Sachkundeprüfung nach § 26a WEG. Finde den nächsten Termin in deiner Nähe.</p>'
         '<div style="display:flex;gap:8px;max-width:500px;flex-wrap:wrap;position:relative"><div style="flex:1;min-width:200px;position:relative">'
         '<input placeholder="Stadt oder PLZ eingeben" autocomplete="off" aria-label="Stadt oder PLZ" style="width:100%;padding:13px 18px;border:2px solid rgba(255,255,255,0.12);border-radius:12px;background:rgba(255,255,255,0.07);color:#fff;font-size:16px;font-family:inherit;outline:none"></div>'
-        '<button style="padding:13px 22px;border:none;border-radius:12px;background:#3b82f6;color:#fff;font-size:15px;font-weight:700;cursor:pointer;white-space:nowrap;font-family:inherit">Termine finden</button></div>'
+        '<button style="padding:13px 22px;border:none;border-radius:12px;background:#2563eb;color:#fff;font-size:15px;font-weight:700;cursor:pointer;white-space:nowrap;font-family:inherit">Termine finden</button></div>'
         '<a href="/app.html" class="hero-app-hinweis"><span class="hero-app-icon"></span><span>Zum Üben: <strong>Prüfungstrainer-App</strong> mit über 850 Fragen</span></a>'
         "</div></header>"
         + start_news(news)
         # Termine
-        + '<section id="termine" style="max-width:920px;margin:0 auto;padding:32px 24px;scroll-margin-top:60px">'
+        + '<section id="termine" role="main" style="max-width:920px;margin:0 auto;padding:32px 24px;scroll-margin-top:60px">'
         f'<h2 style="{SERIF};font-size:24px;font-weight:700;color:#0f172a;margin-bottom:20px">Prüfungstermine</h2>'
         '<div style="display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin-bottom:16px">'
         f'<select aria-label="Bundesland" style="{wahl}"><option>Alle Bundesländer</option>' + "".join(f"<option>{esc(l)}</option>" for l in laender) + "</select>"
         f'<select aria-label="Sortierung" style="{wahl}"><option>Nach Datum</option><option>Günstigste zuerst</option></select>'
-        f'<span style="font-size:14px;color:#64748b;margin-left:auto">{n_pruefungen} Termine</span></div>'
+        f'<span style="font-size:14px;color:#5f6e85;margin-left:auto">{n_pruefungen} Termine</span></div>'
         + "".join(karten)
         + '<a href="/termine/" style="display:block;width:100%;padding:14px;border:1px solid #d1d5db;border-radius:12px;background:#fff;font-size:15px;font-weight:600;color:#475569;text-align:center;margin-top:8px">'
         f"Alle {n_eigene} Termine nach IHK ansehen</a></section>"
         # App
-        + '<section class="app-box" style="scroll-margin-top:60px"><div class="app-box-inner"><div class="app-box-kopf">'
+        + '<section class="app-box" aria-label="Prüfungstrainer-App" style="scroll-margin-top:60px"><div class="app-box-inner"><div class="app-box-kopf">'
         '<img src="/assets/app/icon-192.webp" alt="WEG Verwalter Prüfungstrainer" width="56" height="56" style="border-radius:12.32px;flex-shrink:0">'
         '<div><div class="app-box-label">Zur Vorbereitung</div><h3>WEG Verwalter Prüfungstrainer</h3></div></div>'
         "<p>Über 850 Übungsfragen im Format der IHK-Prüfung, eine Simulation mit 50 Fragen in 90 Minuten und zu jeder Antwort eine Erklärung.</p>"
@@ -752,14 +751,14 @@ def start_block(daten, news):
         f'<div class="app-box-aktion"><a href="/app.html" class="app-box-btn">App ansehen</a><a href="{APP_STORE}" target="_blank" rel="noopener" class="app-box-link">Im App Store laden</a></div></div></section>'
         # Fuß
         + '<footer style="max-width:920px;margin:0 auto;padding:32px 24px"><div style="display:flex;justify-content:space-between;gap:40px;flex-wrap:wrap;margin-bottom:24px">'
-        f'<div><div style="{fuss_t}">verwalter-zertifizierung.de</div><div style="font-size:13px;color:#64748b;line-height:1.6;max-width:280px">Alle IHK-Prüfungstermine für die Zertifizierung zum WEG-Verwalter nach § 26a WEG. Keine offizielle IHK-Seite.</div></div>'
+        f'<div><div style="{fuss_t}">verwalter-zertifizierung.de</div><div style="font-size:13px;color:#5f6e85;line-height:1.6;max-width:280px">Alle IHK-Prüfungstermine für die Zertifizierung zum WEG-Verwalter nach § 26a WEG. Keine offizielle IHK-Seite.</div></div>'
         f'<div><div style="{fuss_t}">Inhalte</div><div style="{fuss_sp}"><a href="/termine/" style="{fuss_a}">Termine nach IHK</a><a href="/pruefung.html" style="{fuss_a}">Prüfungsratgeber</a>'
         f'<a href="/pruefungsfragen.html" style="{fuss_a}">Kostenlose Prüfungsfragen</a><a href="/app.html" style="{fuss_a}">Prüfungstrainer-App</a></div></div>'
         f'<div><div style="{fuss_t}">Rechtliches</div><div style="{fuss_sp}"><a href="/impressum.html" style="{fuss_a}">Impressum</a><a href="/datenschutz.html" style="{fuss_a}">Datenschutz</a>'
         f'<a href="/nutzungsbedingungen.html" style="{fuss_a}">Nutzungsbedingungen</a><a href="/bildnachweise.html" style="{fuss_a}">Bildnachweise</a><a href="/support.html" style="{fuss_a}">Support</a></div></div>'
-        f'<div><div style="{fuss_t}">App</div><a href="{APP_STORE}" style="{fuss_a};display:block;margin-bottom:2px">iOS: Im App Store</a><span style="font-size:13px;color:#94a3b8">Android: in Planung</span></div></div>'
-        '<div style="border-top:1px solid #e5e7eb;padding-top:16px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px;font-size:12px;color:#94a3b8">'
-        '<span>© 2026 Krähenweg Ventures · Heidelberg · <a href="/nutzungsbedingungen.html" style="color:#94a3b8">Datenbankschutz gem. §§ 87a ff. UrhG</a></span><span>Alle Angaben ohne Gewähr.</span></div></footer>'
+        f'<div><div style="{fuss_t}">App</div><a href="{APP_STORE}" style="{fuss_a};display:block">iOS: Im App Store</a><span style="font-size:13px;color:#5f6e85;display:block;padding:3px 0;line-height:18px">Android: in Planung</span></div></div>'
+        '<div style="border-top:1px solid #e5e7eb;padding-top:16px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px;font-size:12px;color:#5f6e85">'
+        '<span>© 2026 Krähenweg Ventures · Heidelberg · <a href="/nutzungsbedingungen.html" style="color:#5f6e85">Datenbankschutz gem. §§ 87a ff. UrhG</a></span><span>Alle Angaben ohne Gewähr.</span></div></footer>'
         "</div>")
 
 

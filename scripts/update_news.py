@@ -44,7 +44,7 @@ IMAGES = {
 COLORS = {
     "Gesetzgebung": ("#1d4ed8", "#eff6ff"),
     "Rechtsprechung": ("#7c3aed", "#f5f3ff"),
-    "Praxis": ("#059669", "#ecfdf5"),
+    "Praxis": ("#047857", "#ecfdf5"),
 }
 
 # ─── RSS-Quellen ────────────────────────────────────────────────────
@@ -294,7 +294,7 @@ def js_escape(text: str) -> str:
 def article_to_js(article_data: dict, date_str: str) -> str:
     """Konvertiert einen Artikel-Dict in einen JS-Objekt-String."""
     cat = article_data["category"]
-    color, bg = COLORS.get(cat, ("#059669", "#ecfdf5"))
+    color, bg = COLORS.get(cat, ("#047857", "#ecfdf5"))
     image = IMAGES.get(cat, IMAGES["Praxis"])
 
     title = js_escape(article_data["title"])
