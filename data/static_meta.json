@@ -1,354 +1,354 @@
 {
  "/": {
-  "hash": "c58b6ddacac3b5e1",
+  "hash": "41e2c90d81b525b4",
   "lastmod": "2026-12-25"
  },
  "/app.html": {
-  "hash": "ebd668ad793618d7",
+  "hash": "7e358b9fb01d0147",
   "lastmod": "2026-12-25"
  },
  "/datenschutz.html": {
-  "hash": "d973a8761730943a",
-  "lastmod": "2026-12-15"
+  "hash": "14f45c334e18edc6",
+  "lastmod": "2026-12-25"
  },
  "/impressum.html": {
-  "hash": "f9baa3e79b9f46c6",
-  "lastmod": "2026-12-15"
+  "hash": "2474a88ff791f160",
+  "lastmod": "2026-12-25"
  },
  "/nutzungsbedingungen.html": {
-  "hash": "fb12a77fb2dc7316",
-  "lastmod": "2026-12-15"
+  "hash": "f04521159436d8e3",
+  "lastmod": "2026-12-25"
  },
  "/pruefung.html": {
-  "hash": "5fa5a16aa837c4e3",
-  "lastmod": "2026-12-16"
+  "hash": "81b35569b26ccce4",
+  "lastmod": "2026-12-25"
  },
  "/pruefungsfragen.html": {
-  "hash": "2b11cd9271dcea03",
-  "lastmod": "2026-12-15"
+  "hash": "ef1ae91a22448330",
+  "lastmod": "2026-12-25"
  },
  "/support.html": {
-  "hash": "e1051ab36108a734",
-  "lastmod": "2026-12-15"
+  "hash": "e817e873c0334c62",
+  "lastmod": "2026-12-25"
  },
  "/termine/": {
-  "hash": "36f7cb4f57cb1b04",
-  "lastmod": "2026-12-16"
+  "hash": "17f0746586824636",
+  "lastmod": "2026-12-25"
  },
  "/termine/ihk-aachen.html": {
-  "hash": "23245b90fa69356a",
-  "lastmod": "2026-12-16"
+  "hash": "233e358a05e27541",
+  "lastmod": "2026-12-25"
  },
  "/termine/ihk-arnsberg.html": {
-  "hash": "d7fe47b4ec07bcd4",
-  "lastmod": "2026-12-16"
+  "hash": "51c2214222834def",
+  "lastmod": "2026-12-25"
  },
  "/termine/ihk-aschaffenburg.html": {
-  "hash": "b9ce3f4eeb8832de",
-  "lastmod": "2026-12-16"
+  "hash": "d174c3e790ee2e3c",
+  "lastmod": "2026-12-25"
  },
  "/termine/ihk-augsburg.html": {
-  "hash": "791ec80994438a20",
-  "lastmod": "2026-12-16"
+  "hash": "f195cfed64fdaeb7",
+  "lastmod": "2026-12-25"
  },
  "/termine/ihk-bayreuth.html": {
-  "hash": "050fb1eec9a2ecba",
-  "lastmod": "2026-12-16"
+  "hash": "f4c3b1240995b4df",
+  "lastmod": "2026-12-25"
  },
  "/termine/ihk-berlin.html": {
-  "hash": "0b241f11f209e5cd",
-  "lastmod": "2026-12-16"
+  "hash": "5e855cb113af7b5b",
+  "lastmod": "2026-12-25"
  },
  "/termine/ihk-bielefeld.html": {
-  "hash": "916c22d0c25fc684",
-  "lastmod": "2026-12-16"
+  "hash": "b978da75cf1dcc85",
+  "lastmod": "2026-12-25"
  },
  "/termine/ihk-bochum.html": {
-  "hash": "28602e4664cf3edc",
-  "lastmod": "2026-12-16"
+  "hash": "ff5fbff5396714d8",
+  "lastmod": "2026-12-25"
  },
  "/termine/ihk-bodensee.html": {
-  "hash": "3624cbc9c19ca96e",
-  "lastmod": "2026-12-16"
+  "hash": "bd89f7e5b0fa5e63",
+  "lastmod": "2026-12-25"
  },
  "/termine/ihk-bonn.html": {
-  "hash": "3c3f10963933fc0c",
-  "lastmod": "2026-12-16"
+  "hash": "e534e6300be88688",
+  "lastmod": "2026-12-25"
  },
  "/termine/ihk-braunschweig.html": {
-  "hash": "f97ebdcf4b3ca08d",
-  "lastmod": "2026-12-16"
+  "hash": "0cb7494d82f60d12",
+  "lastmod": "2026-12-25"
  },
  "/termine/ihk-bremen.html": {
-  "hash": "2eaa93f1fe47dcde",
-  "lastmod": "2026-12-16"
+  "hash": "f057ac5338b7c91d",
+  "lastmod": "2026-12-25"
  },
  "/termine/ihk-chemnitz.html": {
-  "hash": "07dfbb3bfbd93338",
-  "lastmod": "2026-12-16"
+  "hash": "b776fb4e9b369c63",
+  "lastmod": "2026-12-25"
  },
  "/termine/ihk-coburg.html": {
-  "hash": "b73097bffd957344",
-  "lastmod": "2026-12-16"
+  "hash": "266130bf850be4ac",
+  "lastmod": "2026-12-25"
  },
  "/termine/ihk-cottbus.html": {
-  "hash": "f0862089de76e87b",
-  "lastmod": "2026-12-16"
+  "hash": "b6f633653b3bcced",
+  "lastmod": "2026-12-25"
  },
  "/termine/ihk-darmstadt.html": {
-  "hash": "b75c58a74363b10b",
-  "lastmod": "2026-12-16"
+  "hash": "b339a075fea63fbe",
+  "lastmod": "2026-12-25"
  },
  "/termine/ihk-detmold.html": {
-  "hash": "e13708117f6b09ce",
-  "lastmod": "2026-12-16"
+  "hash": "48614c7a789dd331",
+  "lastmod": "2026-12-25"
  },
  "/termine/ihk-dillenburg.html": {
-  "hash": "32bafa810c8eb4a0",
-  "lastmod": "2026-12-16"
+  "hash": "9b9ae962ae2e978e",
+  "lastmod": "2026-12-25"
  },
  "/termine/ihk-dortmund.html": {
-  "hash": "cefec5156b20bdae",
-  "lastmod": "2026-12-16"
+  "hash": "67818de42119c6f1",
+  "lastmod": "2026-12-25"
  },
  "/termine/ihk-dresden.html": {
-  "hash": "ed8f8505a75d17d2",
-  "lastmod": "2026-12-16"
+  "hash": "b062b4cd9ccd57d4",
+  "lastmod": "2026-12-25"
  },
  "/termine/ihk-duesseldorf.html": {
-  "hash": "46411d09ca7c6a4a",
-  "lastmod": "2026-12-16"
+  "hash": "2b2ccef7ef558925",
+  "lastmod": "2026-12-25"
  },
  "/termine/ihk-duisburg.html": {
-  "hash": "5f67ad7c821fbc06",
-  "lastmod": "2026-12-16"
+  "hash": "38ed49de36128e41",
+  "lastmod": "2026-12-25"
  },
  "/termine/ihk-emden.html": {
-  "hash": "bccb43a0d02d8e6f",
-  "lastmod": "2026-12-16"
+  "hash": "ac002643ffc74449",
+  "lastmod": "2026-12-25"
  },
  "/termine/ihk-erfurt.html": {
-  "hash": "3ed76d7763de59bd",
-  "lastmod": "2026-12-16"
+  "hash": "2675c6b90453bb2e",
+  "lastmod": "2026-12-25"
  },
  "/termine/ihk-essen.html": {
-  "hash": "f19803e319a92e5d",
-  "lastmod": "2026-12-16"
+  "hash": "3801fb195bcdd575",
+  "lastmod": "2026-12-25"
  },
  "/termine/ihk-flensburg.html": {
-  "hash": "b4989d7909798bd4",
-  "lastmod": "2026-12-16"
+  "hash": "e655787edd060d43",
+  "lastmod": "2026-12-25"
  },
  "/termine/ihk-frankfurt-oder.html": {
-  "hash": "dd3129789e38578d",
-  "lastmod": "2026-12-16"
+  "hash": "67eda439254ba700",
+  "lastmod": "2026-12-25"
  },
  "/termine/ihk-frankfurt.html": {
-  "hash": "d12597a157121a2d",
-  "lastmod": "2026-12-16"
+  "hash": "391364ee98f5c127",
+  "lastmod": "2026-12-25"
  },
  "/termine/ihk-freiburg.html": {
-  "hash": "de01894f4142d52a",
-  "lastmod": "2026-12-16"
+  "hash": "239f809a04b58a7d",
+  "lastmod": "2026-12-25"
  },
  "/termine/ihk-fulda.html": {
-  "hash": "81f2268f1463430a",
-  "lastmod": "2026-12-16"
+  "hash": "cfc3429181b3a877",
+  "lastmod": "2026-12-25"
  },
  "/termine/ihk-gera.html": {
-  "hash": "06a1973e0b9495b7",
-  "lastmod": "2026-12-16"
+  "hash": "014d4d8ba8f414cd",
+  "lastmod": "2026-12-25"
  },
  "/termine/ihk-giessen.html": {
-  "hash": "4887354559b1890b",
-  "lastmod": "2026-12-16"
+  "hash": "ce182f5279a902a3",
+  "lastmod": "2026-12-25"
  },
  "/termine/ihk-hagen.html": {
-  "hash": "569809e2deeb4d7a",
-  "lastmod": "2026-12-16"
+  "hash": "2b46c5f264a0f6c4",
+  "lastmod": "2026-12-25"
  },
  "/termine/ihk-halle.html": {
-  "hash": "4ba7ff34902fb61b",
-  "lastmod": "2026-12-16"
+  "hash": "6e31b2786911919e",
+  "lastmod": "2026-12-25"
  },
  "/termine/ihk-hamburg.html": {
-  "hash": "93b5183fa0a74423",
-  "lastmod": "2026-12-16"
+  "hash": "6c440fdc9869b429",
+  "lastmod": "2026-12-25"
  },
  "/termine/ihk-hanau.html": {
-  "hash": "f76b10ebdbd339f2",
-  "lastmod": "2026-12-16"
+  "hash": "8091079982119f4d",
+  "lastmod": "2026-12-25"
  },
  "/termine/ihk-hannover.html": {
-  "hash": "1cfa8da23fd83f6e",
-  "lastmod": "2026-12-16"
+  "hash": "b9e47bf23a27fed9",
+  "lastmod": "2026-12-25"
  },
  "/termine/ihk-heilbronn.html": {
-  "hash": "6471f01f550b78d2",
-  "lastmod": "2026-12-16"
+  "hash": "1ed6e4dd7829976c",
+  "lastmod": "2026-12-25"
  },
  "/termine/ihk-karlsruhe.html": {
-  "hash": "3d8537b2bf5d4fde",
-  "lastmod": "2026-12-16"
+  "hash": "8264c59c9e898e24",
+  "lastmod": "2026-12-25"
  },
  "/termine/ihk-kassel.html": {
-  "hash": "f0e93a869965fa7c",
-  "lastmod": "2026-12-16"
+  "hash": "744217c951b7f0db",
+  "lastmod": "2026-12-25"
  },
  "/termine/ihk-kiel.html": {
-  "hash": "fcb222dd497f8fd4",
-  "lastmod": "2026-12-16"
+  "hash": "849d5033e0697688",
+  "lastmod": "2026-12-25"
  },
  "/termine/ihk-koblenz.html": {
-  "hash": "04367cd75f4fcc21",
-  "lastmod": "2026-12-16"
+  "hash": "e747908d722a278a",
+  "lastmod": "2026-12-25"
  },
  "/termine/ihk-koeln.html": {
-  "hash": "9e308b4ae7cceaa4",
-  "lastmod": "2026-12-16"
+  "hash": "cab354f0b44db54d",
+  "lastmod": "2026-12-25"
  },
  "/termine/ihk-konstanz.html": {
-  "hash": "027dca391fd4b567",
-  "lastmod": "2026-12-16"
+  "hash": "5a6ccbef29e8ac70",
+  "lastmod": "2026-12-25"
  },
  "/termine/ihk-krefeld.html": {
-  "hash": "e66044db52d845de",
-  "lastmod": "2026-12-16"
+  "hash": "65aff1d48d218007",
+  "lastmod": "2026-12-25"
  },
  "/termine/ihk-leipzig.html": {
-  "hash": "5b5edbdf0a2583a6",
-  "lastmod": "2026-12-16"
+  "hash": "5e019e73c5ac1667",
+  "lastmod": "2026-12-25"
  },
  "/termine/ihk-limburg.html": {
-  "hash": "735d6007b9bc6a32",
-  "lastmod": "2026-12-16"
+  "hash": "6b3d170faf164762",
+  "lastmod": "2026-12-25"
  },
  "/termine/ihk-ludwigshafen.html": {
-  "hash": "12a3a5903b195d58",
-  "lastmod": "2026-12-16"
+  "hash": "4bd0a843cb0e1561",
+  "lastmod": "2026-12-25"
  },
  "/termine/ihk-luebeck.html": {
-  "hash": "9c26416268898bd1",
-  "lastmod": "2026-12-16"
+  "hash": "6cd2c5c22b251d9a",
+  "lastmod": "2026-12-25"
  },
  "/termine/ihk-lueneburg.html": {
-  "hash": "758501b792fe7264",
-  "lastmod": "2026-12-16"
+  "hash": "5310349e36f611de",
+  "lastmod": "2026-12-25"
  },
  "/termine/ihk-magdeburg.html": {
-  "hash": "91eac1fd19221c87",
-  "lastmod": "2026-12-16"
+  "hash": "c59fa22a28aed34e",
+  "lastmod": "2026-12-25"
  },
  "/termine/ihk-mainz.html": {
-  "hash": "969aaf0f0fed312d",
-  "lastmod": "2026-12-16"
+  "hash": "b36c8deaa1c3aec5",
+  "lastmod": "2026-12-25"
  },
  "/termine/ihk-muenchen.html": {
-  "hash": "7f92f0409349dbca",
-  "lastmod": "2026-12-16"
+  "hash": "38a5fb3cb1049565",
+  "lastmod": "2026-12-25"
  },
  "/termine/ihk-muenster.html": {
-  "hash": "aaf05cff079b179d",
-  "lastmod": "2026-12-16"
+  "hash": "a2bf57ee6d4989ee",
+  "lastmod": "2026-12-25"
  },
  "/termine/ihk-neubrandenburg.html": {
-  "hash": "d4a8be633a48582e",
-  "lastmod": "2026-12-16"
+  "hash": "faeefbbfa9591fb5",
+  "lastmod": "2026-12-25"
  },
  "/termine/ihk-nuernberg.html": {
-  "hash": "1a267d13d7e49bb2",
-  "lastmod": "2026-12-16"
+  "hash": "ded5e6a94902f081",
+  "lastmod": "2026-12-25"
  },
  "/termine/ihk-offenbach.html": {
-  "hash": "ffdd1e8ec51f1974",
-  "lastmod": "2026-12-16"
+  "hash": "9a7b72eefeea5635",
+  "lastmod": "2026-12-25"
  },
  "/termine/ihk-oldenburg.html": {
-  "hash": "a806fcf92c09aa46",
-  "lastmod": "2026-12-16"
+  "hash": "df6f2e685b41608e",
+  "lastmod": "2026-12-25"
  },
  "/termine/ihk-osnabrueck.html": {
-  "hash": "15af3b9bc8dd112c",
-  "lastmod": "2026-12-16"
+  "hash": "6f68684bb8c2de88",
+  "lastmod": "2026-12-25"
  },
  "/termine/ihk-ostwuerttemberg.html": {
-  "hash": "4796f85484648d79",
-  "lastmod": "2026-12-16"
+  "hash": "d1b721f720d2742f",
+  "lastmod": "2026-12-25"
  },
  "/termine/ihk-passau.html": {
-  "hash": "565f1db0d00dea20",
-  "lastmod": "2026-12-16"
+  "hash": "78d6ce88a8ba6a66",
+  "lastmod": "2026-12-25"
  },
  "/termine/ihk-pforzheim.html": {
-  "hash": "3932ecceda6a24d0",
-  "lastmod": "2026-12-16"
+  "hash": "b450206d8cc67a5f",
+  "lastmod": "2026-12-25"
  },
  "/termine/ihk-potsdam.html": {
-  "hash": "40dafc5221947007",
-  "lastmod": "2026-12-16"
+  "hash": "a1dcd60a70ce7112",
+  "lastmod": "2026-12-25"
  },
  "/termine/ihk-regensburg.html": {
-  "hash": "12e5c1282ec81b17",
-  "lastmod": "2026-12-16"
+  "hash": "47219b1fbd107b47",
+  "lastmod": "2026-12-25"
  },
  "/termine/ihk-reutlingen.html": {
-  "hash": "012e00369bae33ee",
-  "lastmod": "2026-12-16"
+  "hash": "e456850ae7b6516e",
+  "lastmod": "2026-12-25"
  },
  "/termine/ihk-rhein-neckar.html": {
-  "hash": "33a3133ce23a4dd7",
-  "lastmod": "2026-12-16"
+  "hash": "17ee880426b3e775",
+  "lastmod": "2026-12-25"
  },
  "/termine/ihk-rostock.html": {
-  "hash": "84564b9ecf45a737",
-  "lastmod": "2026-12-16"
+  "hash": "c0d4acacb58eefe9",
+  "lastmod": "2026-12-25"
  },
  "/termine/ihk-saarbruecken.html": {
-  "hash": "30eff14df02bc3c4",
-  "lastmod": "2026-12-16"
+  "hash": "20163fae06b630d5",
+  "lastmod": "2026-12-25"
  },
  "/termine/ihk-schwerin.html": {
-  "hash": "2309681636a576fc",
-  "lastmod": "2026-12-16"
+  "hash": "8fd9dd54b8f0013c",
+  "lastmod": "2026-12-25"
  },
  "/termine/ihk-siegen.html": {
-  "hash": "6f7c558ad66804cb",
-  "lastmod": "2026-12-16"
+  "hash": "2fba77d9c71072ae",
+  "lastmod": "2026-12-25"
  },
  "/termine/ihk-stade.html": {
-  "hash": "a6981ad94a67d463",
-  "lastmod": "2026-12-16"
+  "hash": "1f6c8ee12f8ad5f6",
+  "lastmod": "2026-12-25"
  },
  "/termine/ihk-stuttgart.html": {
-  "hash": "55d1c722dbaebc63",
-  "lastmod": "2026-12-16"
+  "hash": "d41fd0703786a7b7",
+  "lastmod": "2026-12-25"
  },
  "/termine/ihk-suhl.html": {
-  "hash": "63d12116f93f7c0f",
-  "lastmod": "2026-12-16"
+  "hash": "fbaa0f850769f3ee",
+  "lastmod": "2026-12-25"
  },
  "/termine/ihk-trier.html": {
-  "hash": "35c935678b716500",
-  "lastmod": "2026-12-16"
+  "hash": "030bf114eb92232d",
+  "lastmod": "2026-12-25"
  },
  "/termine/ihk-ulm.html": {
-  "hash": "957afa630abfabd7",
-  "lastmod": "2026-12-16"
+  "hash": "d107878d87e80f8d",
+  "lastmod": "2026-12-25"
  },
  "/termine/ihk-vs.html": {
-  "hash": "9918d8a8f951e2c0",
-  "lastmod": "2026-12-16"
+  "hash": "ae6215c696f1e6a8",
+  "lastmod": "2026-12-25"
  },
  "/termine/ihk-wiesbaden.html": {
-  "hash": "4f67b4edfb846f9c",
-  "lastmod": "2026-12-16"
+  "hash": "a4155ac391c1a180",
+  "lastmod": "2026-12-25"
  },
  "/termine/ihk-wuerzburg.html": {
-  "hash": "ebce22c9a2cc93f7",
-  "lastmod": "2026-12-16"
+  "hash": "16b98db4dccb428f",
+  "lastmod": "2026-12-25"
  },
  "/termine/ihk-wuppertal.html": {
-  "hash": "c1003d4f814e7346",
-  "lastmod": "2026-12-16"
+  "hash": "b5dde275b647a934",
+  "lastmod": "2026-12-25"
  }
 }

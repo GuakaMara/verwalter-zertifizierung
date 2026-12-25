@@ -12,6 +12,10 @@ html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
 body{font-family:"Source Sans 3","Segoe UI",system-ui,sans-serif;background:#f8f8f6;color:#1e293b;line-height:1.65;font-size:16.5px}
 a{color:#1d4ed8;text-decoration:none}
 a:hover{text-decoration:underline}
+/* Links im Fließtext sind unterstrichen, damit man sie nicht nur an der Farbe erkennt */
+main p a:not(.knopf),main ul.punkte a,main dd a,main td a,.naechster-ort a,.chrono a{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:2px}
+.chrono a{text-decoration-color:#b9c7e6}
+.chrono a:hover{text-decoration-color:currentColor}
 :focus-visible{outline:3px solid #fbbf24;outline-offset:2px;border-radius:4px}
 [hidden]{display:none!important}
 

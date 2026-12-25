@@ -299,6 +299,8 @@ def kopf_html(titel, beschreibung, pfad, extra=""):
 <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
 <link rel="preload" href="/assets/fonts/source-sans-3-400.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/playfair-display-700.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/source-sans-3-700.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/source-sans-3-600.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/assets/seite.css?v={CSS_V}">
 {extra}</head>
 <body>
@@ -643,10 +645,47 @@ SERIF = "font-family:'Playfair Display',serif"
 BTN = "background:none;border:none;color:#475569;cursor:pointer;border-radius:6px;font-family:inherit;font-weight:500;text-decoration:none"
 
 
+def gruppiere(kommend):
+    """Eine Karte je Prüfung, genau wie die App (dort: qe). Kammern, die auf eine andere Kammer verweisen,
+    bekommen keine eigene Karte mehr, sondern stehen auf der Karte der prüfenden Kammer (Schlüssel "auch")."""
+    gruppen, nach_schluessel = [], {}
+
+    def neu():
+        g = {"m": None, "a": []}
+        gruppen.append(g)
+        return g
+
+    for e in kommend:
+        k = (e["schr"], e.get("via") or e["ihk"])
+        g = nach_schluessel.get(k)
+        if e.get("via"):
+            if g is None:
+                g = nach_schluessel[k] = neu()
+            g["a"].append(e)
+        else:
+            if g is None or g["m"] is not None:      # zweiter eigener Termin am selben Tag: eigene Karte
+                g = neu()
+                nach_schluessel.setdefault(k, g)
+            g["m"] = e
+    karten = []
+    for g in gruppen:
+        m = g["m"] or g["a"][0]
+        karten.append(dict(m, auch=sorted(g["a"] if g["m"] else g["a"][1:], key=lambda a: a["ihk"])))   # Reihenfolge wie in der App
+    karten.sort(key=lambda e: e["_d"])               # stabil, wie die Sortierung der App
+    return karten
+
+
 def start_karte(e):
     farbe = kachel_hintergrund(e["city"], e["state"])
     via = (f'<div style="font-size:12px;color:#b45309;margin-top:2px;font-weight:600">Prüfung findet bei der {esc(e["via"])} statt</div>'
            if e.get("via") else "")
+    # Kammern, die für diese Prüfung auf die prüfende Kammer verweisen (in der App: s.auch)
+    auch = ""
+    if e.get("auch"):
+        namen = ", ".join(
+            f'<a href="/termine/{a["_ihk_id"]}.html" style="color:inherit;text-decoration:underline;text-decoration-color:#b6c0cf;text-underline-offset:2px;white-space:nowrap">{esc(a["ihk"])}</a>'
+            for a in e["auch"])
+        auch = f'<div style="font-size:12px;color:#5f6e85;margin-top:6px;line-height:1.45">Auch Prüfungsort für: {namen}</div>'
     return (
         '<div style="background:#fff;border:1px solid #e5e7eb;border-radius:14px;margin-bottom:12px;overflow:hidden"><div style="display:flex">'
         f'<div style="width:72px;min-height:100px;background:{farbe};display:flex;flex-direction:column;align-items:center;justify-content:center;padding:8px 4px;flex-shrink:0">'
@@ -656,6 +695,7 @@ def start_karte(e):
         f'<div style="{SERIF};font-size:18px;font-weight:700;color:#0f2b4c">{zeit(e["_d"], kurz(e["_d"]))}</div>'
         f'<div style="font-weight:600;font-size:14px;color:#374151;margin-top:2px"><a href="/termine/{e["_ihk_id"]}.html" style="color:inherit">{esc(e["ihk"])}</a></div>'
         f'<div style="font-size:13px;color:#64748b">{esc(e["city"])}, {esc(e["state"])}</div>{via}</div></div>'
+        + auch +
         # Platz für die Zeile mit mündlichem Termin und Frist, die die App nachlädt
         f'<div style="display:flex;margin-top:8px;font-size:13px;color:#94a3b8;align-items:center;min-height:17px"><span style="margin-left:auto">{PFEIL}</span></div>'
         '</div></div></div>')
@@ -684,7 +724,7 @@ def start_block(daten, news):
     """Der Inhalt von <div id="root"> ohne JavaScript, im Aufbau der React-App."""
     kommend, eintraege = daten["kommend"], daten["eintraege"]
     n_eigene = sum(1 for e in kommend if not e.get("via"))
-    n_bezirke = len({e["ihk"] for e in eintraege})
+    n_bezirke = len({e["ihk"] for e in kommend})          # wie die App: nur Bezirke mit kommendem Termin
     # wie die App: jede Prüfung einmal zählen, auch wenn sie bei mehreren verweisenden Kammern erscheint
     n_pruefungen = len({(e["schr"], e.get("via") or e["ihk"]) for e in kommend})
     laender = sorted({e["state"] for e in eintraege if e["state"]})
@@ -694,7 +734,7 @@ def start_block(daten, news):
                 f'<span class="nav-label-short">{kurz_}</span></a>')
 
     karten = []
-    for i, e in enumerate(kommend[:10]):
+    for i, e in enumerate(gruppiere(kommend)[:10]):
         if i == 3:
             karten.append('<a href="/app.html" class="app-karte"><span class="app-karte-icon"></span><span class="app-karte-text">'
                           "<strong>Für die Vorbereitung: Prüfungstrainer-App</strong><span>Über 850 Übungsfragen im Prüfungsformat. 10 Fragen täglich kostenlos.</span></span>"

@@ -64,7 +64,25 @@ try:
           and '<div id="root">' + bs.START in index and bs.END + "</div>" in index)
     block = index[index.index(bs.START):index.index(bs.END)]
     n_karten = len(re.findall(r'<time datetime="\d{4}-\d{2}-\d{2}">', block))
-    check("Startseite: Termine stehen ohne JavaScript im HTML", n_karten == min(10, len(daten["kommend"])), n_karten)
+    gruppen = bs.gruppiere(daten["kommend"])
+    check("Startseite: Termine stehen ohne JavaScript im HTML", n_karten == min(10, len(gruppen)), n_karten)
+    # Jede Prüfung nur einmal: Kammern, die auf eine andere verweisen, hängen an deren Karte
+    schluessel = [(g["schr"], g.get("via") or g["ihk"]) for g in gruppen]
+    check("Terminliste: jede Prüfung erscheint genau einmal", len(schluessel) == len(set(schluessel))
+          and set(schluessel) == {(e["schr"], e.get("via") or e["ihk"]) for e in daten["kommend"]},
+          f"{len(schluessel)} Karten, {len(set(schluessel))} Prüfungen")
+    check("Terminliste: kein Eintrag geht beim Zusammenfassen verloren",
+          sum(1 + len(g["auch"]) for g in gruppen) == len(daten["kommend"]),
+          f'{sum(1 + len(g["auch"]) for g in gruppen)} von {len(daten["kommend"])}')
+    check("Terminliste: nach Datum sortiert, verweisende Kammern alphabetisch",
+          [g["_d"] for g in gruppen] == sorted(g["_d"] for g in gruppen)
+          and all([a["ihk"] for a in g["auch"]] == sorted(a["ihk"] for a in g["auch"]) for g in gruppen))
+    kopfzeilen = re.findall(r'<time datetime="(\d{4}-\d{2}-\d{2})">[^<]*</time></div><div[^>]*><a href="/termine/([a-z0-9-]+)\.html"', block)
+    check("Startseite: keine Prüfung doppelt in der Vorab-Ansicht", len(kopfzeilen) == n_karten and len(set(kopfzeilen)) == len(kopfzeilen), kopfzeilen[:4])
+    mit_auch = [g for g in gruppen[:10] if g["auch"]]
+    check("Startseite: verweisende Kammern stehen auf der Karte der prüfenden Kammer",
+          block.count("Auch Prüfungsort für: ") == len(mit_auch)
+          and all(f'href="/termine/{a["_ihk_id"]}.html"' in block for g in mit_auch for a in g["auch"]))
     check("Startseite: die App wird im Text genannt", "Prüfungstrainer-App" in block and "WEG Verwalter Prüfungstrainer" in block)
     check("Startseite: Links zu Kammerseiten und Übersicht", 'href="/termine/"' in block and 'href="/termine/ihk-' in block)
     check("Startseite: Bereiche, auf die das Seitenlayout zugreift", all(x in block for x in ('id="termine"', 'class="app-box"', "<nav ", "<header ", "<footer ")))
@@ -216,6 +234,46 @@ try:
     blass = [m for m in re.findall(r'<(?:span|div|a|p)\b[^>]*color:(#94a3b8|#3b82f6)[^>]*>[^<]{2,}', hell)]
     check("Startseite: kein blasser Text auf hellem Grund in der Vorab-Ansicht", not blass, blass[:5])
     check("Startseite: App startet erst nach dem ersten Bild der Vorab-Ansicht", 'type:"largest-contentful-paint",buffered:!0' in bundle and 'd3.createRoot(' in bundle)
+
+    # ── Terminliste der App: eine Karte je Prüfung ──
+    check("App: Liste fasst Einträge je Prüfung zusammen", 'auch:(e.m?e.a:e.a.slice(1))' in bundle and '"Auch Prüfungsort für: "' in bundle
+          and "S.auch.some(x=>x.state===q)" in bundle)
+
+    def eintrag(schr, ihk, via=None):
+        t, m, j = schr.split(".")
+        return {"schr": schr, "ihk": ihk, "via": via, "_d": date(int(j), int(m), int(t)), "_ihk_id": ihk.lower().replace(" ", "-")}
+    probe = bs.gruppiere([
+        eintrag("02.03.2027", "IHK B", via="IHK A"),      # Verweis steht vor der prüfenden Kammer
+        eintrag("02.03.2027", "IHK A"),
+        eintrag("02.03.2027", "IHK A"),                   # zweiter eigener Termin am selben Tag
+        eintrag("01.03.2027", "IHK D", via="IHK C"),      # prüfende Kammer fehlt in den Daten
+        eintrag("01.03.2027", "IHK E", via="IHK C"),
+    ])
+    check("Gruppierung: Sonderfälle (Verweis zuerst, doppelter Termin, fehlende Hauptkammer)",
+          [(g["schr"], g["ihk"], [a["ihk"] for a in g["auch"]]) for g in probe]
+          == [("01.03.2027", "IHK D", ["IHK E"]), ("02.03.2027", "IHK A", ["IHK B"]), ("02.03.2027", "IHK A", [])],
+          [(g["schr"], g["ihk"], [a["ihk"] for a in g["auch"]]) for g in probe])
+
+    # ── Alle Seiten: keine fremden Server, Unterseiten barrierefrei ──
+    alle_html = sorted(ROOT.glob("*.html")) + sorted((ROOT / "termine").glob("*.html"))
+    fremd = [f.name for f in alle_html if re.search(r"fonts\.googleapis|fonts\.gstatic|<link[^>]+rel=\"preconnect\"", f.read_text(encoding="utf-8"))]
+    check("Keine Seite lädt Schriften von Google", not fremd, fremd)
+    app = (ROOT / "app.html").read_text(encoding="utf-8")
+    check("App-Seite: Schriften lokal eingebunden", app.count("@font-face") == 4 and app.count('rel="preload" href="/assets/fonts/') >= 2
+          and "--leise:#5f6e85" in app)
+    recht = {}
+    for f in ("impressum.html", "datenschutz.html", "nutzungsbedingungen.html", "support.html"):
+        t = (ROOT / f).read_text(encoding="utf-8")
+        if not (t.count("<main>") == 1 and t.count("</main>") == 1 and t.index("</main>") < t.index("<footer>")
+                and 'name="description"' in t and f'rel="canonical" href="{bs.SITE}/{f}"' in t and "#94a3b8" not in t):
+            recht[f] = "Hauptbereich, Beschreibung, canonical oder Kontrast fehlt"
+    check("Rechtsseiten: Hauptbereich, Beschreibung, canonical, lesbarer Fuß", not recht, recht)
+    ds = (ROOT / "datenschutz.html").read_text(encoding="utf-8")
+    check("Datenschutzerklärung passt zu den lokalen Schriften", "Google Fonts" not in ds and "3.3 Schriftarten" in ds)
+    css = (ROOT / "assets" / "seite.css").read_text(encoding="utf-8")
+    check("Unterseiten: Links im Fließtext sind unterstrichen", "main p a:not(.knopf)" in css and "text-decoration:underline" in css)
+    kopf = bs.kopf_html("t", "b", "/x.html")
+    check("Unterseiten: alle vier Schriftschnitte vorab geladen (kein Springen beim Nachladen)", kopf.count('rel="preload" href="/assets/fonts/') == 4)
 
     # ── Hilfsfunktionen ──
     check("Betrag: ganze Euro ohne Nachkommastellen", bs.eur(400) == "400\u00a0€" and bs.eur(369.5) == "369,50\u00a0€" and bs.eur(None) == "")

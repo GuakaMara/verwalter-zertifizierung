@@ -29,10 +29,15 @@
   {"@type":"Question","name":"Wie kündige ich das Abo?","acceptedAnswer":{"@type":"Answer","text":"In den Einstellungen deines iPhones unter deinem Namen und dann Abonnements. Ohne Kündigung verlängert sich das Abo automatisch."}}
   ]}
   </script>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Source+Sans+3:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="preload" href="/assets/fonts/source-sans-3-400.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/playfair-display-700.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/source-sans-3-700.woff2" as="font" type="font/woff2" crossorigin>
   <style>
+    /* Schriften liegen lokal (assets/fonts), es wird nichts von fremden Servern geladen */
+    @font-face{font-family:"Playfair Display";font-style:normal;font-weight:700;font-display:swap;src:url(/assets/fonts/playfair-display-700.woff2) format("woff2")}
+    @font-face{font-family:"Source Sans 3";font-style:normal;font-weight:400;font-display:swap;src:url(/assets/fonts/source-sans-3-400.woff2) format("woff2")}
+    @font-face{font-family:"Source Sans 3";font-style:normal;font-weight:600;font-display:swap;src:url(/assets/fonts/source-sans-3-600.woff2) format("woff2")}
+    @font-face{font-family:"Source Sans 3";font-style:normal;font-weight:700;font-display:swap;src:url(/assets/fonts/source-sans-3-700.woff2) format("woff2")}
     :root{
       --nacht:#0c1f38;
       --tief:#142e52;
@@ -40,7 +45,7 @@
       --papier:#f8f8f6;
       --tinte:#0f172a;
       --text:#334155;
-      --leise:#64748b;
+      --leise:#5f6e85;
       --linie:#e2e5ea;
       --gold:#fbbf24;
       --blau:#2563eb;
@@ -193,7 +198,7 @@
     .fragen details{border-bottom:1px solid var(--linie);}
     .fragen summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:20px;padding:18px 0;font-size:18.5px;font-weight:600;color:var(--tinte);}
     .fragen summary::-webkit-details-marker{display:none;}
-    .fragen summary::after{content:"+";font-size:26px;font-weight:300;line-height:1;color:var(--leise);flex-shrink:0;transition:transform 0.2s;}
+    .fragen summary::after{content:"+";font-size:26px;font-weight:400;line-height:1;color:var(--leise);flex-shrink:0;transition:transform 0.2s;}
     .fragen details[open] summary::after{transform:rotate(45deg);}
     .fragen details p{padding:0 0 20px;max-width:38em;}
 
@@ -504,7 +509,7 @@
     <div class="footer-col">
       <div class="footer-col-title">App</div>
       <a href="https://apps.apple.com/app/id6759011975">iOS: Im App Store</a>
-      <span style="font-size:13px;color:#94a3b8;">Android: in Planung</span>
+      <span style="font-size:13px;color:#5f6e85;">Android: in Planung</span>
     </div>
   </div>
   <div class="footer-bottom">
