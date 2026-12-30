@@ -4900,5 +4900,18 @@
     "url": "https://www.haufe.de/immobilien/wirtschaft-politik/osterpaket-eeg-und-solarstrom_84342_564586.html",
     "date": "2026-12-29T14:10:19.035246",
     "passed_keywords": false
+  },
+  "51642743bf98": {
+    "title": "Leseempfehlung: Berlin – \"die\" Stadt der Großsiedlungen",
+    "url": "https://www.haufe.de/immobilien/wohnungswirtschaft/grosssiedlungen-in-berlin-lernfeld-fuer-stadtentwicklung_260_706522.html",
+    "date": "2026-12-30T13:20:32.216265",
+    "passed_keywords": false
+  },
+  "653410663ac5": {
+    "title": "Umwandlung regulärer Mietwohnungen: Kurzzeitvermietung: Genehmigung soll in Hamburg Pflicht werden",
+    "url": "https://www.haufe.de/immobilien/wirtschaft-politik/hamburg-erneuert-umwandlungsverbot-bis-ende-2029_84342_633882.html",
+    "date": "2026-12-30T13:20:32.216296",
+    "passed_keywords": true,
+    "score": 6
   }
 }
