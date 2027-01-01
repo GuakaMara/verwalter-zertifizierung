@@ -1,17 +1,40 @@
 {
-  "timestamp": "2026-12-16T02:47:00.548725",
+  "timestamp": "2027-01-01T15:00:46.705931",
   "mode": "aktiv",
   "totals": {
-    "termine_alt": 142,
-    "termine_neu": 142,
-    "kammern_alt": 36,
-    "kammern_neu": 36
+    "termine_alt": 141,
+    "termine_neu": 140,
+    "kammern_alt": 35,
+    "kammern_neu": 37
   },
   "abbruch": null,
-  "angehalten": [],
+  "angehalten": [
+    {
+      "id": "ihk-hanau",
+      "name": "IHK Hanau-Gelnhausen-Schlüchtern",
+      "rule": "TOTALAUSFALL",
+      "reason": "alle 1 künftigen Termine verschwunden",
+      "fingerprint": "97d170e155",
+      "count": 1,
+      "auto_release": true,
+      "old": [
+        "01.03.2027"
+      ],
+      "new": []
+    }
+  ],
   "freigegeben": [],
   "korrigiert": [],
-  "hinweise": [],
-  "aenderungen": [],
+  "hinweise": [
+    "Handelskammer Hamburg: hat wieder Termine (19.04.2027). Bitte einmal gegenprüfen.",
+    "IHK Ostwestfalen zu Bielefeld: hat wieder Termine (10.02.2027). Bitte einmal gegenprüfen."
+  ],
+  "aenderungen": [
+    "Handelskammer Hamburg: +1 / −0 Termine (19.04.2027 neu)",
+    "IHK Hannover: +0 / −1 Termine",
+    "IHK Ostwestfalen zu Bielefeld: +1 / −0 Termine (10.02.2027 neu)",
+    "IHK Mittlerer Niederrhein: +0 / −1 Termine",
+    "Südwestfälische IHK zu Hagen: +0 / −1 Termine"
+  ],
   "gegenprobe": "11 Kammern"
 }

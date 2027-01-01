@@ -9,7 +9,6 @@
   "stage": "parser_a",
   "dates_2026": [
     "02.03.2027",
-    "03.12.2026",
     "04.05.2027",
     "06.04.2027",
     "09.03.2027",
@@ -29,9 +28,9 @@
       "schriftlich": "02.03.2027",
       "muendlich": "09.03.2027",
       "anmeldeschluss": null,
-      "status": "unknown",
+      "status": "ausgebucht",
       "source": "table",
-      "evidence": "Di, 02.03.2027 Flutgraben 4, Gießen Di, 09.03.2027 Flutgraben 4, Gießen wenige Plätze verfügbar",
+      "evidence": "Di, 02.03.2027 Flutgraben 4, Gießen Di, 09.03.2027 Flutgraben 4, Gießen ausgebucht",
       "confidence": 1.0
     },
     {
@@ -62,5 +61,5 @@
   "from_cache": false,
   "validation_errors": [],
   "validation_warnings": [],
-  "timestamp": "2026-12-16T02:42:01.407783"
+  "timestamp": "2027-01-01T14:50:46.001211"
 }

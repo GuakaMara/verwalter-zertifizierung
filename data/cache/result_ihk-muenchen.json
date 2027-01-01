@@ -15,35 +15,18 @@
     "16.03.2027",
     "20.01.2027",
     "20.04.2027",
-    "20.11.2026",
-    "21.12.2026",
-    "25.03.2026",
     "26.01.2027"
   ],
   "exam_events": [
     {
       "dates": [
-        "20.11.2026"
-      ],
-      "type": "exam_date",
-      "schriftlich": null,
-      "muendlich": null,
-      "anmeldeschluss": null,
-      "status": "ausgebucht",
-      "source": "list",
-      "evidence": "Änderungen zum Jahreswechsel Recht Recht Arbeitsrecht Arbeitsrecht Einstellung von Arbeitnehmern Einstellung von Arbeitnehmern Einstellung von Arbeitnehmern Allgemeines Gleichbehandlungsgesetz AGG Befristung von Arbeitsverträgen Werkverträge und Arbeitnehmerüberlassung Mindestlohn Minijobs Scheinsel",
-      "confidence": 1.0
-    },
-    {
-      "dates": [
         "20.01.2027",
-        "21.12.2026",
         "26.01.2027"
       ],
       "type": "combined",
       "schriftlich": "20.01.2027",
       "muendlich": "26.01.2027",
-      "anmeldeschluss": "21.12.2026",
+      "anmeldeschluss": null,
       "status": "unknown",
       "source": "table",
       "evidence": "20.01.2027 21.12.2026 mündl. Prüfung voraussichtlich 26.01.2027",
@@ -84,14 +67,13 @@
   "keyword_score": "9/12",
   "strategies_used": [
     "table",
-    "list",
     "text_block"
   ],
   "url_used": "https://www.ihk-muenchen.de/berufszugang/zulassungspflichtige-berufe/zertifizierter-wohnimmobilienverwalter/",
   "from_cache": false,
   "validation_errors": [],
   "validation_warnings": [
-    "Datum in der Vergangenheit: 25.03.2026"
+    "ENTFERNTE Termine: 20.11.2026, 21.12.2026"
   ],
-  "timestamp": "2026-12-16T02:38:40.394501"
+  "timestamp": "2027-01-01T14:45:10.176775"
 }

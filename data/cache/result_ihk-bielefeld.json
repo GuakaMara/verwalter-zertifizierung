@@ -8,62 +8,24 @@
   "status": "ok",
   "stage": "parser_a",
   "dates_2026": [
-    "01.12.2026",
-    "03.02.2026",
-    "03.11.2026",
-    "04.03.2026",
-    "04.08.2026",
-    "06.10.2026",
-    "07.01.2026",
-    "14.05.2026",
-    "15.04.2026",
-    "16.12.2026",
-    "17.04.2026",
-    "18.02.2026",
-    "18.11.2026",
-    "18.12.2026",
-    "19.08.2026",
-    "20.02.2026",
-    "20.11.2026",
-    "21.08.2026",
-    "21.10.2026",
-    "23.09.2026",
-    "23.10.2026",
-    "26.08.2026",
-    "27.05.2026",
-    "28.05.2026",
-    "29.05.2026",
-    "29.07.2026",
-    "31.03.2026"
+    "10.02.2027",
+    "19.02.2027",
+    "26.01.2027"
   ],
   "exam_events": [
     {
       "dates": [
-        "18.11.2026",
-        "20.11.2026"
+        "10.02.2027",
+        "19.02.2027",
+        "26.01.2027"
       ],
       "type": "combined",
-      "schriftlich": "18.11.2026",
-      "muendlich": "20.11.2026",
-      "anmeldeschluss": "03.11.2026",
+      "schriftlich": "10.02.2027",
+      "muendlich": "19.02.2027",
+      "anmeldeschluss": "26.01.2027",
       "status": "unknown",
       "source": "table",
-      "evidence": "18.11.2026 20.11.2026 26.08.2026 03.11.2026",
-      "confidence": 1.0
-    },
-    {
-      "dates": [
-        "16.12.2026",
-        "18.12.2026",
-        "01.12.2026"
-      ],
-      "type": "combined",
-      "schriftlich": "16.12.2026",
-      "muendlich": "18.12.2026",
-      "anmeldeschluss": "01.12.2026",
-      "status": "unknown",
-      "source": "table",
-      "evidence": "16.12.2026 18.12.2026 23.09.2026 01.12.2026",
+      "evidence": "10.02.2027 19.02.2027 21.12.2026 26.01.2027",
       "confidence": 1.0
     }
   ],
@@ -81,27 +43,8 @@
   "from_cache": false,
   "validation_errors": [],
   "validation_warnings": [
-    "Datum in der Vergangenheit: 18.02.2026",
-    "Datum in der Vergangenheit: 20.02.2026",
-    "Datum in der Vergangenheit: 03.02.2026",
-    "Datum in der Vergangenheit: 15.04.2026",
-    "Datum in der Vergangenheit: 17.04.2026",
-    "Datum in der Vergangenheit: 31.03.2026",
-    "Datum in der Vergangenheit: 28.05.2026",
-    "Datum in der Vergangenheit: 29.05.2026",
-    "Datum in der Vergangenheit: 14.05.2026",
-    "Datum in der Vergangenheit: 19.08.2026",
-    "Datum in der Vergangenheit: 21.08.2026",
-    "Datum in der Vergangenheit: 04.08.2026",
-    "Datum in der Vergangenheit: 21.10.2026",
-    "Datum in der Vergangenheit: 23.10.2026",
-    "Datum in der Vergangenheit: 06.10.2026",
-    "Datum in der Vergangenheit: 03.11.2026",
-    "Event komplett vergangen, entfernt: 18.02.2026, 20.02.2026, 03.02.2026",
-    "Event komplett vergangen, entfernt: 15.04.2026, 17.04.2026, 31.03.2026",
-    "Event komplett vergangen, entfernt: 28.05.2026, 29.05.2026, 14.05.2026",
-    "Event komplett vergangen, entfernt: 19.08.2026, 21.08.2026, 04.08.2026",
-    "Event komplett vergangen, entfernt: 21.10.2026, 23.10.2026, 06.10.2026"
+    "NEUE Termine: 10.02.2027, 19.02.2027, 26.01.2027",
+    "ENTFERNTE Termine: 01.12.2026, 16.12.2026, 18.11.2026, 18.12.2026, 20.11.2026"
   ],
-  "timestamp": "2026-12-16T02:44:08.518895"
+  "timestamp": "2027-01-01T14:55:18.635499"
 }

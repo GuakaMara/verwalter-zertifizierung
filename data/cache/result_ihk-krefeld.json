@@ -8,32 +8,14 @@
   "status": "ok",
   "stage": "parser_a",
   "dates_2026": [
-    "01.01.2026",
-    "01.02.2027",
     "05.04.2027",
     "07.06.2027",
     "07.09.2027",
-    "16.02.2027",
     "17.06.2027",
     "29.04.2027",
     "30.09.2027"
   ],
   "exam_events": [
-    {
-      "dates": [
-        "01.02.2027",
-        "15.02.2027",
-        "16.02.2027"
-      ],
-      "type": "combined",
-      "schriftlich": "01.02.2027",
-      "muendlich": "15.02.2027",
-      "anmeldeschluss": null,
-      "status": "unknown",
-      "source": "table",
-      "evidence": "Februar 2027 01.02.2027 15.02. oder 16.02.2027",
-      "confidence": 1.0
-    },
     {
       "dates": [
         "05.04.2027",
@@ -81,8 +63,8 @@
     }
   ],
   "fees": [
-    "199 €",
-    "82 €"
+    "82 €",
+    "199 €"
   ],
   "keyword_score": "9/12",
   "strategies_used": [
@@ -94,8 +76,7 @@
   "from_cache": false,
   "validation_errors": [],
   "validation_warnings": [
-    "Datum in der Vergangenheit: 01.01.2026",
-    "Event komplett vergangen, entfernt: 01.01.2026"
+    "ENTFERNTE Termine: 01.02.2027, 15.02.2027, 16.02.2027"
   ],
-  "timestamp": "2026-12-16T02:44:23.011985"
+  "timestamp": "2027-01-01T14:56:00.933653"
 }

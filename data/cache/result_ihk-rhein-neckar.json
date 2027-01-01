@@ -14,28 +14,11 @@
     "09.03.2027",
     "12.02.2027",
     "12.03.2027",
-    "17.11.2026",
-    "20.11.2026",
-    "23.10.2026",
     "27.04.2027",
     "29.06.2027",
     "30.04.2027"
   ],
   "exam_events": [
-    {
-      "dates": [
-        "17.11.2026",
-        "20.11.2026"
-      ],
-      "type": "combined",
-      "schriftlich": "17.11.2026",
-      "muendlich": "20.11.2026",
-      "anmeldeschluss": "23.10.2026",
-      "status": "ausgebucht",
-      "source": "table",
-      "evidence": "17. November 2026 20. November 2026 23. Oktober 2026 ausgebucht",
-      "confidence": 1.0
-    },
     {
       "dates": [
         "09.03.2027",
@@ -83,7 +66,7 @@
     }
   ],
   "fees": [
-    "310,00 €"
+    "325,00 €"
   ],
   "keyword_score": "10/12",
   "strategies_used": [
@@ -94,7 +77,7 @@
   "from_cache": false,
   "validation_errors": [],
   "validation_warnings": [
-    "Datum in der Vergangenheit: 23.10.2026"
+    "ENTFERNTE Termine: 17.11.2026, 20.11.2026"
   ],
-  "timestamp": "2026-12-16T02:36:50.018480"
+  "timestamp": "2027-01-01T14:41:55.557096"
 }

@@ -1,29 +1,10 @@
 === URL: https://www.ihk.de/gera/ausbildung-weiterbildung/pruefungen-pruefer/sachkundepruefungen/pruefung-zum-zertifizierten-weg-verwalter-5610032 ===
-=== PAGE TEXT (3119 chars) ===
-Unsere Webseite verwendet Cookies
-
-Einige Cookies sind für den reibungslosen Betrieb der Webseite erforderlich und können nicht deaktiviert werden. Andere Cookies werden zur optimalen Gestaltung Ihres Webseitenbesuchs verwendet, z.B. für soziale Medien und zur Analyse von Nutzerpräferenzen. Sie können genau anpassen, welche dieser Cookies Sie zulassen möchten. Mit einem Klick auf erlauben/zulassen willigen Sie in diese Verarbeitung und in die Weitergabe Ihrer Daten an Drittanbieter ein (Drittanbieter führen diese Informationen möglicherweise mit weiteren Daten über Sie zusammen).
-
- 
-
-Hinweis zu YouTube-Videos:
-
-Ohne Marketing-Cookies können Sie keine eingebundenen YouTube-Videos sehen.
-
-Einwilligungsauswahl
-Notwendig
-Präferenzen
-Statistiken
-Marketing
-Details zeigen
-Alle Cookies zulassen
-Nur Auswahl erlauben
-Nur notwendige Cookies
+=== PAGE TEXT (2879 chars) ===
 Zum Hauptinhalt springen
 Kontakt
 Suche
 Menü
-ACHTUNG: Neue Fake-Rechnungen der "AIC AI CONNECT" im Umlauf. Mehr auf der Webseite des DSW.
+Öffnungszeiten über die Feiertage und den Jahreswechsel. Wir wünschen Ihnen erholsame Weihnachten und einen gesunden Start ins neue Jahr!
 
 Sie befinden sich hier
 
@@ -85,36 +66,42 @@ Impressum
 Datenschutz
  
 Erneuern oder ändern Sie Ihre Cookie-Einwilligung
+Wir verwenden Cookies
+Wir verwenden Cookies, um Ihnen eine benutzerfreundliche Nutzung unserer Website zu ermöglichen. Einige Cookies sind für die Grundfunktionen notwendig, andere sind optional und dienen Analyse, Personalisierung und sozialen Medien. Die Verwendung optionaler Cookies erfolgt nur mit Ihrer Zustimmung, die Sie jederzeit ändern oder widerrufen können.
+Technisch notwendig
+ (4)
+?
+Analyse / Statistiken
+ (3)
+?
+Social Media
+ (4)
+?
+Sonstiges
+ (2)
+?
+Speichern
+Ablehnen
+Alle zulassen
+Impressum
+Datenschutzhinweis
+Details zeigen
+Powered by CCM19
 
 === IFRAMES ===
 Frame 0: https://www.ihk.de/gera/ausbildung-weiterbildung/pruefungen-pruefer/sachkundepruefungen/pruefung-zum-zertifizierten-weg-verwalter-5610032
-  Text: Unsere Webseite verwendet Cookies
-
-Einige Cookies sind für den reibungslosen Betrieb der Webseite erforderlich und können nicht deaktiviert werden. Andere Cookies werden zur optimalen Gestaltung Ihres Webseitenbesuchs verwendet, z.B. für soziale Medien und zur Analyse von Nutzerpräferenzen. Sie können genau anpassen, welche dieser Cookies Sie zulassen möchten. Mit einem Klick auf erlauben/zulassen willigen Sie in diese Verarbeitung und in die Weitergabe Ihrer Daten an Drittanbieter ein (Drittanbieter führen diese Informationen möglicherweise mit weiteren Daten über Sie zusammen).
-
- 
-
-Hinweis zu YouTube-Videos:
-
-Ohne Marketing-Cookies können Sie keine eingebundenen YouTube-Videos sehen.
-
-Einwilligungsauswahl
-Notwendig
-Präferenzen
-Statistiken
-Marketing
-Details zeigen
-Alle Cookies zulassen
-Nur Auswahl erlauben
-Nur notwendige Cookies
-Zum Hauptinhalt springen
+  Text: Zum Hauptinhalt springen
 Kontakt
 Suche
 Menü
-ACHTUNG: Neue Fake-Rechnungen der "AIC AI CONNECT" im Umlauf. Mehr auf der Webseite des DSW.
+Öffnungszeiten über die Feiertage und den Jahreswechsel. Wir wünschen Ihnen erholsame Weihnachten und einen gesunden Start ins neue Jahr!
 
-Sie befinden sich hi
-Frame 1: about:blank
-  Text: 
-Frame 2: https://consentcdn.cookiebot.eu/sdk/bc-v5.min.html
-  Text: 
+Sie befinden sich hier
+
+Home  Ausbildung und Weiterbildung  Prüfungen  Sachkundeprüfungen  Prüfung zum zertifizierten WEG-Verwalter
+Nr. 5610032
+Prüfung zum zertifizierten WEG-Verwalter
+Seit dem 1. Dezember 2023 kann grundsätzlich jeder Wohnungseigentümer in jeder beliebigen Wohnungseigentümergemeinschaft verlangen, dass ein nach § 26a Wohnungseigentumsgesetz (WEG) zertifizierter Verwalter bestellt wird. Kommt die Gemeinschaft dem nicht nach, kann der einzelne Eigentümer die Bestellung eines zertifizierten Verwalters einklagen.
+Wir möchten Sie bei der Erfüllung dieser neuen Verpflichtung bestmöglich unterstützen und bieten regelmäßig Sachkundeprüfungen zum zertifizierten WEG-Verwalter an.
+Ihr Vorteil bei der IHK Ostthüringen: Schriftliche und mündliche Prüfung findet am gleichen Tag statt!
+Hier können Sie s

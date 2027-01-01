@@ -9,27 +9,13 @@
   "stage": "parser_a",
   "dates_2026": [
     "01.02.2027",
+    "04.01.2027",
     "06.09.2027",
     "19.04.2027",
-    "21.09.2026",
     "28.06.2027",
-    "29.11.2027",
-    "30.11.2026"
+    "29.11.2027"
   ],
   "exam_events": [
-    {
-      "dates": [
-        "30.11.2026"
-      ],
-      "type": "combined",
-      "schriftlich": "30.11.2026",
-      "muendlich": "30.11.2026",
-      "anmeldeschluss": null,
-      "status": "unknown",
-      "source": "table",
-      "evidence": "30.11.2026 30.11.2026",
-      "confidence": 1.0
-    },
     {
       "dates": [
         "01.02.2027"
@@ -106,8 +92,7 @@
   "from_cache": false,
   "validation_errors": [],
   "validation_warnings": [
-    "Datum in der Vergangenheit: 21.09.2026",
-    "Event komplett vergangen, entfernt: 21.09.2026"
+    "ENTFERNTE Termine: 30.11.2026"
   ],
-  "timestamp": "2026-12-16T02:44:51.890219"
+  "timestamp": "2027-01-01T14:57:25.567956"
 }

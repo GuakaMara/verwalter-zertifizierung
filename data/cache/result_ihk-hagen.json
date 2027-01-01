@@ -8,7 +8,6 @@
   "status": "ok",
   "stage": "parser_a",
   "dates_2026": [
-    "03.08.2026",
     "07.06.2027",
     "07.09.2027",
     "08.01.2027",
@@ -23,26 +22,9 @@
     "13.04.2027",
     "14.06.2027",
     "14.10.2027",
-    "16.02.2027",
-    "16.11.2027",
-    "16.12.2026",
-    "22.02.2027"
+    "16.11.2027"
   ],
   "exam_events": [
-    {
-      "dates": [
-        "16.02.2027",
-        "22.02.2027"
-      ],
-      "type": "combined",
-      "schriftlich": "16.02.2027",
-      "muendlich": "22.02.2027",
-      "anmeldeschluss": null,
-      "status": "unknown",
-      "source": "table",
-      "evidence": "16.02.2027 22.02.2027 16.12.2026",
-      "confidence": 1.0
-    },
     {
       "dates": [
         "08.04.2027",
@@ -128,9 +110,7 @@
   "from_cache": false,
   "validation_errors": [],
   "validation_warnings": [
-    "Datum in der Vergangenheit: 03.08.2026",
-    "Event komplett vergangen, entfernt: 03.08.2026",
-    "ENTFERNTE Termine: 17.11.2026"
+    "ENTFERNTE Termine: 16.02.2027, 22.02.2027"
   ],
-  "timestamp": "2026-12-16T02:44:30.169358"
+  "timestamp": "2027-01-01T14:56:22.071414"
 }

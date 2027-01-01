@@ -13,20 +13,18 @@
     "08.10.2027",
     "08.11.2027",
     "11.01.2027",
-    "11.12.2026",
     "28.05.2027",
     "28.06.2027"
   ],
   "exam_events": [
     {
       "dates": [
-        "11.01.2027",
-        "11.12.2026"
+        "11.01.2027"
       ],
       "type": "schriftlich",
       "schriftlich": "11.01.2027",
       "muendlich": null,
-      "anmeldeschluss": "11.12.2026",
+      "anmeldeschluss": null,
       "status": "unknown",
       "source": "table",
       "evidence": "11. Januar 2027 11. Dezember 2026 3./4. KW Münster",
@@ -76,16 +74,16 @@
     }
   ],
   "fees": [
-    "125 €",
-    "62 €",
-    "149 €",
+    "160 €",
     "166 €",
-    "117 €",
+    "100 €",
     "293 €",
+    "149 €",
+    "117 €",
+    "62 €",
     "265 €",
     "116 €",
-    "160 €",
-    "100 €"
+    "125 €"
   ],
   "keyword_score": "9/12",
   "strategies_used": [
@@ -95,6 +93,8 @@
   "url_used": "https://www.ihk.de/nordwestfalen/bildung/sach-und-fachkundepruefungen/zertifizierter-verwalter-5334538",
   "from_cache": false,
   "validation_errors": [],
-  "validation_warnings": [],
-  "timestamp": "2026-12-16T02:44:00.799880"
+  "validation_warnings": [
+    "ENTFERNTE Termine: 11.12.2026"
+  ],
+  "timestamp": "2027-01-01T14:54:57.041549"
 }

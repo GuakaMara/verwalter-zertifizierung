@@ -126,12 +126,12 @@
     }
   ],
   "fees": [
-    "65,00 €",
-    "330,00 €",
-    "250,00 €",
     "360,00 €",
+    "280,00 €",
     "50,00 €",
-    "280,00 €"
+    "250,00 €",
+    "65,00 €",
+    "330,00 €"
   ],
   "keyword_score": "10/12",
   "strategies_used": [
@@ -142,8 +142,6 @@
   "url_used": "https://www.ihk.de/berlin/pruefungen-lehrgaenge/pruefungen/sach-und-fachkundepruefung/pruefung-zertifizierter-verwalter-5530956",
   "from_cache": false,
   "validation_errors": [],
-  "validation_warnings": [
-    "ENTFERNTE Termine: 02.12.2026, 03.12.2026, 18.11.2026"
-  ],
-  "timestamp": "2026-12-16T02:39:44.173856"
+  "validation_warnings": [],
+  "timestamp": "2027-01-01T14:47:22.444688"
 }

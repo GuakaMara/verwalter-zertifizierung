@@ -8,52 +8,56 @@
   "status": "ok",
   "stage": "parser_a",
   "dates_2026": [
-    "03.02.2027",
     "03.03.2027",
     "09.08.2027",
     "09.09.2027",
+    "11.03.2027",
     "13.04.2027",
     "13.05.2027",
     "14.01.2027",
-    "15.12.2026",
+    "14.05.2027",
+    "14.09.2027",
     "17.05.2027",
     "17.06.2027",
     "18.10.2027",
     "18.11.2027",
-    "23.01.2026"
+    "20.01.2027",
+    "24.06.2027",
+    "24.11.2027"
   ],
   "exam_events": [
     {
       "dates": [
         "14.01.2027",
-        "15.12.2026"
+        "20.01.2027"
       ],
       "type": "schriftlich",
       "schriftlich": "14.01.2027",
       "muendlich": null,
-      "anmeldeschluss": "15.12.2026",
-      "status": "unknown",
+      "anmeldeschluss": null,
+      "status": "ausgebucht",
       "source": "table",
-      "evidence": "14.01.2027 folgt 15.12.2026",
+      "evidence": "14.01.2027 20.01.2027 Ausgebucht",
       "confidence": 1.0
     },
     {
       "dates": [
         "03.03.2027",
-        "03.02.2027"
+        "11.03.2027"
       ],
       "type": "schriftlich",
       "schriftlich": "03.03.2027",
       "muendlich": null,
-      "anmeldeschluss": "03.02.2027",
-      "status": "unknown",
+      "anmeldeschluss": null,
+      "status": "ausgebucht",
       "source": "table",
-      "evidence": "03.03.2027 folgt 03.02.2027",
+      "evidence": "03.03.2027 11.03.2027 Ausgebucht",
       "confidence": 1.0
     },
     {
       "dates": [
         "13.05.2027",
+        "14.05.2027",
         "13.04.2027"
       ],
       "type": "schriftlich",
@@ -62,12 +66,13 @@
       "anmeldeschluss": "13.04.2027",
       "status": "unknown",
       "source": "table",
-      "evidence": "13.05.2027 folgt 13.04.2027",
+      "evidence": "13.05.2027 14.05.2027 13.04.2027",
       "confidence": 1.0
     },
     {
       "dates": [
         "17.06.2027",
+        "24.06.2027",
         "17.05.2027"
       ],
       "type": "schriftlich",
@@ -76,12 +81,13 @@
       "anmeldeschluss": "17.05.2027",
       "status": "unknown",
       "source": "table",
-      "evidence": "17.06.2027 folgt 17.05.2027",
+      "evidence": "17.06.2027 23./24.06.2027 17.05.2027",
       "confidence": 1.0
     },
     {
       "dates": [
         "09.09.2027",
+        "14.09.2027",
         "09.08.2027"
       ],
       "type": "schriftlich",
@@ -90,12 +96,13 @@
       "anmeldeschluss": "09.08.2027",
       "status": "unknown",
       "source": "table",
-      "evidence": "09.09.2027 folgt 09.08.2027",
+      "evidence": "09.09.2027 13./14.09.2027 09.08.2027",
       "confidence": 1.0
     },
     {
       "dates": [
         "18.11.2027",
+        "24.11.2027",
         "18.10.2027"
       ],
       "type": "schriftlich",
@@ -104,14 +111,14 @@
       "anmeldeschluss": "18.10.2027",
       "status": "unknown",
       "source": "table",
-      "evidence": "18.11.2027 folgt 18.10.2027",
+      "evidence": "18.11.2027 23./24.11.2027 18.10.2027",
       "confidence": 1.0
     }
   ],
   "fees": [
-    "248 €",
-    "181 €",
     "145 €",
+    "181 €",
+    "248 €",
     "126 €"
   ],
   "keyword_score": "8/12",
@@ -123,8 +130,8 @@
   "from_cache": false,
   "validation_errors": [],
   "validation_warnings": [
-    "Datum in der Vergangenheit: 23.01.2026",
-    "Event komplett vergangen, entfernt: 23.01.2026"
+    "NEUE Termine: 11.03.2027, 14.05.2027, 14.09.2027, 20.01.2027, 24.06.2027, 24.11.2027",
+    "ENTFERNTE Termine: 03.02.2027, 15.12.2026"
   ],
-  "timestamp": "2026-12-16T02:44:15.741545"
+  "timestamp": "2027-01-01T14:55:39.721025"
 }

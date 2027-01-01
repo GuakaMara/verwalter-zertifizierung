@@ -1,5 +1,7 @@
 {
-  "ohne_gebuehr": [],
+  "ohne_gebuehr": [
+    "ihk-rhein-neckar"
+  ],
   "kammern": {
     "ihk-augsburg": {
       "fee": 270,
@@ -9,7 +11,7 @@
     "ihk-berlin": {
       "fee": 360,
       "source": "portal",
-      "note": "Anmeldeportal, abgerufen 16.12.2026"
+      "note": "Anmeldeportal, abgerufen 01.01.2027"
     },
     "ihk-bielefeld": {
       "fee": 290,
@@ -24,12 +26,12 @@
     "ihk-braunschweig": {
       "fee": 245,
       "source": "portal",
-      "note": "Anmeldeportal, abgerufen 16.12.2026"
+      "note": "Anmeldeportal, abgerufen 01.01.2027"
     },
     "ihk-bremen": {
       "fee": 332,
       "source": "portal",
-      "note": "Anmeldeportal, abgerufen 16.12.2026"
+      "note": "Anmeldeportal, abgerufen 01.01.2027"
     },
     "ihk-coburg": {
       "fee": 395,
@@ -39,27 +41,27 @@
     "ihk-dresden": {
       "fee": 290,
       "source": "portal",
-      "note": "Anmeldeportal, abgerufen 16.12.2026"
+      "note": "Anmeldeportal, abgerufen 01.01.2027"
     },
     "ihk-duesseldorf": {
       "fee": 224,
       "source": "portal",
-      "note": "Anmeldeportal, abgerufen 16.12.2026"
+      "note": "Anmeldeportal, abgerufen 01.01.2027"
     },
     "ihk-frankfurt": {
       "fee": 305,
       "source": "portal",
-      "note": "Anmeldeportal, abgerufen 16.12.2026"
+      "note": "Anmeldeportal, abgerufen 01.01.2027"
     },
     "ihk-freiburg": {
       "fee": 250,
       "source": "portal",
-      "note": "Anmeldeportal, abgerufen 16.12.2026"
+      "note": "Anmeldeportal, abgerufen 01.01.2027"
     },
     "ihk-gera": {
       "fee": 237,
       "source": "portal",
-      "note": "Anmeldeportal, abgerufen 16.12.2026"
+      "note": "Anmeldeportal, abgerufen 01.01.2027"
     },
     "ihk-giessen": {
       "fee": 285,
@@ -71,6 +73,11 @@
       "source": "geprueft",
       "note": "IHK-Seite: Gebühr für die Prüfung aktuell 166,- Euro (geprüft 15.12.2026)"
     },
+    "ihk-hamburg": {
+      "fee": 300,
+      "source": "portal",
+      "note": "Anmeldeportal, abgerufen 01.01.2027"
+    },
     "ihk-hanau": {
       "fee": 235,
       "source": "geprueft",
@@ -79,17 +86,17 @@
     "ihk-hannover": {
       "fee": 343,
       "source": "portal",
-      "note": "Anmeldeportal, abgerufen 16.12.2026"
+      "note": "Anmeldeportal, abgerufen 01.01.2027"
     },
     "ihk-heilbronn": {
       "fee": 200,
       "source": "portal",
-      "note": "Anmeldeportal, abgerufen 16.12.2026"
+      "note": "Anmeldeportal, abgerufen 01.01.2027"
     },
     "ihk-karlsruhe": {
       "fee": 240,
       "source": "portal",
-      "note": "Anmeldeportal, abgerufen 16.12.2026"
+      "note": "Anmeldeportal, abgerufen 01.01.2027"
     },
     "ihk-kassel": {
       "fee": 246,
@@ -99,12 +106,12 @@
     "ihk-kiel": {
       "fee": 250,
       "source": "portal",
-      "note": "Anmeldeportal, abgerufen 16.12.2026"
+      "note": "Anmeldeportal, abgerufen 01.01.2027"
     },
     "ihk-koblenz": {
       "fee": 242,
       "source": "portal",
-      "note": "Anmeldeportal, abgerufen 16.12.2026"
+      "note": "Anmeldeportal, abgerufen 01.01.2027"
     },
     "ihk-konstanz": {
       "fee": 265,
@@ -117,9 +124,9 @@
       "note": "IHK-Seite: seit dem 1. Januar 2026 199 Euro (geprüft 15.12.2026)"
     },
     "ihk-leipzig": {
-      "fee": 316,
+      "fee": 426,
       "source": "portal",
-      "note": "Anmeldeportal, abgerufen 16.12.2026"
+      "note": "Anmeldeportal, abgerufen 01.01.2027"
     },
     "ihk-ludwigshafen": {
       "fee": 320,
@@ -129,12 +136,12 @@
     "ihk-magdeburg": {
       "fee": 370,
       "source": "portal",
-      "note": "Anmeldeportal, abgerufen 16.12.2026"
+      "note": "Anmeldeportal, abgerufen 01.01.2027"
     },
     "ihk-muenchen": {
       "fee": 400,
       "source": "portal",
-      "note": "Anmeldeportal, abgerufen 16.12.2026"
+      "note": "Anmeldeportal, abgerufen 01.01.2027"
     },
     "ihk-muenster": {
       "fee": 293,
@@ -144,7 +151,7 @@
     "ihk-neubrandenburg": {
       "fee": 319,
       "source": "portal",
-      "note": "Anmeldeportal, abgerufen 16.12.2026"
+      "note": "Anmeldeportal, abgerufen 01.01.2027"
     },
     "ihk-nuernberg": {
       "fee": 369.5,
@@ -159,12 +166,12 @@
     "ihk-regensburg": {
       "fee": 320,
       "source": "portal",
-      "note": "Anmeldeportal, abgerufen 16.12.2026"
+      "note": "Anmeldeportal, abgerufen 01.01.2027"
     },
     "ihk-rhein-neckar": {
-      "fee": 310,
-      "source": "geprueft",
-      "note": "IHK-Seite: Gesamtprüfung 310,00 Euro (geprüft 15.12.2026)"
+      "fee": null,
+      "source": "unbekannt",
+      "note": "geprüfter Betrag 310 € steht nicht mehr auf der Kammerseite ([325.0])"
     },
     "ihk-rostock": {
       "fee": 315,
@@ -174,12 +181,12 @@
     "ihk-stade": {
       "fee": 275,
       "source": "portal",
-      "note": "Anmeldeportal, abgerufen 16.12.2026"
+      "note": "Anmeldeportal, abgerufen 01.01.2027"
     },
     "ihk-stuttgart": {
       "fee": 250,
       "source": "portal",
-      "note": "Anmeldeportal, abgerufen 16.12.2026"
+      "note": "Anmeldeportal, abgerufen 01.01.2027"
     }
   }
 }

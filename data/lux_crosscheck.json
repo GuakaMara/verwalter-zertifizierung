@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-16T02:46:39.234816",
+  "timestamp": "2027-01-01T15:00:24.306035",
   "ok": true,
   "chambers": {
     "ihk-karlsruhe": [],
@@ -60,13 +60,6 @@
     ],
     "ihk-giessen": [
       {
-        "schriftlich": "02.03.2027",
-        "muendlich": null,
-        "anmeldeschluss": "20.02.2027",
-        "status": "anmeldung_moeglich",
-        "evidence": "02.03.27 Schriftliche WEG Prüfung | "
-      },
-      {
         "schriftlich": "04.05.2027",
         "muendlich": null,
         "anmeldeschluss": "24.04.2027",
@@ -112,15 +105,7 @@
       }
     ],
     "ihk-stade": [],
-    "ihk-duesseldorf": [
-      {
-        "schriftlich": "22.02.2027",
-        "muendlich": "25.02.2027",
-        "anmeldeschluss": "08.02.2027",
-        "status": "anmeldung_moeglich",
-        "evidence": "WEG SP 22.02.2027 | (mündlicher Termin 25. Februar 2027)"
-      }
-    ],
+    "ihk-duesseldorf": [],
     "ihk-bielefeld": [],
     "ihk-koblenz": [],
     "ihk-dresden": [

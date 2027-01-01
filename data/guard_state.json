@@ -1,1 +1,8 @@
-{}
+{
+  "ihk-hanau": {
+    "fingerprint": "97d170e155",
+    "rule": "TOTALAUSFALL",
+    "count": 1,
+    "first_seen": "2027-01-01"
+  }
+}

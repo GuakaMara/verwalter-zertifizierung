@@ -60,7 +60,7 @@ Erneuern oder ändern Sie Ihre Cookie-Einwilligung
 Diese Webseite verwendet Cookies
 Wir verwenden Cookies, um Inhalte und Anzeigen zu personalisieren, Funktionen für soziale Medien anbieten zu können und die Zugriffe auf unsere Website zu analysieren. Außerdem geben wir Informationen zu Ihrer Verwendung unserer Website an unsere Partner für soziale Medien, Werbung und Analysen weiter. Unsere Partner führen diese Informationen möglicherweise mit weiteren Daten zusammen, die Sie ihnen bereitgestellt haben oder die sie im Rahmen Ihrer Nutzung der Dienste gesammelt haben.
 Technisch notwendig
- (4)
+ (5)
 ?
 Personalisierung
  (1)
@@ -112,7 +112,3 @@ Die mit einem * gekennzeichneten Felder sind Pflichtfelder.‎‎‎
 ‎
 
 Bitte beachten Sie: ‎ Sofern die Kosten nicht von Ihnen selbst getragen werden, müssen Sie die folgende Kostenübernahmeerklärung ausgefüllt und von der übernehmenden Institution unterschrieben hochladen bzw. innerhalb einer Woche per E-Mail nachreichen. Andernfalls stellen wir den Gebührenbescheid auf Sie aus. Die Anmeldung zu einem bestimmten Termin ist für die Industrie- und Handelskammer (IHK) Region Stuttgart erst ‎verbindlich, wenn der Termin schriftlich von ihr bestätigt wurde. Mit
-Frame 2: about:blank
-  Text: 
-Frame 3: about:srcdoc
-  Text: 

@@ -8,12 +8,8 @@
   "status": "ok",
   "stage": "parser_a",
   "dates_2026": [
-    "02.12.2026",
-    "03.12.2026",
-    "05.05.2026",
     "05.10.2027",
     "06.04.2027",
-    "06.05.2026",
     "06.07.2027",
     "06.10.2027",
     "07.04.2027",
@@ -22,50 +18,24 @@
     "08.06.2027",
     "08.12.2027",
     "09.06.2027",
-    "10.03.2026",
-    "11.03.2026",
-    "11.11.2026",
     "12.01.2027",
     "13.01.2027",
-    "13.10.2026",
-    "14.10.2026",
     "17.02.2027",
-    "20.01.2026",
-    "20.02.2026",
-    "21.01.2026",
-    "21.04.2026",
     "22.09.2027",
     "23.06.2027",
     "24.11.2027",
-    "26.05.2027",
-    "29.09.2026",
-    "29.12.2026"
+    "26.05.2027"
   ],
   "exam_events": [
     {
       "dates": [
-        "02.12.2026",
-        "03.12.2026"
-      ],
-      "type": "combined",
-      "schriftlich": "02.12.2026",
-      "muendlich": "03.12.2026",
-      "anmeldeschluss": "11.11.2026",
-      "status": "unknown",
-      "source": "table",
-      "evidence": "02.12.2026 03.12.2026 11.11.2026 nicht verfügbar",
-      "confidence": 1.0
-    },
-    {
-      "dates": [
         "12.01.2027",
-        "13.01.2027",
-        "29.12.2026"
+        "13.01.2027"
       ],
       "type": "combined",
       "schriftlich": "12.01.2027",
       "muendlich": "13.01.2027",
-      "anmeldeschluss": "29.12.2026",
+      "anmeldeschluss": null,
       "status": "unknown",
       "source": "table",
       "evidence": "12.01.2027 13.01.2027 29.12.2026 nicht verfügbar",
@@ -148,8 +118,8 @@
     }
   ],
   "fees": [
-    "320,00 €",
-    "2024 €"
+    "2024 €",
+    "320,00 €"
   ],
   "keyword_score": "10/12",
   "strategies_used": [
@@ -160,23 +130,8 @@
   "from_cache": false,
   "validation_errors": [],
   "validation_warnings": [
-    "Datum in der Vergangenheit: 20.01.2026",
-    "Datum in der Vergangenheit: 21.01.2026",
-    "Datum in der Vergangenheit: 10.03.2026",
-    "Datum in der Vergangenheit: 11.03.2026",
-    "Datum in der Vergangenheit: 20.02.2026",
-    "Datum in der Vergangenheit: 05.05.2026",
-    "Datum in der Vergangenheit: 06.05.2026",
-    "Datum in der Vergangenheit: 21.04.2026",
-    "Datum in der Vergangenheit: 13.10.2026",
-    "Datum in der Vergangenheit: 14.10.2026",
-    "Datum in der Vergangenheit: 29.09.2026",
-    "Datum in der Vergangenheit: 11.11.2026",
     "Gebühr außerhalb Plausibilitätsbereich: 2024 €",
-    "Event komplett vergangen, entfernt: 20.01.2026, 21.01.2026",
-    "Event komplett vergangen, entfernt: 10.03.2026, 11.03.2026, 20.02.2026",
-    "Event komplett vergangen, entfernt: 05.05.2026, 06.05.2026, 21.04.2026",
-    "Event komplett vergangen, entfernt: 13.10.2026, 14.10.2026, 29.09.2026"
+    "ENTFERNTE Termine: 02.12.2026, 03.12.2026, 29.12.2026"
   ],
-  "timestamp": "2026-12-16T02:39:29.002496"
+  "timestamp": "2027-01-01T14:46:40.008543"
 }

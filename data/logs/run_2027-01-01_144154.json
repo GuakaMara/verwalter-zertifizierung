@@ -1,20 +1,20 @@
 {
-  "timestamp": "2026-12-14T14:46:40.146058",
-  "duration_note": "~21s delay between requests",
+  "timestamp": "2027-01-01T14:41:54.710769",
+  "duration_note": "~20s delay between requests",
   "summary": {
-    "last_update": "14.12.2026",
-    "last_update_iso": "2026-12-14T14:46:40.146058",
+    "last_update": "01.01.2027",
+    "last_update_iso": "2027-01-01T14:41:54.710769",
     "total_ihks": 79,
-    "ihks_with_data": 37,
-    "total_events": 147,
+    "ihks_with_data": 38,
+    "total_events": 142,
     "failed": 1,
-    "skipped": 41
+    "skipped": 40
   },
   "successful": [
     {
       "id": "ihk-rhein-neckar",
       "name": "IHK Rhein-Neckar",
-      "events": 4,
+      "events": 3,
       "stage": "parser_a"
     },
     {
@@ -38,8 +38,8 @@
     {
       "id": "ihk-heilbronn",
       "name": "IHK Heilbronn-Franken",
-      "events": 3,
-      "stage": "parser_a"
+      "events": 6,
+      "stage": "parser_c"
     },
     {
       "id": "ihk-freiburg",
@@ -50,7 +50,7 @@
     {
       "id": "ihk-muenchen",
       "name": "IHK für München und Oberbayern",
-      "events": 4,
+      "events": 3,
       "stage": "parser_a"
     },
     {
@@ -74,13 +74,19 @@
     {
       "id": "ihk-passau",
       "name": "IHK für Niederbayern in Passau",
-      "events": 7,
+      "events": 6,
+      "stage": "parser_a"
+    },
+    {
+      "id": "ihk-coburg",
+      "name": "IHK zu Coburg",
+      "events": 4,
       "stage": "parser_a"
     },
     {
       "id": "ihk-berlin",
       "name": "IHK zu Berlin",
-      "events": 7,
+      "events": 6,
       "stage": "parser_a"
     },
     {
@@ -92,8 +98,8 @@
     {
       "id": "ihk-hamburg",
       "name": "Handelskammer Hamburg",
-      "events": 4,
-      "stage": "cache"
+      "events": 1,
+      "stage": "parser_c"
     },
     {
       "id": "ihk-frankfurt",
@@ -114,12 +120,6 @@
       "stage": "parser_a"
     },
     {
-      "id": "ihk-hanau",
-      "name": "IHK Hanau-Gelnhausen-Schlüchtern",
-      "events": 2,
-      "stage": "parser_a"
-    },
-    {
       "id": "ihk-rostock",
       "name": "IHK zu Rostock",
       "events": 4,
@@ -129,7 +129,7 @@
       "id": "ihk-schwerin",
       "name": "IHK zu Schwerin",
       "events": 1,
-      "stage": "parser_a"
+      "stage": "cache"
     },
     {
       "id": "ihk-neubrandenburg",
@@ -140,7 +140,7 @@
     {
       "id": "ihk-hannover",
       "name": "IHK Hannover",
-      "events": 5,
+      "events": 4,
       "stage": "parser_c"
     },
     {
@@ -158,7 +158,7 @@
     {
       "id": "ihk-duesseldorf",
       "name": "IHK zu Düsseldorf",
-      "events": 2,
+      "events": 1,
       "stage": "parser_a"
     },
     {
@@ -170,7 +170,7 @@
     {
       "id": "ihk-bielefeld",
       "name": "IHK Ostwestfalen zu Bielefeld",
-      "events": 2,
+      "events": 1,
       "stage": "parser_a"
     },
     {
@@ -182,13 +182,13 @@
     {
       "id": "ihk-krefeld",
       "name": "IHK Mittlerer Niederrhein",
-      "events": 4,
+      "events": 3,
       "stage": "parser_a"
     },
     {
       "id": "ihk-hagen",
       "name": "Südwestfälische IHK zu Hagen",
-      "events": 7,
+      "events": 5,
       "stage": "parser_a"
     },
     {
@@ -212,13 +212,13 @@
     {
       "id": "ihk-dresden",
       "name": "IHK Dresden",
-      "events": 6,
+      "events": 5,
       "stage": "parser_a"
     },
     {
       "id": "ihk-leipzig",
       "name": "IHK zu Leipzig",
-      "events": 4,
+      "events": 3,
       "stage": "parser_c"
     },
     {
@@ -226,6 +226,12 @@
       "name": "IHK Magdeburg",
       "events": 3,
       "stage": "parser_c"
+    },
+    {
+      "id": "ihk-kiel",
+      "name": "IHK zu Kiel",
+      "events": 5,
+      "stage": "parser_a"
     },
     {
       "id": "ihk-gera",
@@ -236,8 +242,8 @@
   ],
   "failed": [
     {
-      "id": "ihk-kiel",
-      "name": "IHK zu Kiel",
+      "id": "ihk-hanau",
+      "name": "IHK Hanau-Gelnhausen-Schlüchtern",
       "error": "Keine Daten"
     }
   ],
@@ -265,7 +271,7 @@
     {
       "id": "ihk-ulm",
       "name": "IHK Ulm",
-      "reason": "refers_to"
+      "reason": "not_offered"
     },
     {
       "id": "ihk-ostwuerttemberg",
@@ -275,11 +281,6 @@
     {
       "id": "ihk-bayreuth",
       "name": "IHK für Oberfranken Bayreuth",
-      "reason": "on_request"
-    },
-    {
-      "id": "ihk-coburg",
-      "name": "IHK zu Coburg",
       "reason": "on_request"
     },
     {
@@ -295,7 +296,7 @@
     {
       "id": "ihk-potsdam",
       "name": "IHK Potsdam",
-      "reason": "on_request"
+      "reason": "refers_to"
     },
     {
       "id": "ihk-cottbus",

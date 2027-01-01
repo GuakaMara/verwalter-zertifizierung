@@ -34,5 +34,28 @@
     "korrigiert": [],
     "hinweise": [],
     "aenderungen": []
+  },
+  {
+    "zeit": "2027-01-01 15:00",
+    "anlass": "schedule",
+    "termine": 140,
+    "kammern": 37,
+    "abbruch": null,
+    "angehalten": [
+      "IHK Hanau-Gelnhausen-Schlüchtern [TOTALAUSFALL] alle 1 künftigen Termine verschwunden"
+    ],
+    "freigegeben": [],
+    "korrigiert": [],
+    "hinweise": [
+      "Handelskammer Hamburg: hat wieder Termine (19.04.2027). Bitte einmal gegenprüfen.",
+      "IHK Ostwestfalen zu Bielefeld: hat wieder Termine (10.02.2027). Bitte einmal gegenprüfen."
+    ],
+    "aenderungen": [
+      "Handelskammer Hamburg: +1 / −0 Termine (19.04.2027 neu)",
+      "IHK Hannover: +0 / −1 Termine",
+      "IHK Ostwestfalen zu Bielefeld: +1 / −0 Termine (10.02.2027 neu)",
+      "IHK Mittlerer Niederrhein: +0 / −1 Termine",
+      "Südwestfälische IHK zu Hagen: +0 / −1 Termine"
+    ]
   }
 ]

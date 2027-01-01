@@ -5,61 +5,18 @@
   "lat": 50.1268,
   "lon": 8.9168,
   "availability": "online",
-  "status": "ok",
-  "stage": "parser_a",
-  "dates_2026": [
-    "01.03.2027",
-    "08.12.2026",
-    "09.03.2027",
-    "17.09.2026"
-  ],
-  "exam_events": [
-    {
-      "dates": [
-        "08.12.2026",
-        "15.12.2026"
-      ],
-      "type": "combined",
-      "schriftlich": "08.12.2026",
-      "muendlich": "15.12.2026",
-      "anmeldeschluss": null,
-      "status": "ausgebucht",
-      "source": "table",
-      "evidence": "Dienstag 08. Dezember 2026 (mündlich 15.12.26) IHK Hanau Am Pedro-Jung-Park 14 63450 Hanau Ausgebucht!",
-      "confidence": 1.0
-    },
-    {
-      "dates": [
-        "01.03.2027",
-        "09.03.2027"
-      ],
-      "type": "combined",
-      "schriftlich": "01.03.2027",
-      "muendlich": "09.03.2027",
-      "anmeldeschluss": null,
-      "status": "unknown",
-      "source": "table",
-      "evidence": "Montag 01. März 2027 (mündlich 09.03.2027) IHK Hanau Am Pedro-Jung-Park 14 63450 Hanau Anmeldung",
-      "confidence": 1.0
-    }
-  ],
-  "fees": [
-    "185 €",
-    "235 €"
-  ],
-  "keyword_score": "9/12",
-  "strategies_used": [
-    "table",
-    "section",
-    "text_block"
-  ],
+  "status": "error",
+  "stage": "fetch",
+  "dates_2026": [],
+  "exam_events": [],
+  "fees": [],
+  "keyword_score": "",
+  "strategies_used": [],
   "url_used": "https://www.ihk.de/hanau/standort/immobilien/pruefung-zum-zertifizierter-weg-verwalter-5716906",
   "from_cache": false,
   "validation_errors": [],
   "validation_warnings": [
-    "Datum in der Vergangenheit: 17.09.2026",
-    "Datum in der Vergangenheit: 29.09.2026",
-    "Event komplett vergangen, entfernt: 17.09.2026, 29.09.2026"
+    "ENTFERNTE Termine: 01.03.2027, 08.12.2026, 09.03.2027, 15.12.2026"
   ],
-  "timestamp": "2026-12-16T02:42:08.665915"
+  "timestamp": "2027-01-01T14:51:06.995335"
 }

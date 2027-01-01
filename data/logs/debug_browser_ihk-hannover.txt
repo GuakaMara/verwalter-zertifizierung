@@ -1,5 +1,5 @@
 === URL: https://www.ihk.de/hannover/hauptnavigation/ausbildung-und-weiterbildung/pruefungen-und-unterrichtungen/sach-und-fachkundepruefungen-unterrichtungen/sachkundepruefung-zertifizierter-wohnungsverwalter-5585270 ===
-=== PAGE TEXT (5169 chars) ===
+=== PAGE TEXT (5545 chars) ===
 Zum Hauptinhalt springen
 Cookie-Hinweis
 
@@ -9,6 +9,7 @@ OK
 Kontakt
 Suche
 Menü
+Aufgrund technischer Störungen kann es zeitweise zu Einschränkungen bei der Nutzung unserer Veranstaltungsdatenbank kommen. Unsere Dienstleister arbeiten an einer Lösung. Bitte rufen Sie die Veranstaltungsdatenbank zu einem späteren Zeitpunkt noch einmal auf. Sollte die Störung dauerhaft weiterhin bestehen, können Sie sich unter weiterbildung@hannover.ihk.de an uns wenden.
 
 Sie befinden sich hier
 
@@ -79,9 +80,7 @@ Datenschutz
  
 Impressum
  
-Erneuern oder ändern Sie Ihre Cookie-Einwilligung
-Wir nutzen Cookies und andere Technologien.
-Wir verwenden Cookies, um Ihnen eine benutzerfreundliche Nutzung unserer Website zu ermöglichen. Einige Cookies sind für die Grundfunktionen notwendig, andere sind optional und dienen Analyse, Personalisierung und sozialen Medien. Die Verwendung optionaler Cookies erfolgt nur mit Ihrer Zustimmung, die Sie j
+Erneuern oder ändern Sie I
 
 === IFRAMES ===
 Frame 0: https://www.ihk.de/hannover/hauptnavigation/ausbildung-und-weiterbildung/pruefungen-und-unterrichtungen/sach-und-fachkundepruefungen-unterrichtungen/sachkundepruefung-zertifizierter-wohnungsverwalter-5585270
@@ -94,6 +93,7 @@ OK
 Kontakt
 Suche
 Menü
+Aufgrund technischer Störungen kann es zeitweise zu Einschränkungen bei der Nutzung unserer Veranstaltungsdatenbank kommen. Unsere Dienstleister arbeiten an einer Lösung. Bitte rufen Sie die Veranstaltungsdatenbank zu einem späteren Zeitpunkt noch einmal auf. Sollte die Störung dauerhaft weiterhin bestehen, können Sie sich unter weiterbildung@hannover.ihk.de an uns wenden.
 
 Sie befinden sich hier
 
@@ -101,4 +101,4 @@ Home  Aus- und Weiterbildung  Prüfen, Unterrichten, Veranstaltungen  Sach- und 
 Nr. 5585270
 Prüfungen & Unterrichtungen
 Anmeldung zur Prüfung zum zertifizierten Verwalter nach § 26a Wohnungseigentumsgesetz (WEG)
-Durch das Wohnungseigentumsmodernisierungsgesetz vom 16. Oktober 2020 (BGBl. I S. 2187) wurde der grundsätzliche Anspruch jeder Wohnungseigentümerin und jedes Wohnungseigentümers auf Bestellung eines zertifizierten Verwalters eingeführt (§ 19 Absatz 2 Nummer 6 des Wohnungseigentumsgesetzes – WEG). Als zertifizierter Verwalter darf sich – soweit nicht ein der Prüfung gleichgestellter Abschluss nachgewiesen werden
+Durch das Wohnungseigentumsmodernisieru

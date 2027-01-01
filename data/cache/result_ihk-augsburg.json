@@ -8,13 +8,11 @@
   "status": "ok",
   "stage": "parser_a",
   "dates_2026": [
-    "02.12.2026",
     "05.06.2027",
     "05.07.2027",
     "08.11.2027",
     "09.10.2027",
     "11.01.2027",
-    "12.12.2026",
     "20.02.2027",
     "20.09.2027",
     "21.08.2027",
@@ -23,16 +21,15 @@
   "exam_events": [
     {
       "dates": [
-        "11.01.2027",
-        "12.12.2026"
+        "11.01.2027"
       ],
       "type": "schriftlich",
       "schriftlich": "11.01.2027",
       "muendlich": null,
-      "anmeldeschluss": "12.12.2026",
-      "status": "unknown",
+      "anmeldeschluss": null,
+      "status": "ausgebucht",
       "source": "table",
-      "evidence": "11.01.2027 4. Kalenderwoche 12.12.2026 Anmeldung Anmeldung ist ab 2. Dezember 2026 möglich.",
+      "evidence": "11.01.2027 4. Kalenderwoche 12.12.2026 ausgebucht",
       "confidence": 1.0
     },
     {
@@ -46,7 +43,7 @@
       "anmeldeschluss": "20.02.2027",
       "status": "unknown",
       "source": "table",
-      "evidence": "22.03.2027 14. Kalenderwoche 20.02.2027 Anmeldung folgt",
+      "evidence": "22.03.2027 14. Kalenderwoche 20.02.2027 Anmeldung Anmeldung ist ab dem 11. Januar 2027 möglich.",
       "confidence": 1.0
     },
     {
@@ -60,7 +57,7 @@
       "anmeldeschluss": "05.06.2027",
       "status": "unknown",
       "source": "table",
-      "evidence": "05.07.2027 29. Kalenderwoche 05.06.2027 Anmeldung folgt",
+      "evidence": "05.07.2027 29. Kalenderwoche 05.06.2027 Anmeldung Anmeldung ist ab dem 22. März 2027 möglich.",
       "confidence": 1.0
     },
     {
@@ -74,7 +71,7 @@
       "anmeldeschluss": "21.08.2027",
       "status": "unknown",
       "source": "table",
-      "evidence": "20.09.2027 40. Kalenderwoche 21.08.2027 Anmeldung folgt",
+      "evidence": "20.09.2027 40. Kalenderwoche 21.08.2027 Anmeldung Anmeldung ist ab dem 5. Juli 2027 möglich.",
       "confidence": 1.0
     },
     {
@@ -88,7 +85,7 @@
       "anmeldeschluss": "09.10.2027",
       "status": "unknown",
       "source": "table",
-      "evidence": "08.11.2027 47. Kalenderwoche 09.10.2027 Anmeldung folgt",
+      "evidence": "08.11.2027 47. Kalenderwoche 09.10.2027 Anmeldung Anmeldung ist ab dem 20. September 2027 möglich.",
       "confidence": 1.0
     }
   ],
@@ -101,6 +98,8 @@
   "url_used": "https://www.ihk.de/schwaben/produktmarken/meine-pruefung/weiterbildungspruefungen/pruefungen-a-z/zertifizierter-verwalter-5744580",
   "from_cache": false,
   "validation_errors": [],
-  "validation_warnings": [],
-  "timestamp": "2026-12-16T02:38:47.731626"
+  "validation_warnings": [
+    "ENTFERNTE Termine: 12.12.2026"
+  ],
+  "timestamp": "2027-01-01T14:45:31.371262"
 }

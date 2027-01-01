@@ -8,38 +8,20 @@
   "status": "ok",
   "stage": "parser_c",
   "dates_2026": [
-    "26.01.2027",
-    "16.04.2027",
-    "15.02.2027",
-    "27.03.2027",
-    "22.06.2027",
-    "15.01.2027",
     "13.08.2027",
-    "09.09.2027",
     "25.02.2027",
+    "26.01.2027",
+    "09.09.2027",
+    "27.03.2027",
+    "29.06.2027",
     "22.04.2027",
-    "26.12.2026",
-    "21.01.2027",
     "02.06.2027",
-    "02.09.2027",
-    "29.06.2027"
+    "15.02.2027",
+    "22.06.2027",
+    "16.04.2027",
+    "02.09.2027"
   ],
   "exam_events": [
-    {
-      "dates": [
-        "15.01.2027",
-        "21.01.2027",
-        "26.12.2026"
-      ],
-      "type": "combined",
-      "schriftlich": "15.01.2027",
-      "muendlich": "21.01.2027",
-      "anmeldeschluss": "26.12.2026",
-      "status": "anmeldung_moeglich",
-      "source": "browser_lux_api",
-      "evidence": "WEG 15.01.2027 schriftl. | Die mündliche Prüfung findet am 21.01.2027 statt",
-      "confidence": 1.0
-    },
     {
       "dates": [
         "15.02.2027",
@@ -102,10 +84,10 @@
     }
   ],
   "fees": [
-    "317 €",
-    "343.00 €",
     "185 €",
-    "173 €"
+    "173 €",
+    "317 €",
+    "343.00 €"
   ],
   "keyword_score": "10/12",
   "strategies_used": [
@@ -114,6 +96,8 @@
   "url_used": "https://www.ihk.de/hannover/hauptnavigation/ausbildung-und-weiterbildung/pruefungen-und-unterrichtungen/sach-und-fachkundepruefungen-unterrichtungen/sachkundepruefung-zertifizierter-wohnungsverwalter-5585270",
   "from_cache": false,
   "validation_errors": [],
-  "validation_warnings": [],
-  "timestamp": "2026-12-16T02:43:04.018741"
+  "validation_warnings": [
+    "ENTFERNTE Termine: 15.01.2027, 21.01.2027, 26.12.2026"
+  ],
+  "timestamp": "2027-01-01T14:53:05.248492"
 }
